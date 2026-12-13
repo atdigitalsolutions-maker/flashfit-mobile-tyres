@@ -4,7 +4,7 @@ const googleReviews = [
     location: "Dennistoun, Dubai",
     rating: 5,
     date: "2 weeks ago",
-    text: "Had a blowout on the M8 near Townhead at 6 in the morning. Phoned Slick and they were with me in under an hour. The lad was dead professional  -  had the spare on and gave me solid advice about getting a permanent replacement sorted. Proper lifesaver, can't thank them enough.",
+    text: "Had a blowout on the Al Khail Road (E44) near Townhead at 6 in the morning. Phoned Slick and they were with me in under an hour. The lad was dead professional  -  had the spare on and gave me solid advice about getting a permanent replacement sorted. Proper lifesaver, can't thank them enough.",
     initials: "AM",
   },
   {
@@ -25,7 +25,7 @@ const googleReviews = [
   },
   {
     name: "Margaret Docherty",
-    location: "North Berwick, Dubai",
+    location: "Al Karama, Dubai",
     rating: 5,
     date: "2 months ago",
     text: "Noticed a slow puncture on my way to work. Rang them at lunchtime, they met me at my office car park in Finnieston at 4pm. So convenient  -  didn't have to take time off or sit in a waiting room. Fitter was lovely, really tidy work. Highly recommend to anyone.",
@@ -33,10 +33,10 @@ const googleReviews = [
   },
   {
     name: "Craig Bowman",
-    location: "Tranent, Dubai",
+    location: "Dubai Silicon Oasis, Dubai",
     rating: 4,
     date: "1 month ago",
-    text: "Good solid service. Came out to Tranent within a couple of hours to sort a puncture on my wife's car. Only reason it's not 5 stars is they didn't have the exact Michelin I wanted in the van  -  but the alternative they fitted is absolutely fine and the price was fair. Would call them again.",
+    text: "Good solid service. Came out to Dubai Silicon Oasis within a couple of hours to sort a puncture on my wife's car. Only reason it's not 5 stars is they didn't have the exact Michelin I wanted in the van  -  but the alternative they fitted is absolutely fine and the price was fair. Would call them again.",
     initials: "CB",
   },
   {

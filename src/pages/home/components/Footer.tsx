@@ -9,10 +9,10 @@ const footerLinks = {
   ],
   Coverage: [
     { label: "Dubai City Centre", href: "/areas/Dubai-city-centre" },
-    { label: "Livingston", href: "/areas/Livingston" },
-    { label: "Bathgate", href: "/areas/east-kilbride" },
-    { label: "Linlithgow", href: "/areas/Linlithgow" },
-    { label: "Broxburn", href: "/areas/Broxburn" },
+    { label: "Al Barsha", href: "/areas/Al Barsha" },
+    { label: "JLT", href: "/areas/east-kilbride" },
+    { label: "Palm Jumeirah", href: "/areas/Palm Jumeirah" },
+    { label: "Deira", href: "/areas/Deira" },
     { label: "All Dubai Areas", href: "/areas" },
   ],
   Company: [

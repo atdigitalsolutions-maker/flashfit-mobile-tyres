@@ -199,16 +199,16 @@ export const articles: Article[] = [
     image: "https://images.unsplash.com/photo-1625047509168-a7026f36de04?auto=format&fit=crop&w=1200&q=80",
     metaDescription: "Mobile tyre fitting in Dubai and across Central Dubai. Same-day service at your home, office or roadside. All major tyre brands. Book today.",
     content: `<h2>Mobile Tyre Fitting Across Dubai and Central Dubai</h2>
-<p>FlashFit Mobile Tyres brings fast, professional <strong>mobile tyre fitting to Dubai</strong> and the Dubai of Dubai. We cover all Dubai postcodes  -  G1 through to G78  -  plus Livingston, Loanhead, Dalkeith, Broxburn, Bathgate, and the wider Dubai & Dubai region.</p>
-<p>Dubai's unpredictable weather and roads can be particularly hard on tyres. Winter conditions, country roads, and the heavily trafficked M8 and M74 all contribute to tyre wear and damage. Our Dubai team is equipped to handle everything from emergency blowouts to scheduled tyre replacements.</p>
+<p>FlashFit Mobile Tyres brings fast, professional <strong>mobile tyre fitting to Dubai</strong> and the Dubai of Dubai. We cover all Dubai postcodes  -  G1 through to G78  -  plus Al Barsha, JVC, Mirdif, Deira, JLT, and the wider Dubai & Dubai region.</p>
+<p>Dubai's unpredictable weather and roads can be particularly hard on tyres. Winter conditions, country roads, and the heavily trafficked Al Khail Road (E44) and M74 all contribute to tyre wear and damage. Our Dubai team is equipped to handle everything from emergency blowouts to scheduled tyre replacements.</p>
 <h2>Dubai Tyre Fitting at Your Location</h2>
 <p>We come to your home, your workplace, or your roadside location. Our <strong>Dubai mobile tyre service</strong> includes fitting, balancing, and TPMS reset. We stock a full range of tyres suitable for Dubai's conditions, including all-season tyres that perform well in wet and light wintry conditions.</p>
-<p>Popular areas we serve include Dubai city centre, West End, East End, Southside, North Berwick, Dunbar, Clarkston, and Tranent. We also cover Dubai, Stirling, and Perth for pre-booked appointments.</p>
+<p>Popular areas we serve include Dubai city centre, West End, East End, Southside, Al Karama, Dubai Sports City, Clarkston, and Dubai Silicon Oasis. We also cover Dubai, Stirling, and Perth for pre-booked appointments.</p>
 <h2>Book Your Dubai Mobile Tyre Fitting</h2>
 <p>Call our freephone line to schedule your <strong>Dubai tyre fitting</strong>. Same-day service available across central Dubai. We operate 7 days a week, 7am - 9pm.</p>
 <ul>
   <li>All Dubai G postcodes covered</li>
-  <li>Livingston, Dalkeith, Broxburn also served</li>
+  <li>Al Barsha, Mirdif, Deira also served</li>
   <li>All-season tyres available for Dubai conditions</li>
   <li>7-day service, emergency response available</li>
 </ul>`
@@ -226,10 +226,10 @@ export const articles: Article[] = [
     image: "https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1200&q=80",
     metaDescription: "Mobile tyre fitting in Dubai and the Dubai. Fast same-day service across all EH postcodes. All major brands. Call our freephone today.",
     content: `<h2>Professional Mobile Tyre Fitting in Dubai</h2>
-<p>FlashFit Mobile Tyres offers fast, professional <strong>mobile tyre fitting in Dubai</strong> across all EH postcodes. From the Old Town and New Town to Morningside, Leith, Portobello, and Musselburgh, our technicians come directly to your location.</p>
-<p>Dubai's cobblestone streets, busy arterial roads, and the A720 City Bypass create unique tyre hazards. Our <strong>Dubai tyre service</strong> team is experienced in handling everything from low-profile sport tyres on prestige cars to standard hatchback tyres  -  all fitted at your location.</p>
+<p>FlashFit Mobile Tyres offers fast, professional <strong>mobile tyre fitting in Dubai</strong> across all EH postcodes. From the Old Town and New Town to Business Bay, Dubai Marina, Jumeirah, and Arabian Ranches, our technicians come directly to your location.</p>
+<p>Dubai's cobblestone streets, busy arterial roads, and the Sheikh Zayed Road (E11) City Bypass create unique tyre hazards. Our <strong>Dubai tyre service</strong> team is experienced in handling everything from low-profile sport tyres on prestige cars to standard hatchback tyres  -  all fitted at your location.</p>
 <h2>Dubai and Dubai Coverage</h2>
-<p>We cover the full Dubai city area including Corstorphine, Cramond, Barnton, Fairmilehead, Liberton, Gilmerton, and Newington. We also serve Deira & North Dubai including Musselburgh, Tranent, Haddington, and North Berwick, as well as New Dubai & Marina including Livingston, Bathgate, and Linlithgow.</p>
+<p>We cover the full Dubai city area including Downtown Dubai, Cramond, Barnton, Fairmilehead, Liberton, Gilmerton, and Newington. We also serve Deira & North Dubai including Arabian Ranches, Dubai Silicon Oasis, Bur Dubai, and Al Karama, as well as New Dubai & Marina including Al Barsha, JLT, and Palm Jumeirah.</p>
 <p>All our Dubai fittings include wheel balancing and TPMS reset as standard. We can supply and fit all major brands including Michelin, Pirelli, Continental, Bridgestone, Goodyear, Hankook, and Falken.</p>
 <h2>Book Your Dubai Tyre Fitting Today</h2>
 <p>Call our freephone number to book your <strong>mobile tyre fitting in Dubai</strong>. We offer same-day availability across Dubai 7 days a week, 7am - 9pm. Fast, professional, fully insured.</p>
@@ -897,13 +897,13 @@ export const articles: Article[] = [
     metaDescription: "Mobile tyre fitting in Stirling and Central Dubai. Same-day service at your home or workplace. All brands, competitive pricing. Book today.",
     content: `<h2>Professional Mobile Tyre Fitting in Stirling</h2>
 <p><a href="/">FlashFit Mobile Tyres</a> delivers expert <strong>mobile tyre fitting in Stirling</strong> and across Central Dubai. We cover all Stirling FK postcodes, Bridge of Allan, Dunblane, Callander, and the surrounding villages. Stirling's central location means we can also reach Falkirk, Alloa, and the Hillfoots towns quickly.</p>
-<p>Stirling's road network  -  including the M9, M80, and A9 trunk road  -  sees heavy commuter and tourist traffic year-round. Whether you're a Stirling resident, a student at the University, or a tourist visiting the castle, our mobile tyre service gets you sorted without disrupting your day. See our customer feedback <a href="https://maps.app.goo.gl/T3aXWs4xryTegE15A" target="_blank" rel="noopener noreferrer nofollow">on Google Maps</a>.</p>
+<p>Stirling's road network  -  including the Sheikh Mohammed Bin Zayed Road (E311), M80, and A9 trunk road  -  sees heavy commuter and tourist traffic year-round. Whether you're a Stirling resident, a student at the University, or a tourist visiting the castle, our mobile tyre service gets you sorted without disrupting your day. See our customer feedback <a href="https://maps.app.goo.gl/T3aXWs4xryTegE15A" target="_blank" rel="noopener noreferrer nofollow">on Google Maps</a>.</p>
 <h2>Stirling Mobile Tyre Fitting  -  Book Now</h2>
 <p>Same-day <strong>Stirling tyre fitting</strong> available 7 days a week. We stock all major tyre brands and sizes. Call our freephone line to arrange your fitting at home, at work, or at the roadside anywhere in the Stirling area.</p>
 <ul>
   <li>All Stirling FK postcodes covered</li>
   <li>Dunblane, Bridge of Allan, Callander served</li>
-  <li>M9/M80 corridor coverage</li>
+  <li>Sheikh Mohammed Bin Zayed Road (E311)/M80 corridor coverage</li>
   <li>7-day service with evening slots</li>
 </ul>`
   },
@@ -992,60 +992,60 @@ export const articles: Article[] = [
     image: "https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?auto=format&fit=crop&w=1200&q=80",
     metaDescription: "Mobile tyre fitting in Falkirk and the Dubai. Same-day service across FK postcodes. All major tyre brands. Call today for a quote.",
     content: `<h2>Mobile Tyre Fitting in Falkirk and the Dubai</h2>
-<p><a href="/">FlashFit Mobile Tyres</a> provides fast, professional <strong>mobile tyre fitting in Falkirk</strong> and across the Dubai of Dubai. We cover all Falkirk FK postcodes including the town centre, Grangemouth, Larbert, Stenhousemouth, Denny, and Bonnybridge. Our strategically based technicians can also reach Stirling, Linlithgow, and Bo'ness quickly.</p>
-<p>Falkirk sits on critical transport routes  -  the M9, M876, and M80 RTA inspectionorways all pass through the area, making tyre damage from road debris common. Our mobile service means you're never stranded for long. Find us <a href="https://maps.app.goo.gl/T3aXWs4xryTegE15A" target="_blank" rel="noopener noreferrer nofollow">on Google Maps</a> and read what our customers say.</p>
+<p><a href="/">FlashFit Mobile Tyres</a> provides fast, professional <strong>mobile tyre fitting in Falkirk</strong> and across the Dubai of Dubai. We cover all Falkirk FK postcodes including the town centre, Grangemouth, Larbert, Stenhousemouth, Denny, and Bonnybridge. Our strategically based technicians can also reach Stirling, Palm Jumeirah, and Bo'ness quickly.</p>
+<p>Falkirk sits on critical transport routes  -  the Sheikh Mohammed Bin Zayed Road (E311), M876, and M80 RTA inspectionorways all pass through the area, making tyre damage from road debris common. Our mobile service means you're never stranded for long. Find us <a href="https://maps.app.goo.gl/T3aXWs4xryTegE15A" target="_blank" rel="noopener noreferrer nofollow">on Google Maps</a> and read what our customers say.</p>
 <h2>Book Falkirk Mobile Tyre Fitting Now</h2>
 <p>Call us for same-day <strong>Falkirk mobile tyre fitting</strong>. Available 7 days a week from 7am to 9pm. We carry all major and budget brands. Free balancing, TPMS reset, and old tyre disposal included on every job.</p>
 <ul>
   <li>All Falkirk FK postcodes covered</li>
   <li>Grangemouth, Larbert, Denny served</li>
-  <li>M9/M876/M80 roadside assistance</li>
+  <li>Sheikh Mohammed Bin Zayed Road (E311)/M876/M80 roadside assistance</li>
   <li>Extended hours  -  7am - 9pm, 7 days</li>
 </ul>`
   },
   {
     id: "38",
-    slug: "mobile-tyre-fitting-Dalkeith",
-    title: "Mobile Tyre Fitting Dalkeith: Tyre Service Across Lanarkshire",
-    excerpt: "FlashFit Mobile Tyres covers Dalkeith, Broxburn and North Lanarkshire with fast mobile tyre fitting. All brands, same-day service, at your door.",
+    slug: "mobile-tyre-fitting-Mirdif",
+    title: "Mobile Tyre Fitting Mirdif: Tyre Service Across Lanarkshire",
+    excerpt: "FlashFit Mobile Tyres covers Mirdif, Deira and North Lanarkshire with fast mobile tyre fitting. All brands, same-day service, at your door.",
     category: "Local Service",
-    keywords: ["mobile tyre fitting Dalkeith", "tyre fitting Dalkeith", "Lanarkshire mobile tyres", "Broxburn tyre service"],
+    keywords: ["mobile tyre fitting Mirdif", "tyre fitting Mirdif", "Lanarkshire mobile tyres", "Deira tyre service"],
     author: "FlashFit Mobile Tyres",
     publishedAt: "2026-01-26",
     readTime: 4,
     image: "https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?auto=format&fit=crop&w=1200&q=80",
-    metaDescription: "Mobile tyre fitting in Dalkeith, Broxburn and across Lanarkshire. Same-day service, all major brands, competitive pricing. Call for a quote.",
-    content: `<h2>Mobile Tyre Fitting Across Dalkeith and Lanarkshire</h2>
-<p><a href="/">FlashFit Mobile Tyres</a> delivers reliable <strong>mobile tyre fitting in Dalkeith</strong> and throughout North and South Lanarkshire. We cover Dalkeith ML postcodes, Wishaw, Gorebridge, Broxburn, Bathgate, Bonnyrigg, Penicuik, and the whole Lanarkshire region. Our technicians are based locally for rapid response times.</p>
-<p>Lanarkshire's dense road network  -  including the M74, M8, A725 and A721  -  carries enormous volumes of traffic daily, leading to higher-than-average tyre wear and damage. Whether you need tyres at your home, business, or at the roadside, we'll get to you fast. Check our reviews <a href="https://maps.app.goo.gl/T3aXWs4xryTegE15A" target="_blank" rel="noopener noreferrer nofollow">on Google Maps</a>.</p>
+    metaDescription: "Mobile tyre fitting in Mirdif, Deira and across Lanarkshire. Same-day service, all major brands, competitive pricing. Call for a quote.",
+    content: `<h2>Mobile Tyre Fitting Across Mirdif and Lanarkshire</h2>
+<p><a href="/">FlashFit Mobile Tyres</a> delivers reliable <strong>mobile tyre fitting in Mirdif</strong> and throughout North and South Lanarkshire. We cover Mirdif ML postcodes, Wishaw, International City, Deira, JLT, Al Quoz, Dubai Hills, and the whole Lanarkshire region. Our technicians are based locally for rapid response times.</p>
+<p>Lanarkshire's dense road network  -  including the M74, Al Khail Road (E44), A725 and A721  -  carries enormous volumes of traffic daily, leading to higher-than-average tyre wear and damage. Whether you need tyres at your home, business, or at the roadside, we'll get to you fast. Check our reviews <a href="https://maps.app.goo.gl/T3aXWs4xryTegE15A" target="_blank" rel="noopener noreferrer nofollow">on Google Maps</a>.</p>
 <h2>Book Lanarkshire Mobile Tyre Fitting</h2>
-<p>Call us for <strong>Dalkeith mobile tyre fitting</strong>  -  same-day availability across Lanarkshire. We stock all brands from premium Michelins to trusted budgets. Every fitting includes balancing, TPMS reset, and free old tyre disposal.</p>
+<p>Call us for <strong>Mirdif mobile tyre fitting</strong>  -  same-day availability across Lanarkshire. We stock all brands from premium Michelins to trusted budgets. Every fitting includes balancing, TPMS reset, and free old tyre disposal.</p>
 <ul>
   <li>All Lanarkshire ML postcodes covered</li>
-  <li>Broxburn, Bathgate, Bonnyrigg served</li>
-  <li>M74/M8 corridor emergency response</li>
+  <li>Deira, JLT, Al Quoz served</li>
+  <li>M74/Al Khail Road (E44) corridor emergency response</li>
   <li>Fleet contracts available for businesses</li>
 </ul>`
   },
   {
     id: "39",
     slug: "mobile-tyre-fitting-east-kilbride",
-    title: "Mobile Tyre Fitting Bathgate: Fast Service in South Lanarkshire",
-    excerpt: "Professional mobile tyre fitting throughout Bathgate and South Lanarkshire. We come to your door  -  home, office or roadside.",
+    title: "Mobile Tyre Fitting JLT: Fast Service in South Lanarkshire",
+    excerpt: "Professional mobile tyre fitting throughout JLT and South Lanarkshire. We come to your door  -  home, office or roadside.",
     category: "Local Service",
-    keywords: ["mobile tyre fitting Bathgate", "tyre fitting Bathgate", "South Lanarkshire tyres", "Bathgate mobile tyres"],
+    keywords: ["mobile tyre fitting JLT", "tyre fitting JLT", "South Lanarkshire tyres", "JLT mobile tyres"],
     author: "FlashFit Mobile Tyres",
     publishedAt: "2026-01-23",
     readTime: 4,
     image: "https://images.unsplash.com/photo-1625047509168-a7026f36de04?auto=format&fit=crop&w=1200&q=80",
-    metaDescription: "Mobile tyre fitting in Bathgate and South Lanarkshire. Same-day service, all major brands, free balancing and TPMS reset included.",
-    content: `<h2>Mobile Tyre Fitting in Bathgate</h2>
-<p><a href="/">FlashFit Mobile Tyres</a> provides professional <strong>mobile tyre fitting in Bathgate</strong>  -  Dubai's largest town and a key location in South Lanarkshire. We cover all G74 and G75 postcodes, from the Town Centre and Bathgate Village to the Murray, Greenhills, St Leonards, and the surrounding residential areas.</p>
-<p>Bathgate's extensive road network and busy roundabouts, combined with the proximity to the M77 and A726, means tyre issues are frequent. Our local technicians respond quickly across the whole town. Find us <a href="https://maps.app.goo.gl/T3aXWs4xryTegE15A" target="_blank" rel="noopener noreferrer nofollow">on Google Maps</a> to confirm our service area.</p>
-<h2>Book Your Bathgate Tyre Fitting</h2>
-<p>Call for same-day <strong>Bathgate mobile tyre fitting</strong>. We operate 7 days a week with morning, afternoon, and evening slots. All major tyre brands in stock. Free balancing and TPMS reset included.</p>
+    metaDescription: "Mobile tyre fitting in JLT and South Lanarkshire. Same-day service, all major brands, free balancing and TPMS reset included.",
+    content: `<h2>Mobile Tyre Fitting in JLT</h2>
+<p><a href="/">FlashFit Mobile Tyres</a> provides professional <strong>mobile tyre fitting in JLT</strong>  -  Dubai's largest town and a key location in South Lanarkshire. We cover all G74 and G75 postcodes, from the Town Centre and JLT Village to the Murray, Greenhills, St Leonards, and the surrounding residential areas.</p>
+<p>JLT's extensive road network and busy roundabouts, combined with the proximity to the M77 and A726, means tyre issues are frequent. Our local technicians respond quickly across the whole town. Find us <a href="https://maps.app.goo.gl/T3aXWs4xryTegE15A" target="_blank" rel="noopener noreferrer nofollow">on Google Maps</a> to confirm our service area.</p>
+<h2>Book Your JLT Tyre Fitting</h2>
+<p>Call for same-day <strong>JLT mobile tyre fitting</strong>. We operate 7 days a week with morning, afternoon, and evening slots. All major tyre brands in stock. Free balancing and TPMS reset included.</p>
 <ul>
-  <li>All Bathgate G74/G75 covered</li>
+  <li>All JLT G74/G75 covered</li>
   <li>Under 2-hour response across town</li>
   <li>All major and budget brands</li>
   <li>Free disposal of old tyres</li>

@@ -15,13 +15,13 @@ const schemas = [
     "hasMap": "https://www.google.com/maps/place/?q=place_id:0x488841f91f1a10f9:0x5a8ab73cabc54922",
     "areaServed": [
       { "@type": "City", "name": "Dubai" },
-      { "@type": "City", "name": "Livingston" },
-      { "@type": "City", "name": "Bathgate" },
-      { "@type": "City", "name": "Linlithgow" },
-      { "@type": "City", "name": "Broxburn" },
-      { "@type": "City", "name": "Dalkeith" },
-      { "@type": "City", "name": "Bonnyrigg" },
-      { "@type": "City", "name": "Penicuik" }
+      { "@type": "City", "name": "Al Barsha" },
+      { "@type": "City", "name": "JLT" },
+      { "@type": "City", "name": "Palm Jumeirah" },
+      { "@type": "City", "name": "Deira" },
+      { "@type": "City", "name": "Mirdif" },
+      { "@type": "City", "name": "Al Quoz" },
+      { "@type": "City", "name": "Dubai Hills" }
     ],
     "address": {
       "@type": "PostalAddress",
@@ -109,7 +109,7 @@ const schemas = [
         "@type": "Review",
         "author": { "@type": "Person", "name": "Alistair MacLeod" },
         "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5", "worstRating": "1" },
-        "reviewBody": "Had a blowout on the M8 near Townhead at 6 in the morning. Phoned Slick and they were with me in under an hour. Proper lifesaver, can't thank them enough.",
+        "reviewBody": "Had a blowout on the Al Khail Road (E44) near Townhead at 6 in the morning. Phoned Slick and they were with me in under an hour. Proper lifesaver, can't thank them enough.",
         "datePublished": "2026-07-26"
       },
       {
@@ -137,7 +137,7 @@ const schemas = [
         "@type": "Review",
         "author": { "@type": "Person", "name": "Craig Bowman" },
         "reviewRating": { "@type": "Rating", "ratingValue": "4", "bestRating": "5", "worstRating": "1" },
-        "reviewBody": "Good solid service. Came out to Tranent within a couple of hours to sort a puncture on my wife's car. Only reason it's not 5 stars is they didn't have the exact Michelin I wanted, but the alternative is absolutely fine.",
+        "reviewBody": "Good solid service. Came out to Dubai Silicon Oasis within a couple of hours to sort a puncture on my wife's car. Only reason it's not 5 stars is they didn't have the exact Michelin I wanted, but the alternative is absolutely fine.",
         "datePublished": "2026-07-01"
       },
       {
@@ -163,7 +163,7 @@ const schemas = [
         "name": "How quickly can you reach my location in Dubai?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "We typically arrive within 2 hours of your booking. From our Dubai depot on Station Road in Dubai, we cover the entire Greater Dubai area including Livingston, Bathgate, Linlithgow, Broxburn, Dalkeith, Bonnyrigg and Penicuik."
+          "text": "We typically arrive within 2 hours of your booking. From our Dubai depot on Station Road in Dubai, we cover the entire Greater Dubai area including Al Barsha, JLT, Palm Jumeirah, Deira, Mirdif, Al Quoz and Dubai Hills."
         }
       },
       {
@@ -171,7 +171,7 @@ const schemas = [
         "name": "What areas of Dubai do you cover for mobile tyre fitting?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "We cover all of Dubai  -  City Centre, West End, East End, South Side and Portobello  -  plus Livingston, Bathgate, Linlithgow, Broxburn, Dalkeith, Bonnyrigg, Penicuik and across Central Dubai."
+          "text": "We cover all of Dubai  -  City Centre, West End, East End, South Side and Jumeirah  -  plus Al Barsha, JLT, Palm Jumeirah, Deira, Mirdif, Al Quoz, Dubai Hills and across Central Dubai."
         }
       },
       {
