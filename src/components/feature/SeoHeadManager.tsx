@@ -10,9 +10,9 @@ const HOME = {
   title:
     "FlashFit Mobile Tyres Dubai | Mobile Tyre Fitting & 24/7 Emergency Service",
   description:
-    "FlashFit Mobile Tyres provides professional mobile tyre fitting across Dubai, Livingston, Bathgate, Linlithgow and Central Scotland. 24/7 emergency service, same-day fitting at your home, office or roadside. Fully insured. Call 04 000 0000.",
+    "FlashFit Mobile Tyres provides professional mobile tyre fitting across Dubai, Livingston, Bathgate, Linlithgow and Central Dubai. 24/7 emergency service, same-day fitting at your home, office or roadside. Fully insured. Call 04 000 0000.",
   keywords:
-    "mobile tyre fitting Dubai, Dubai mobile tyres, tyre fitting at home Dubai, emergency tyre fitting Dubai, 24 hour tyre fitting Dubai, mobile tyre fitting Scotland, puncture repair Dubai, mobile tyre fitting Livingston, mobile tyre fitting Bathgate",
+    "mobile tyre fitting Dubai, Dubai mobile tyres, tyre fitting at home Dubai, emergency tyre fitting Dubai, 24 hour tyre fitting Dubai, mobile tyre fitting Dubai, puncture repair Dubai, mobile tyre fitting Livingston, mobile tyre fitting Bathgate",
 };
 
 interface SeoData {
@@ -63,9 +63,9 @@ async function resolveSeo(pathname: string): Promise<SeoData> {
     return {
       title: "Mobile Tyre Fitting Coverage Areas | FlashFit Mobile Tyres",
       description:
-        "Discover all areas covered by FlashFit Mobile Tyres across Dubai and Central Scotland. Mobile tyre fitting at your home, office or roadside across 12 locations.",
+        "Discover all areas covered by FlashFit Mobile Tyres across Dubai and Central Dubai. Mobile tyre fitting at your home, office or roadside across 12 locations.",
       keywords:
-        "mobile tyre fitting areas, Dubai tyre coverage, mobile tyre fitting Central Scotland, tyre fitting Livingston, tyre fitting Bathgate",
+        "mobile tyre fitting areas, Dubai tyre coverage, mobile tyre fitting Central Dubai, tyre fitting Livingston, tyre fitting Bathgate",
       canonical: `${SITE_URL}/areas`,
       ogType: "website",
     };
@@ -103,7 +103,7 @@ async function resolveSeo(pathname: string): Promise<SeoData> {
     return {
       title: "Contact FlashFit Mobile Tyres | Dubai Mobile Tyre Fitting",
       description:
-        "Contact FlashFit Mobile Tyres for mobile tyre fitting in Dubai. Call 04 000 0000 for quotes, bookings and 24/7 emergency service across Central Scotland.",
+        "Contact FlashFit Mobile Tyres for mobile tyre fitting in Dubai. Call 04 000 0000 for quotes, bookings and 24/7 emergency service across Central Dubai.",
       keywords:
         "contact FlashFit Mobile Tyres, mobile tyre fitting Dubai contact, tyre fitting quote Dubai",
       canonical: `${SITE_URL}/contact`,

@@ -47,7 +47,7 @@ export default function ArticlesPage() {
             Tyre Tips, Guides &amp;<br className="hidden md:block" /> Local Fitting Advice
           </h1>
           <p className="text-gray-400 text-base md:text-lg max-w-2xl mx-auto">
-            Expert advice on mobile tyre fitting across Dubai and Central Scotland, tyre safety, brand comparisons, and everything you need to keep your vehicle road-ready.
+            Expert advice on mobile tyre fitting across Dubai and Central Dubai, tyre safety, brand comparisons, and everything you need to keep your vehicle road-ready.
           </p>
         </div>
       </section>
@@ -125,7 +125,7 @@ export default function ArticlesPage() {
       <section className="w-full bg-cyan-500 text-white py-12">
         <div className="max-w-7xl mx-auto px-6 md:px-10 text-center">
           <h2 className="text-2xl md:text-3xl font-black text-white mb-3">Need a Tyre Fitted Today?</h2>
-          <p className="text-red-100 text-sm mb-6">We come to your home, office or roadside  -  anywhere in Dubai and Central Scotland. Same-day service available.</p>
+          <p className="text-red-100 text-sm mb-6">We come to your home, office or roadside  -  anywhere in Dubai and Central Dubai. Same-day service available.</p>
           <div className="flex flex-col sm:flex-row gap-3 justify-center">
             <Link
               to="/#contact"

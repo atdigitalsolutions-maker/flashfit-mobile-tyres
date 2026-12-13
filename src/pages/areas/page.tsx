@@ -28,7 +28,7 @@ export default function AreasPage() {
             {
               "@type": "CollectionPage",
               "name": "Mobile Tyre Fitting Coverage Areas | FlashFit Mobile Tyres",
-              "description": "Discover all areas covered by FlashFit Mobile Tyres across Dubai and Central Scotland. Mobile tyre fitting at your home, office or roadside across 12 locations.",
+              "description": "Discover all areas covered by FlashFit Mobile Tyres across Dubai and Central Dubai. Mobile tyre fitting at your home, office or roadside across 12 locations.",
               "url": `${import.meta.env.VITE_SITE_URL ?? "https://www.allstatesautoshippers.com"}/areas`,
               "publisher": {
                 "@type": "Organization",

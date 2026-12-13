@@ -91,7 +91,7 @@ const rawLocations: Array<[string, LocationMicrosite["region"], string, string]>
   // Dubailand & South Corridors (25)
   ["Jumeirah Village Circle", "Dubailand & South Corridors", "JVC", "Hessa Street (D61), Al Khail Road (E44)"],
   ["Jumeirah Village Triangle", "Dubailand & South Corridors", "JVT", "Al Khail Road (E44), Sheikh Mohammed Bin Zayed Rd (E311)"],
-  ["Dubai Motor City", "Dubailand & South Corridors", "Motor City", "Umm Suqeim Street (D63), Hessa Street (D61)"],
+  ["Dubai RTA inspectionor City", "Dubailand & South Corridors", "RTA inspectionor City", "Umm Suqeim Street (D63), Hessa Street (D61)"],
   ["Dubai Sports City", "Dubailand & South Corridors", "Sports City", "Hessa Street (D61), Sheikh Mohammed Bin Zayed Rd (E311)"],
   ["Dubai Production City", "Dubailand & South Corridors", "IMPZ", "Sheikh Mohammed Bin Zayed Rd (E311), Al Fay Road"],
   ["Dubai Studio City", "Dubailand & South Corridors", "Studio City", "Al Qudra Road (D63), Hessa Street (D61)"],

@@ -6,7 +6,7 @@ const schemas = [
     "@type": "AutoRepair",
     "@id": `${SITE_URL}/#localbusiness`,
     "name": "FlashFit Mobile Tyres",
-    "description": "Professional mobile tyre fitting across Dubai and Central Scotland. We come to your home, office or roadside. Same-day and 24/7 emergency service available, all major tyre brands stocked.",
+    "description": "Professional mobile tyre fitting across Dubai and Central Dubai. We come to your home, office or roadside. Same-day and 24/7 emergency service available, all major tyre brands stocked.",
     "url": SITE_URL,
     "telephone": "04 000 0000",
     "priceRange": "AED AED ",
@@ -52,7 +52,7 @@ const schemas = [
           "itemOffered": {
             "@type": "Service",
             "name": "Emergency Mobile Tyre Fitting",
-            "description": "24/7 emergency tyre fitting at your location across Dubai and Central Scotland."
+            "description": "24/7 emergency tyre fitting at your location across Dubai and Central Dubai."
           }
         },
         {
@@ -76,7 +76,7 @@ const schemas = [
           "itemOffered": {
             "@type": "Service",
             "name": "Puncture Repair",
-            "description": "Fast on-site puncture repairs across Greater Dubai and Central Scotland."
+            "description": "Fast on-site puncture repairs across Greater Dubai and Central Dubai."
           }
         },
         {
@@ -92,7 +92,7 @@ const schemas = [
           "itemOffered": {
             "@type": "Service",
             "name": "Fleet Tyre Management",
-            "description": "Comprehensive mobile tyre services for commercial fleets across Dubai and Central Scotland."
+            "description": "Comprehensive mobile tyre services for commercial fleets across Dubai and Central Dubai."
           }
         }
       ]
@@ -171,7 +171,7 @@ const schemas = [
         "name": "What areas of Dubai do you cover for mobile tyre fitting?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "We cover all of Dubai  -  City Centre, West End, East End, South Side and Portobello  -  plus Livingston, Bathgate, Linlithgow, Broxburn, Dalkeith, Bonnyrigg, Penicuik and across Central Scotland."
+          "text": "We cover all of Dubai  -  City Centre, West End, East End, South Side and Portobello  -  plus Livingston, Bathgate, Linlithgow, Broxburn, Dalkeith, Bonnyrigg, Penicuik and across Central Dubai."
         }
       },
       {
@@ -195,7 +195,7 @@ const schemas = [
         "name": "Do you offer emergency roadside tyre fitting in Dubai?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Yes, we provide 24/7 emergency mobile tyre fitting across Dubai and Central Scotland. If you have a blowout or puncture, call 04 000 0000 and we will come to you  -  day or night."
+          "text": "Yes, we provide 24/7 emergency mobile tyre fitting across Dubai and Central Dubai. If you have a blowout or puncture, call 04 000 0000 and we will come to you  -  day or night."
         }
       }
     ]
