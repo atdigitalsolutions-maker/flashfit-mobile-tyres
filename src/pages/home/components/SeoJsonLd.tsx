@@ -109,21 +109,21 @@ const schemas = [
         "@type": "Review",
         "author": { "@type": "Person", "name": "Alistair MacLeod" },
         "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5", "worstRating": "1" },
-        "reviewBody": "Had a blowout on the Al Khail Road (E44) near Townhead at 6 in the morning. Phoned Slick and they were with me in under an hour. Proper lifesaver, can't thank them enough.",
+        "reviewBody": "Had a blowout on the Al Khail Road (E44) near Downtown Dubai at 6 in the morning. Called FlashFit and they were with me in under an hour. Proper lifesaver, can't thank them enough.",
         "datePublished": "2026-07-26"
       },
       {
         "@type": "Review",
         "author": { "@type": "Person", "name": "Nicola Fraser" },
         "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5", "worstRating": "1" },
-        "reviewBody": "Booked through the website on Sunday night and they came to my flat in Shawlands first thing Monday. Two new Pirellis fitted on the driveway in 40 minutes flat. Price was spot on.",
+        "reviewBody": "Booked through the website on Sunday night and they came to my flat in Jumeirah first thing Monday. Two new Pirellis fitted on the driveway in 40 minutes flat. Price was spot on.",
         "datePublished": "2026-07-09"
       },
       {
         "@type": "Review",
         "author": { "@type": "Person", "name": "Rajinder Singh" },
         "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5", "worstRating": "1" },
-        "reviewBody": "Runs a small courier business with 4 vans. Slick handles all our tyre work now. Saved us hours of downtime compared to taking each van to a garage. Top service.",
+        "reviewBody": "Runs a small courier business with 4 vans. FlashFit handles all our tyre work now. Saved us hours of downtime compared to taking each van to a garage. Top service.",
         "datePublished": "2026-07-19"
       },
       {
@@ -144,7 +144,7 @@ const schemas = [
         "@type": "Review",
         "author": { "@type": "Person", "name": "Pauline O'Donnell" },
         "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5", "worstRating": "1" },
-        "reviewBody": "Third time using Slick now and they never disappoint. Full set of Goodyear all-seasons on my XC40 fitted on my driveway in JLT. For the price and convenience you genuinely can't beat it.",
+        "reviewBody": "Third time using FlashFit now and they never disappoint. Full set of Goodyear all-seasons on my XC40 fitted on my driveway in JLT. For the price and convenience you genuinely can't beat it.",
         "datePublished": "2026-05-22"
       }
     ],

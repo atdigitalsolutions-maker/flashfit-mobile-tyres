@@ -48,7 +48,7 @@ export default function Footer() {
                 <i className="ri-car-line text-white text-base"></i>
               </div>
               <span className="text-lg font-bold text-white">
-                Slick<span className="text-cyan-400">Mobile</span>Tyres
+                FlashFit<span className="text-cyan-400">Mobile</span>Tyres
               </span>
             </div>
             <p className="text-gray-400 text-sm leading-relaxed max-w-xs mb-8">

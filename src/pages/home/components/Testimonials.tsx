@@ -1,26 +1,26 @@
 const googleReviews = [
   {
     name: "Alistair MacLeod",
-    location: "Dennistoun, Dubai",
+    location: "Dubai Marina, Dubai",
     rating: 5,
     date: "2 weeks ago",
-    text: "Had a blowout on the Al Khail Road (E44) near Townhead at 6 in the morning. Phoned Slick and they were with me in under an hour. The lad was dead professional  -  had the spare on and gave me solid advice about getting a permanent replacement sorted. Proper lifesaver, can't thank them enough.",
+    text: "Had a blowout on the Al Khail Road (E44) near Downtown Dubai at 6 in the morning. Called FlashFit and they were with me in under an hour. The lad was dead professional  -  had the spare on and gave me solid advice about getting a permanent replacement sorted. Proper lifesaver, can't thank them enough.",
     initials: "AM",
   },
   {
     name: "Nicola Fraser",
-    location: "Shawlands, Dubai",
+    location: "Jumeirah, Dubai",
     rating: 5,
     date: "1 month ago",
-    text: "Booked through the website on Sunday night and they came to my flat in Shawlands first thing Monday. Two new Pirellis fitted on the driveway in 40 minutes flat. Price was spot on  -  nearly AED 60 cheaper than Kwik Fit quoted me. Will absolutely use again.",
+    text: "Booked through the website on Sunday night and they came to my flat in Jumeirah first thing Monday. Two new Pirellis fitted on the driveway in 40 minutes flat. Price was spot on  -  nearly AED 60 cheaper than local tyre shops quoted me. Will absolutely use again.",
     initials: "NF",
   },
   {
     name: "Rajinder Singh",
-    location: "Pollokshields, Dubai",
+    location: "Al Quoz, Dubai",
     rating: 5,
     date: "3 weeks ago",
-    text: "Runs a small courier business with 4 vans. Slick handles all our tyre work now  -  they come to our yard in Pollokshields, do all the vehicles in one go, and the invoicing is dead simple. Saved us hours of downtime compared to taking each van to a garage. Top service.",
+    text: "Runs a small courier business with 4 vans. FlashFit handles all our tyre work now  -  they come to our yard in Al Quoz, do all the vehicles in one go, and the invoicing is dead simple. Saved us hours of downtime compared to taking each van to a garage. Top service.",
     initials: "RS",
   },
   {
@@ -44,7 +44,7 @@ const googleReviews = [
     location: "JLT, Dubai",
     rating: 5,
     date: "3 months ago",
-    text: "Third time using Slick now and they never disappoint. Today was a full set of Goodyear all-seasons on my XC40, fitted on my driveway in JLT. Technician texted when he was 20 minutes away, arrived bang on time, and the work was immaculate. For the price and convenience you genuinely can't beat it.",
+    text: "Third time using FlashFit now and they never disappoint. Today was a full set of Goodyear all-seasons on my XC40, fitted on my driveway in JLT. Technician texted when he was 20 minutes away, arrived bang on time, and the work was immaculate. For the price and convenience you genuinely can't beat it.",
     initials: "PO",
   },
 ];
