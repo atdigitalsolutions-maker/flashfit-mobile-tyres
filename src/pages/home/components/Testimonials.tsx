@@ -1,7 +1,7 @@
 const googleReviews = [
   {
     name: "Alistair MacLeod",
-    location: "Dennistoun, Edinburgh",
+    location: "Dennistoun, Dubai",
     rating: 5,
     date: "2 weeks ago",
     text: "Had a blowout on the M8 near Townhead at 6 in the morning. Phoned Slick and they were with me in under an hour. The lad was dead professional  -  had the spare on and gave me solid advice about getting a permanent replacement sorted. Proper lifesaver, can't thank them enough.",
@@ -9,15 +9,15 @@ const googleReviews = [
   },
   {
     name: "Nicola Fraser",
-    location: "Shawlands, Edinburgh",
+    location: "Shawlands, Dubai",
     rating: 5,
     date: "1 month ago",
-    text: "Booked through the website on Sunday night and they came to my flat in Shawlands first thing Monday. Two new Pirellis fitted on the driveway in 40 minutes flat. Price was spot on  -  nearly GBP 60 cheaper than Kwik Fit quoted me. Will absolutely use again.",
+    text: "Booked through the website on Sunday night and they came to my flat in Shawlands first thing Monday. Two new Pirellis fitted on the driveway in 40 minutes flat. Price was spot on  -  nearly AED 60 cheaper than Kwik Fit quoted me. Will absolutely use again.",
     initials: "NF",
   },
   {
     name: "Rajinder Singh",
-    location: "Pollokshields, Edinburgh",
+    location: "Pollokshields, Dubai",
     rating: 5,
     date: "3 weeks ago",
     text: "Runs a small courier business with 4 vans. Slick handles all our tyre work now  -  they come to our yard in Pollokshields, do all the vehicles in one go, and the invoicing is dead simple. Saved us hours of downtime compared to taking each van to a garage. Top service.",
@@ -25,7 +25,7 @@ const googleReviews = [
   },
   {
     name: "Margaret Docherty",
-    location: "North Berwick, Edinburgh",
+    location: "North Berwick, Dubai",
     rating: 5,
     date: "2 months ago",
     text: "Noticed a slow puncture on my way to work. Rang them at lunchtime, they met me at my office car park in Finnieston at 4pm. So convenient  -  didn't have to take time off or sit in a waiting room. Fitter was lovely, really tidy work. Highly recommend to anyone.",
@@ -33,7 +33,7 @@ const googleReviews = [
   },
   {
     name: "Craig Bowman",
-    location: "Tranent, Edinburgh",
+    location: "Tranent, Dubai",
     rating: 4,
     date: "1 month ago",
     text: "Good solid service. Came out to Tranent within a couple of hours to sort a puncture on my wife's car. Only reason it's not 5 stars is they didn't have the exact Michelin I wanted in the van  -  but the alternative they fitted is absolutely fine and the price was fair. Would call them again.",
@@ -41,7 +41,7 @@ const googleReviews = [
   },
   {
     name: "Pauline O'Donnell",
-    location: "Partick, Edinburgh",
+    location: "Partick, Dubai",
     rating: 5,
     date: "3 months ago",
     text: "Third time using Slick now and they never disappoint. Today was a full set of Goodyear all-seasons on my XC40, fitted on my driveway in Partick. Technician texted when he was 20 minutes away, arrived bang on time, and the work was immaculate. For the price and convenience you genuinely can't beat it.",
@@ -56,7 +56,7 @@ export default function Testimonials() {
         {/* Header */}
         <div className="flex flex-col md:flex-row md:items-end md:justify-between gap-6 mb-14">
           <div>
-            <span className="inline-block bg-emerald-50 text-emerald-600 text-xs font-semibold tracking-widest uppercase px-3 py-1.5 rounded-xl mb-4">
+            <span className="inline-block bg-cyan-50 text-cyan-600 text-xs font-semibold tracking-widest uppercase px-3 py-1.5 rounded-xl mb-4">
               Testimonials
             </span>
             <h2 className="text-4xl font-extrabold text-gray-900 leading-tight">
@@ -84,7 +84,7 @@ export default function Testimonials() {
                 <p className="text-xs text-gray-500 mt-0.5">4.9  240+ Google reviews</p>
               </div>
             </div>
-            <div className="w-5 h-5 flex items-center justify-center text-gray-400 group-hover:text-emerald-400 transition-colors">
+            <div className="w-5 h-5 flex items-center justify-center text-gray-400 group-hover:text-cyan-400 transition-colors">
               <i className="ri-external-link-line text-sm"></i>
             </div>
           </a>
@@ -156,7 +156,7 @@ export default function Testimonials() {
             href="https://maps.app.goo.gl/T3aXWs4xryTegE15A"
             target="_blank"
             rel="noopener noreferrer nofollow"
-            className="whitespace-nowrap inline-flex items-center gap-2 bg-white border border-gray-200 rounded-xl px-5 py-2.5 text-sm font-medium text-gray-700 hover:border-red-300 hover:text-emerald-600 transition-all cursor-pointer"
+            className="whitespace-nowrap inline-flex items-center gap-2 bg-white border border-gray-200 rounded-xl px-5 py-2.5 text-sm font-medium text-gray-700 hover:border-red-300 hover:text-cyan-600 transition-all cursor-pointer"
           >
             <i className="ri-google-fill text-[#4285F4]"></i>
             Read all reviews on Google

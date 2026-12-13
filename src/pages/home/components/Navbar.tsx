@@ -45,7 +45,7 @@ export default function Navbar() {
             <button
               key={link}
               onClick={() => scrollTo(link)}
-              className={`text-sm font-medium transition-colors cursor-pointer whitespace-nowrap hover:text-emerald-400 ${
+              className={`text-sm font-medium transition-colors cursor-pointer whitespace-nowrap hover:text-cyan-400 ${
                 scrolled || !isHome ? "text-gray-700" : "text-white/90"
               }`}
             >
@@ -54,33 +54,33 @@ export default function Navbar() {
           ))}
           <Link
             to="/articles"
-            className={`text-sm font-medium transition-colors cursor-pointer whitespace-nowrap hover:text-emerald-400 ${
+            className={`text-sm font-medium transition-colors cursor-pointer whitespace-nowrap hover:text-cyan-400 ${
               scrolled || !isHome ? "text-gray-700" : "text-white/90"
-            } ${isArticles ? "text-emerald-400" : ""}`}
+            } ${isArticles ? "text-cyan-400" : ""}`}
           >
             Articles
           </Link>
           <Link
             to="/locations"
-            className={`text-sm font-medium transition-colors cursor-pointer whitespace-nowrap hover:text-emerald-400 ${
+            className={`text-sm font-medium transition-colors cursor-pointer whitespace-nowrap hover:text-cyan-400 ${
               scrolled || !isHome ? "text-gray-700" : "text-white/90"
-            } ${isLocations ? "text-emerald-400" : ""}`}
+            } ${isLocations ? "text-cyan-400" : ""}`}
           >
             Locations
           </Link>
           <Link
             to="/areas"
-            className={`text-sm font-medium transition-colors cursor-pointer whitespace-nowrap hover:text-emerald-400 ${
+            className={`text-sm font-medium transition-colors cursor-pointer whitespace-nowrap hover:text-cyan-400 ${
               scrolled || !isHome ? "text-gray-700" : "text-white/90"
-            } ${isAreas ? "text-emerald-400" : ""}`}
+            } ${isAreas ? "text-cyan-400" : ""}`}
           >
             Areas
           </Link>
           <Link
             to="/contact"
-            className={`text-sm font-medium transition-colors cursor-pointer whitespace-nowrap hover:text-emerald-400 ${
+            className={`text-sm font-medium transition-colors cursor-pointer whitespace-nowrap hover:text-cyan-400 ${
               scrolled || !isHome ? "text-gray-700" : "text-white/90"
-            } ${isContact ? "text-emerald-400" : ""}`}
+            } ${isContact ? "text-cyan-400" : ""}`}
           >
             Contact
           </Link>
@@ -92,7 +92,7 @@ export default function Navbar() {
             href="https://www.facebook.com/profile.php?id=61571859642813"
             target="_blank"
             rel="noopener noreferrer nofollow"
-            className={`flex items-center justify-center w-9 h-9 rounded-xl transition-colors cursor-pointer hover:text-emerald-400 ${
+            className={`flex items-center justify-center w-9 h-9 rounded-xl transition-colors cursor-pointer hover:text-cyan-400 ${
               scrolled || !isHome ? "text-gray-500" : "text-white/70"
             }`}
             aria-label="Facebook"
@@ -100,19 +100,19 @@ export default function Navbar() {
             <i className="ri-facebook-fill text-base"></i>
           </a>
           <a
-            href="tel:0131 322 1736"
-            className="lg:hidden flex items-center justify-center w-10 h-10 bg-emerald-600 text-white hover:bg-emerald-500 transition-colors text-white rounded-xl cursor-pointer flex-shrink-0"
-            aria-label="Call 0131 322 1736"
+            href="tel:04 000 0000"
+            className="lg:hidden flex items-center justify-center w-10 h-10 bg-cyan-500 text-white hover:bg-cyan-400 transition-colors text-white rounded-xl cursor-pointer flex-shrink-0"
+            aria-label="Call 04 000 0000"
           >
             <i className="ri-phone-line text-lg"></i>
           </a>
 
           <a
-            href="tel:0131 322 1736"
-            className="hidden lg:flex items-center gap-2 bg-emerald-600 text-white hover:bg-emerald-500 transition-colors text-white text-sm font-semibold px-5 py-2.5 rounded-xl whitespace-nowrap cursor-pointer flex-shrink-0"
+            href="tel:04 000 0000"
+            className="hidden lg:flex items-center gap-2 bg-cyan-500 text-white hover:bg-cyan-400 transition-colors text-white text-sm font-semibold px-5 py-2.5 rounded-xl whitespace-nowrap cursor-pointer flex-shrink-0"
           >
             <i className="ri-phone-line"></i>
-            0131 322 1736
+            04 000 0000
           </a>
         </div>
 
@@ -132,7 +132,7 @@ export default function Navbar() {
             <button
               key={link}
               onClick={() => scrollTo(link)}
-              className="text-left text-sm font-medium text-gray-700 hover:text-emerald-400 cursor-pointer whitespace-nowrap"
+              className="text-left text-sm font-medium text-gray-700 hover:text-cyan-400 cursor-pointer whitespace-nowrap"
             >
               {link}
             </button>
@@ -140,37 +140,37 @@ export default function Navbar() {
           <Link
             to="/articles"
             onClick={() => setMenuOpen(false)}
-            className="text-left text-sm font-medium text-gray-700 hover:text-emerald-400 cursor-pointer whitespace-nowrap"
+            className="text-left text-sm font-medium text-gray-700 hover:text-cyan-400 cursor-pointer whitespace-nowrap"
           >
             Articles
           </Link>
           <Link
             to="/locations"
             onClick={() => setMenuOpen(false)}
-            className="text-left text-sm font-medium text-gray-700 hover:text-emerald-400 cursor-pointer whitespace-nowrap"
+            className="text-left text-sm font-medium text-gray-700 hover:text-cyan-400 cursor-pointer whitespace-nowrap"
           >
             Locations
           </Link>
           <Link
             to="/areas"
             onClick={() => setMenuOpen(false)}
-            className="text-left text-sm font-medium text-gray-700 hover:text-emerald-400 cursor-pointer whitespace-nowrap"
+            className="text-left text-sm font-medium text-gray-700 hover:text-cyan-400 cursor-pointer whitespace-nowrap"
           >
             Areas
           </Link>
           <Link
             to="/contact"
             onClick={() => setMenuOpen(false)}
-            className="text-left text-sm font-medium text-gray-700 hover:text-emerald-400 cursor-pointer whitespace-nowrap"
+            className="text-left text-sm font-medium text-gray-700 hover:text-cyan-400 cursor-pointer whitespace-nowrap"
           >
             Contact
           </Link>
           <a
-            href="tel:0131 322 1736"
-            className="flex items-center gap-2 bg-emerald-600 text-white text-white text-sm font-semibold px-5 py-2.5 rounded-xl w-fit cursor-pointer whitespace-nowrap"
+            href="tel:04 000 0000"
+            className="flex items-center gap-2 bg-cyan-500 text-white text-white text-sm font-semibold px-5 py-2.5 rounded-xl w-fit cursor-pointer whitespace-nowrap"
           >
             <i className="ri-phone-line"></i>
-            0131 322 1736
+            04 000 0000
           </a>
         </div>
       )}

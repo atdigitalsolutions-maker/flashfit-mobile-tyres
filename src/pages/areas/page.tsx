@@ -2,7 +2,7 @@ import { useState, useMemo } from "react";
 import { Link } from "react-router-dom";
 import { areas } from "@/mocks/areas";
 
-const SITE_URL = import.meta.env.VITE_SITE_URL ?? "https://www.kingmobiletyres.co.uk";
+const SITE_URL = import.meta.env.VITE_SITE_URL ?? "https://www.allstatesautoshippers.com";
 
 export default function AreasPage() {
   const [query, setQuery] = useState("");
@@ -27,13 +27,13 @@ export default function AreasPage() {
           "@graph": [
             {
               "@type": "CollectionPage",
-              "name": "Mobile Tyre Fitting Coverage Areas | King Mobile Tyres",
-              "description": "Discover all areas covered by King Mobile Tyres across Edinburgh and Central Scotland. Mobile tyre fitting at your home, office or roadside across 12 locations.",
-              "url": `${import.meta.env.VITE_SITE_URL ?? "https://www.kingmobiletyres.co.uk"}/areas`,
+              "name": "Mobile Tyre Fitting Coverage Areas | FlashFit Mobile Tyres",
+              "description": "Discover all areas covered by FlashFit Mobile Tyres across Dubai and Central Scotland. Mobile tyre fitting at your home, office or roadside across 12 locations.",
+              "url": `${import.meta.env.VITE_SITE_URL ?? "https://www.allstatesautoshippers.com"}/areas`,
               "publisher": {
                 "@type": "Organization",
-                "name": "King Mobile Tyres",
-                "url": import.meta.env.VITE_SITE_URL ?? "https://www.kingmobiletyres.co.uk"
+                "name": "FlashFit Mobile Tyres",
+                "url": import.meta.env.VITE_SITE_URL ?? "https://www.allstatesautoshippers.com"
               }
             },
             {
@@ -43,13 +43,13 @@ export default function AreasPage() {
                   "@type": "ListItem",
                   "position": 1,
                   "name": "Home",
-                  "item": `${import.meta.env.VITE_SITE_URL ?? "https://www.kingmobiletyres.co.uk"}/`
+                  "item": `${import.meta.env.VITE_SITE_URL ?? "https://www.allstatesautoshippers.com"}/`
                 },
                 {
                   "@type": "ListItem",
                   "position": 2,
                   "name": "Coverage Areas",
-                  "item": `${import.meta.env.VITE_SITE_URL ?? "https://www.kingmobiletyres.co.uk"}/areas`
+                  "item": `${import.meta.env.VITE_SITE_URL ?? "https://www.allstatesautoshippers.com"}/areas`
                 }
               ]
             }
@@ -61,8 +61,8 @@ export default function AreasPage() {
       <section className="relative w-full bg-slate-950 pt-32 pb-16 md:pt-40 md:pb-24">
         <div className="absolute inset-0 opacity-15">
           <img
-            src="https://images.unsplash.com/photo-1625047509168-a7026f36de04?auto=format&fit=crop&w=1200&q=80"
-            alt="Edinburgh coverage area map aerial view"
+            src="https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?auto=format&fit=crop&w=1200&q=80"
+            alt="Dubai coverage area map aerial view"
             className="w-full h-full object-cover"
           />
         </div>
@@ -79,7 +79,7 @@ export default function AreasPage() {
             Areas We Cover
           </h1>
           <p className="text-gray-400 text-sm md:text-base max-w-xl leading-relaxed mb-8">
-            From our Edinburgh depot in Edinburgh, our mobile fitting vans cover the entire Greater Edinburgh
+            From our Dubai depot in Dubai, our mobile fitting vans cover the entire Greater Dubai
             area and beyond. Every area gets dedicated local service.
           </p>
           <div className="flex flex-col sm:flex-row items-start sm:items-center gap-3 max-w-md">
@@ -90,7 +90,7 @@ export default function AreasPage() {
                 value={query}
                 onChange={(e) => setQuery(e.target.value)}
                 placeholder="Search areas..."
-                className="w-full rounded-xl border border-gray-700 bg-white/5 text-white text-sm pl-10 pr-5 py-3 placeholder-gray-500 focus:border-emerald-400 focus:ring-2 focus:ring-red-500/20 outline-none transition-all"
+                className="w-full rounded-xl border border-gray-700 bg-white/5 text-white text-sm pl-10 pr-5 py-3 placeholder-gray-500 focus:border-cyan-400 focus:ring-2 focus:ring-red-500/20 outline-none transition-all"
               />
             </div>
             {query && (
@@ -125,13 +125,13 @@ export default function AreasPage() {
                   <div className="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent" />
                   <div className="absolute bottom-3 left-4">
                     <span className="inline-flex items-center gap-1 bg-white/90 text-gray-900 text-xs font-semibold px-2.5 py-1 rounded-xl backdrop-blur-sm">
-                      <i className="ri-map-pin-line text-emerald-400"></i>
+                      <i className="ri-map-pin-line text-cyan-400"></i>
                       {area.population}
                     </span>
                   </div>
                 </div>
                 <div className="p-5">
-                  <h3 className="text-lg font-bold text-gray-900 mb-2 group-hover:text-emerald-600 transition-colors">
+                  <h3 className="text-lg font-bold text-gray-900 mb-2 group-hover:text-cyan-600 transition-colors">
                     {area.name}
                   </h3>
                   <p className="text-sm text-gray-500 leading-relaxed mb-4 line-clamp-2">
@@ -147,7 +147,7 @@ export default function AreasPage() {
                       </span>
                     ))}
                   </div>
-                  <div className="flex items-center gap-1 text-sm font-semibold text-emerald-600">
+                  <div className="flex items-center gap-1 text-sm font-semibold text-cyan-600">
                     <span>View area page</span>
                     <i className="ri-arrow-right-line group-hover:translate-x-1 transition-transform"></i>
                   </div>
@@ -172,15 +172,15 @@ export default function AreasPage() {
             Do not See Your Area?
           </h2>
           <p className="text-gray-400 text-sm md:text-base max-w-lg mx-auto mb-8">
-            We cover a much wider area than listed above. If you are in or around Edinburgh,
+            We cover a much wider area than listed above. If you are in or around Dubai,
             chances are we can reach you. Give us a call to confirm.
           </p>
           <a
-            href="tel:0131 322 1736"
-            className="inline-flex items-center gap-2 bg-emerald-600 text-white hover:bg-emerald-500 text-white text-sm font-semibold px-7 py-3.5 rounded-xl transition-colors cursor-pointer whitespace-nowrap"
+            href="tel:04 000 0000"
+            className="inline-flex items-center gap-2 bg-cyan-500 text-white hover:bg-cyan-400 text-white text-sm font-semibold px-7 py-3.5 rounded-xl transition-colors cursor-pointer whitespace-nowrap"
           >
             <i className="ri-phone-line"></i>
-            Call 0131 322 1736
+            Call 04 000 0000
           </a>
         </div>
       </section>

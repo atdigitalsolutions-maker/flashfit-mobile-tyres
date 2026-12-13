@@ -1,16 +1,16 @@
-const SITE_URL = import.meta.env.VITE_SITE_URL ?? "https://www.kingmobiletyres.co.uk";
+const SITE_URL = import.meta.env.VITE_SITE_URL ?? "https://www.allstatesautoshippers.com";
 
 const articlesListSchema = {
   "@context": "https://schema.org",
   "@graph": [
     {
       "@type": "CollectionPage",
-      "name": "Mobile Tyre Fitting Articles &amp; Guides | King Mobile Tyres",
-      "description": "Expert guides, tips, and local tyre fitting information from King Mobile Tyres. 60+ articles covering mobile tyre fitting across the UK.",
+      "name": "Mobile Tyre Fitting Articles &amp; Guides | FlashFit Mobile Tyres",
+      "description": "Expert guides, tips, and local tyre fitting information from FlashFit Mobile Tyres. 60+ articles covering mobile tyre fitting across the UAE.",
       "url": `${SITE_URL}/articles`,
       "publisher": {
         "@type": "Organization",
-        "name": "King Mobile Tyres",
+        "name": "FlashFit Mobile Tyres",
         "url": SITE_URL
       }
     },

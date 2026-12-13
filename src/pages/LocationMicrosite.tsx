@@ -14,9 +14,9 @@ export default function LocationMicrosite() {
     .slice(0, 12);
 
   useEffect(() => {
-    document.title = `24/7 Mobile Tyre Fitting ${location.name} (${location.postcodes}) | King Mobile Tyres`;
+    document.title = `24/7 Mobile Tyre Fitting ${location.name} (${location.postcodes}) | FlashFit Mobile Tyres`;
     const metaDesc = document.querySelector('meta[name="description"]');
-    const descText = `Fast 24/7 mobile tyre fitting & emergency puncture repairs in ${location.name} (${location.postcodes}) and along ${location.keyRoads}. Call King Mobile Tyres on 0131 322 1736.`;
+    const descText = `Fast 24/7 mobile tyre fitting & emergency puncture repairs in ${location.name} (${location.postcodes}) and along ${location.keyRoads}. Call FlashFit Mobile Tyres on 04 000 0000.`;
     if (metaDesc) {
       metaDesc.setAttribute("content", descText);
     }
@@ -27,24 +27,24 @@ export default function LocationMicrosite() {
       <header className="sticky top-0 z-50 bg-slate-900/95 border-b border-slate-800 px-4 py-3">
         <div className="max-w-6xl mx-auto flex items-center justify-between">
           <Link to="/" className="font-extrabold text-xl tracking-tight">
-            King <span className="text-emerald-400">Mobile Tyres</span>
+            FlashFit <span className="text-cyan-400">Mobile Tyres</span>
           </Link>
           <a
-            href="tel:0131 322 1736"
-            className="bg-emerald-600 text-white hover:bg-emerald-500 text-white font-bold px-4 py-2 rounded-xl text-sm sm:text-base"
+            href="tel:04 000 0000"
+            className="bg-cyan-500 text-white hover:bg-cyan-400 text-white font-bold px-4 py-2 rounded-xl text-sm sm:text-base"
           >
-            Call 24/7: 0131 322 1736
+            Call 24/7: 04 000 0000
           </a>
         </div>
       </header>
 
       <section className="max-w-6xl mx-auto px-4 py-14 sm:py-20 text-center">
-        <span className="inline-block bg-emerald-600 text-white/20 text-emerald-300 border border-emerald-400/30 px-3 py-1 rounded-xl text-xs font-semibold uppercase tracking-wider mb-4">
+        <span className="inline-block bg-cyan-500 text-white/20 text-cyan-300 border border-cyan-400/30 px-3 py-1 rounded-xl text-xs font-semibold uppercase tracking-wider mb-4">
           {location.region}  {location.postcodes}
         </span>
         <h1 className="text-3xl sm:text-5xl font-extrabold leading-tight mb-4">
           24/7 Mobile Tyre Fitting in{" "}
-          <span className="text-emerald-400">{location.name}</span>
+          <span className="text-cyan-400">{location.name}</span>
         </h1>
         <p className="text-gray-300 max-w-2xl mx-auto text-base sm:text-lg mb-8">
           Emergency tyre replacement, mobile puncture repairs, and locking wheel
@@ -54,10 +54,10 @@ export default function LocationMicrosite() {
         </p>
         <div className="flex flex-col sm:flex-row gap-4 justify-center">
           <a
-            href="tel:0131 322 1736"
-            className="bg-emerald-600 text-white hover:bg-emerald-500 text-white font-bold px-8 py-4 rounded-xl text-lg"
+            href="tel:04 000 0000"
+            className="bg-cyan-500 text-white hover:bg-cyan-400 text-white font-bold px-8 py-4 rounded-xl text-lg"
           >
-            Call Now: 0131 322 1736
+            Call Now: 04 000 0000
           </a>
           <Link
             to="/#quote"
@@ -116,8 +116,8 @@ export default function LocationMicrosite() {
 
       <footer className="border-t border-slate-800 py-8 text-center text-gray-500 text-sm px-4">
         <p>
-          (c) {new Date().getFullYear()} King Mobile Tyres {" "}
-          kingmobiletyres.co.uk  24/7 Dispatch: 0131 322 1736
+          (c) {new Date().getFullYear()} FlashFit Mobile Tyres {" "}
+          allstatesautoshippers.com  24/7 Dispatch: 04 000 0000
         </p>
       </footer>
     </div>

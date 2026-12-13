@@ -33,7 +33,7 @@ export default function ArticlePage() {
         <img
           src={article.image}
           alt={article.title}
-          title={`${article.title} | King Mobile Tyres`}
+          title={`${article.title} | FlashFit Mobile Tyres`}
           className="w-full h-full object-cover object-top"
         />
         <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-black/20 to-transparent"></div>
@@ -44,9 +44,9 @@ export default function ArticlePage() {
         <div className="max-w-3xl mx-auto px-6 md:px-10 py-10 md:py-14">
           {/* Breadcrumb */}
           <nav className="flex items-center gap-2 text-xs text-gray-400 mb-6 flex-wrap">
-            <Link to="/" className="hover:text-emerald-400 transition-colors">Home</Link>
+            <Link to="/" className="hover:text-cyan-400 transition-colors">Home</Link>
             <i className="ri-arrow-right-s-line"></i>
-            <Link to="/articles" className="hover:text-emerald-400 transition-colors">Articles</Link>
+            <Link to="/articles" className="hover:text-cyan-400 transition-colors">Articles</Link>
             <i className="ri-arrow-right-s-line"></i>
             <span className="text-gray-600 line-clamp-1">{article.title}</span>
           </nav>
@@ -72,7 +72,7 @@ export default function ArticlePage() {
           </h1>
 
           {/* Excerpt */}
-          <p className="text-base text-gray-600 leading-relaxed mb-8 border-l-4 border-emerald-400 pl-4 italic">
+          <p className="text-base text-gray-600 leading-relaxed mb-8 border-l-4 border-cyan-400 pl-4 italic">
             {article.excerpt}
           </p>
 
@@ -84,7 +84,7 @@ export default function ArticlePage() {
               prose-p:text-gray-700 prose-p:leading-relaxed prose-p:text-sm prose-p:md:text-base
               prose-strong:text-gray-900 prose-strong:font-semibold
               prose-ul:text-sm prose-ul:md:text-base prose-li:text-gray-700 prose-li:leading-relaxed
-              prose-a:text-emerald-600 prose-a:no-underline hover:prose-a:underline"
+              prose-a:text-cyan-600 prose-a:no-underline hover:prose-a:underline"
             dangerouslySetInnerHTML={{ __html: article.content }}
           />
 
@@ -99,26 +99,26 @@ export default function ArticlePage() {
 
           {/* Author */}
           <div className="flex items-center gap-4 mt-8 p-5 bg-gray-50 rounded-xl">
-            <div className="w-12 h-12 flex items-center justify-center bg-emerald-600 text-white rounded-xl shrink-0">
+            <div className="w-12 h-12 flex items-center justify-center bg-cyan-500 text-white rounded-xl shrink-0">
               <i className="ri-car-line text-white text-xl"></i>
             </div>
             <div>
               <p className="text-sm font-bold text-gray-900">{article.author}</p>
-              <p className="text-xs text-gray-500">Professional mobile tyre fitting experts serving Edinburgh and Central Scotland.</p>
+              <p className="text-xs text-gray-500">Professional mobile tyre fitting experts serving Dubai and Central Scotland.</p>
             </div>
           </div>
 
           {/* CTA */}
-          <div className="mt-10 p-6 bg-emerald-600 text-white rounded-xl text-center">
+          <div className="mt-10 p-6 bg-cyan-500 text-white rounded-xl text-center">
             <h3 className="text-lg font-black text-white mb-2">Need Mobile Tyre Fitting?</h3>
-            <p className="text-red-100 text-sm mb-4">We come to your home, office or roadside  -  anywhere in Edinburgh and Central Scotland.</p>
+            <p className="text-red-100 text-sm mb-4">We come to your home, office or roadside  -  anywhere in Dubai and Central Scotland.</p>
             <div className="flex flex-col sm:flex-row gap-3 justify-center">
               <a
-                href="tel:0131 322 1736"
-                className="bg-white text-emerald-600 font-bold text-sm px-5 py-2.5 rounded-xl hover:bg-emerald-50 transition-colors whitespace-nowrap cursor-pointer flex items-center justify-center gap-2"
+                href="tel:04 000 0000"
+                className="bg-white text-cyan-600 font-bold text-sm px-5 py-2.5 rounded-xl hover:bg-cyan-50 transition-colors whitespace-nowrap cursor-pointer flex items-center justify-center gap-2"
               >
                 <i className="ri-phone-line"></i>
-                0131 322 1736
+                04 000 0000
               </a>
             </div>
           </div>
@@ -138,7 +138,7 @@ export default function ArticlePage() {
             <div className="text-center mt-10">
               <Link
                 to="/articles"
-                className="inline-flex items-center gap-2 text-sm font-semibold text-emerald-600 hover:text-red-700 cursor-pointer whitespace-nowrap"
+                className="inline-flex items-center gap-2 text-sm font-semibold text-cyan-600 hover:text-red-700 cursor-pointer whitespace-nowrap"
               >
                 <i className="ri-arrow-left-line"></i>
                 Back to all articles

@@ -1,5 +1,5 @@
 const areas = [
-  "Edinburgh City Centre",
+  "Dubai City Centre",
   "Leith",
   "Corstorphine",
   "Morningside",
@@ -29,7 +29,7 @@ export default function Coverage() {
         className="absolute inset-0 bg-cover bg-center"
         style={{
           backgroundImage:
-            "url('https://images.unsplash.com/photo-1568605117036-5fe5e7bab0b7?auto=format&fit=crop&w=1200&q=80')",
+            "url('https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1200&q=80')",
         }}
       />
       <div className="absolute inset-0 bg-slate-950/80" />
@@ -44,18 +44,18 @@ export default function Coverage() {
             <h2 className="text-5xl md:text-6xl font-extrabold text-white leading-tight mb-6">
               We Cover
               <br />
-              <span className="text-emerald-300">Edinburgh &amp; Central Scotland.</span>
+              <span className="text-cyan-300">Dubai &amp; Central Scotland.</span>
             </h2>
             <p className="text-white/60 text-base leading-relaxed mb-10 max-w-md">
-              With our Edinburgh depot and mobile units across the Central Belt, we serve Greater Edinburgh
+              With our Dubai depot and mobile units across the Central Belt, we serve Greater Dubai
               and surrounding towns. Call us to confirm availability and get an instant quote.
             </p>
             <a
-              href="tel:0131 322 1736"
-              className="inline-flex items-center gap-3 bg-emerald-600 text-white hover:bg-emerald-500 transition-colors text-white font-semibold px-8 py-4 rounded-xl cursor-pointer whitespace-nowrap"
+              href="tel:04 000 0000"
+              className="inline-flex items-center gap-3 bg-cyan-500 text-white hover:bg-cyan-400 transition-colors text-white font-semibold px-8 py-4 rounded-xl cursor-pointer whitespace-nowrap"
             >
               <i className="ri-phone-line"></i>
-              Call 0131 322 1736
+              Call 04 000 0000
             </a>
           </div>
 
@@ -68,12 +68,12 @@ export default function Coverage() {
               {areas.map((area) => (
                 <span
                   key={area}
-                  className="bg-white/10 hover:bg-emerald-600 text-white/80 transition-colors text-white/80 text-sm font-medium px-4 py-2 rounded-xl cursor-default"
+                  className="bg-white/10 hover:bg-cyan-500 text-white/80 transition-colors text-white/80 text-sm font-medium px-4 py-2 rounded-xl cursor-default"
                 >
                   {area}
                 </span>
               ))}
-              <span className="bg-emerald-600 text-white/30 border border-emerald-400/40 text-red-300 text-sm font-semibold px-4 py-2 rounded-xl">
+              <span className="bg-cyan-500 text-white/30 border border-cyan-400/40 text-red-300 text-sm font-semibold px-4 py-2 rounded-xl">
                 + many more
               </span>
             </div>

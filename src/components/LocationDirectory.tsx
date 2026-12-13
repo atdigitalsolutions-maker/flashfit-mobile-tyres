@@ -2,20 +2,20 @@ import { Link } from "react-router-dom";
 import { locationMicrosites } from "../data/locations";
 
 export default function LocationDirectory() {
-  const regions = ["Edinburgh", "West Lothian", "Midlothian", "East Lothian"] as const;
+  const regions = ["New Dubai & Marina", "Central & Downtown", "Deira & North Dubai", "Dubailand & South Corridors"] as const;
   return (
     <section className="bg-slate-950 text-white py-16 px-4 border-t border-slate-800">
       <div className="max-w-6xl mx-auto">
         <h2 className="text-2xl sm:text-3xl font-extrabold text-center mb-2">
-          Areas We Cover Across Edinburgh & The Lothians
+          Areas We Cover Across Dubai & UAE
         </h2>
         <p className="text-gray-400 text-center mb-10 text-sm sm:text-base">
-          Click any town or district below for 24/7 local mobile tyre fitting & roadside call-out (0131 322 1736)
+          Click any town or district below for 24/7 local mobile tyre fitting & roadside call-out (04 000 0000)
         </p>
         <div className="space-y-10">
           {regions.map((region) => (
             <div key={region}>
-              <h3 className="text-lg font-bold text-emerald-400 mb-3 border-b border-slate-800 pb-2">
+              <h3 className="text-lg font-bold text-cyan-400 mb-3 border-b border-slate-800 pb-2">
                 {region} Mobile Tyre Fitting
               </h3>
               <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-2.5">

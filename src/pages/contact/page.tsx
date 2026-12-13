@@ -1,15 +1,15 @@
 import { Link } from "react-router-dom";
 
-const SITE_URL = import.meta.env.VITE_SITE_URL ?? "https://www.kingmobiletyres.co.uk";
+const SITE_URL = import.meta.env.VITE_SITE_URL ?? "https://www.allstatesautoshippers.com";
 
 const location = {
-  name: "Edinburgh Depot",
-  address: "Edinburgh & The Lothians",
-  city: "Edinburgh",
+  name: "Dubai Depot",
+  address: "Dubai & UAE",
+  city: "Dubai",
   postcode: "",
-  phone: "0131 322 1736",
+  phone: "04 000 0000",
   mapEmbed:
-    "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2239.8770761008627!2d-4.1090357236173025!3d55.847447773119384!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x488841f91f1a10f9%3A0x5a8ab73cabc54922!2sSlick%20Mobile%20Tyres!5e0!3m2!1sen!2suk!4v1788333739415!5m2!1sen!2suk",
+    "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2239.8770761008627!2d-4.1090357236173025!3d55.847447773119384!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x488841f91f1a10f9%3A0x5a8ab73cabc54922!2sSlick%20Mobile%20Tyres!5e0!3m2!1sen!2sUAE!4v1788333739415!5m2!1sen!2sUAE",
   mapUrl: "https://maps.app.goo.gl/T3aXWs4xryTegE15A",
 };
 
@@ -17,8 +17,8 @@ const contactCards = [
   {
     icon: "ri-phone-line",
     title: "Call Us",
-    lines: ["0131 322 1736"],
-    action: "tel:0131 322 1736",
+    lines: ["04 000 0000"],
+    action: "tel:04 000 0000",
     actionText: "Call Now",
   },
   {
@@ -36,7 +36,7 @@ const schema = {
     {
       "@type": "AutoRepair",
       "@id": `${SITE_URL}/#localbusiness`,
-      name: `King Mobile Tyres`,
+      name: `FlashFit Mobile Tyres`,
       address: {
         "@type": "PostalAddress",
         streetAddress: location.address,
@@ -64,11 +64,11 @@ const schema = {
           closes: "23:59",
         },
       ],
-      priceRange: "GBP GBP ",
+      priceRange: "AED AED ",
       areaServed: [
         {
           "@type": "City",
-          name: "Edinburgh",
+          name: "Dubai",
         },
         {
           "@type": "City",
@@ -118,7 +118,7 @@ const schema = {
           "@type": "Review",
           author: { "@type": "Person", "name": "Nicola Fraser" },
           reviewRating: { "@type": "Rating", "ratingValue": "5", "bestRating": "5", "worstRating": "1" },
-          reviewBody: "Two new Pirellis fitted on the driveway in 40 minutes flat. Price was spot on  -  nearly GBP 60 cheaper than Kwik Fit.",
+          reviewBody: "Two new Pirellis fitted on the driveway in 40 minutes flat. Price was spot on  -  nearly AED 60 cheaper than Kwik Fit.",
           datePublished: "2026-07-09",
         },
         {
@@ -162,7 +162,7 @@ export default function ContactPage() {
       <section className="relative w-full bg-slate-950 pt-32 pb-16 md:pt-40 md:pb-24">
         <div className="absolute inset-0 opacity-15">
           <img
-            src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=1200&q=80"
+            src="https://images.unsplash.com/photo-1625047509168-a7026f36de04?auto=format&fit=crop&w=1200&q=80"
             alt="Tyre fitting workshop"
             className="w-full h-full object-cover"
           />
@@ -194,7 +194,7 @@ export default function ContactPage() {
                 key={card.title}
                 className="bg-white rounded-xl border border-gray-100 p-6 md:p-7 hover:shadow-lg transition-shadow"
               >
-                <div className="w-11 h-11 flex items-center justify-center bg-emerald-600 text-white rounded-xl mb-4">
+                <div className="w-11 h-11 flex items-center justify-center bg-cyan-500 text-white rounded-xl mb-4">
                   <i className={`${card.icon} text-white text-lg`}></i>
                 </div>
                 <h3 className="text-base font-bold text-gray-900 mb-3">{card.title}</h3>
@@ -206,7 +206,7 @@ export default function ContactPage() {
                 {card.action && (
                   <a
                     href={card.action}
-                    className="inline-flex items-center gap-1.5 text-sm font-semibold text-emerald-600 hover:text-red-700 transition-colors cursor-pointer whitespace-nowrap"
+                    className="inline-flex items-center gap-1.5 text-sm font-semibold text-cyan-600 hover:text-red-700 transition-colors cursor-pointer whitespace-nowrap"
                   >
                     {card.actionText}
                     <i className="ri-arrow-right-line"></i>
@@ -222,14 +222,14 @@ export default function ContactPage() {
       <section className="w-full py-16 md:py-24">
         <div className="max-w-7xl mx-auto px-6 md:px-10">
           <div className="text-center mb-12">
-            <span className="inline-block text-xs font-semibold tracking-widest uppercase text-emerald-400 mb-3">
+            <span className="inline-block text-xs font-semibold tracking-widest uppercase text-cyan-400 mb-3">
               Our Depot
             </span>
             <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-3">
-              Visit Us in Edinburgh
+              Visit Us in Dubai
             </h2>
             <p className="text-gray-500 text-sm md:text-base max-w-lg mx-auto">
-              Our fully equipped depot in Edinburgh, Edinburgh. Call ahead or just drop by.
+              Our fully equipped depot in Dubai, Dubai. Call ahead or just drop by.
             </p>
           </div>
 
@@ -252,16 +252,16 @@ export default function ContactPage() {
                 <h3 className="text-base font-bold text-gray-900 mb-2">{location.name}</h3>
                 <div className="flex flex-col gap-1.5 text-sm text-gray-600 mb-5">
                   <div className="flex items-start gap-2">
-                    <i className="ri-map-pin-line text-emerald-400 mt-0.5"></i>
+                    <i className="ri-map-pin-line text-cyan-400 mt-0.5"></i>
                     <span>
                       {location.address}<br />{location.city}, {location.postcode}
                     </span>
                   </div>
                   <a
                     href={`tel:${location.phone.replace(/\s/g, "")}`}
-                    className="flex items-center gap-2 hover:text-emerald-600 transition-colors cursor-pointer"
+                    className="flex items-center gap-2 hover:text-cyan-600 transition-colors cursor-pointer"
                   >
-                    <i className="ri-phone-line text-emerald-400"></i>
+                    <i className="ri-phone-line text-cyan-400"></i>
                     {location.phone}
                   </a>
                 </div>
@@ -270,7 +270,7 @@ export default function ContactPage() {
                     href={location.mapUrl}
                     target="_blank"
                     rel="noopener noreferrer nofollow"
-                    className="inline-flex items-center gap-1.5 text-sm font-semibold text-emerald-600 hover:text-red-700 transition-colors cursor-pointer"
+                    className="inline-flex items-center gap-1.5 text-sm font-semibold text-cyan-600 hover:text-red-700 transition-colors cursor-pointer"
                   >
                     <i className="ri-direction-line"></i>
                     Get Directions
@@ -319,13 +319,13 @@ export default function ContactPage() {
           </a>
 
           <p className="text-gray-400 text-xs mt-4">
-            It only takes a minute and helps support a local Edinburgh business.
+            It only takes a minute and helps support a local Dubai business.
           </p>
         </div>
       </section>
 
       {/* Emergency CTA */}
-      <section className="w-full py-14 md:py-20 bg-emerald-600 text-white">
+      <section className="w-full py-14 md:py-20 bg-cyan-500 text-white">
         <div className="max-w-7xl mx-auto px-6 md:px-10 text-center">
           <div className="w-14 h-14 flex items-center justify-center bg-white/20 rounded-xl mx-auto mb-5">
             <i className="ri-phone-line text-white text-2xl"></i>
@@ -339,11 +339,11 @@ export default function ContactPage() {
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
             <a
-              href="tel:0131 322 1736"
-              className="inline-flex items-center gap-2 bg-white hover:bg-gray-100 text-emerald-600 text-sm font-semibold px-7 py-3.5 rounded-xl transition-colors cursor-pointer whitespace-nowrap"
+              href="tel:04 000 0000"
+              className="inline-flex items-center gap-2 bg-white hover:bg-gray-100 text-cyan-600 text-sm font-semibold px-7 py-3.5 rounded-xl transition-colors cursor-pointer whitespace-nowrap"
             >
               <i className="ri-phone-line"></i>
-              0131 322 1736
+              04 000 0000
             </a>
           </div>
         </div>
