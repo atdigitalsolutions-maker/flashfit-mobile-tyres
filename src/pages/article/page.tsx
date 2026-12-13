@@ -114,11 +114,11 @@ export default function ArticlePage() {
             <p className="text-red-100 text-sm mb-4">We come to your home, office or roadside  -  anywhere in Edinburgh and Central Scotland.</p>
             <div className="flex flex-col sm:flex-row gap-3 justify-center">
               <a
-                href="tel:0131 381 8852"
+                href="tel:0131 322 1736"
                 className="bg-white text-emerald-600 font-bold text-sm px-5 py-2.5 rounded-xl hover:bg-emerald-50 transition-colors whitespace-nowrap cursor-pointer flex items-center justify-center gap-2"
               >
                 <i className="ri-phone-line"></i>
-                0131 381 8852
+                0131 322 1736
               </a>
             </div>
           </div>

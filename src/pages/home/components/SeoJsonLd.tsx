@@ -8,7 +8,7 @@ const schemas = [
     "name": "King Mobile Tyres",
     "description": "Professional mobile tyre fitting across Edinburgh and Central Scotland. We come to your home, office or roadside. Same-day and 24/7 emergency service available, all major tyre brands stocked.",
     "url": SITE_URL,
-    "telephone": "0131 381 8852",
+    "telephone": "0131 322 1736",
     "priceRange": "GBP GBP ",
     "currenciesAccepted": "GBP",
     "paymentAccepted": "Cash, Credit Card, Debit Card",
@@ -195,7 +195,7 @@ const schemas = [
         "name": "Do you offer emergency roadside tyre fitting in Edinburgh?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Yes, we provide 24/7 emergency mobile tyre fitting across Edinburgh and Central Scotland. If you have a blowout or puncture, call 0131 381 8852 and we will come to you  -  day or night."
+          "text": "Yes, we provide 24/7 emergency mobile tyre fitting across Edinburgh and Central Scotland. If you have a blowout or puncture, call 0131 322 1736 and we will come to you  -  day or night."
         }
       }
     ]

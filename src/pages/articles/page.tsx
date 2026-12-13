@@ -32,7 +32,7 @@ export default function ArticlesPage() {
       <section className="relative w-full bg-slate-950 pt-32 pb-16 overflow-hidden">
         <div className="absolute inset-0 opacity-20">
           <img
-            src="https://unsplash.comphoto-1503376780353-7e6692767b70?auto=format&fit=crop&w=1200&q=80"
+            src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1200&q=80"
             alt="Mobile tyre fitting articles and guides"
             className="w-full h-full object-cover object-top"
           />
@@ -134,11 +134,11 @@ export default function ArticlesPage() {
               Book a Fitting
             </Link>
             <a
-              href="tel:0131 381 8852"
+              href="tel:0131 322 1736"
               className="border-2 border-white text-white font-bold text-sm px-6 py-3 rounded-xl hover:bg-emerald-500 transition-colors whitespace-nowrap cursor-pointer flex items-center justify-center gap-2"
             >
               <i className="ri-phone-line"></i>
-              0131 381 8852
+              0131 322 1736
             </a>
           </div>
         </div>

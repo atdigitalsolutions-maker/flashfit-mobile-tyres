@@ -33,7 +33,7 @@ export const articles: Article[] = [
     author: "King Mobile Tyres",
     publishedAt: "2026-03-15",
     readTime: 5,
-    image: "https://unsplash.comphoto-1580273916550-e323be2ae537?auto=format&fit=crop&w=1600&q=80",
+    image: "https://images.unsplash.com/photo-1580273916550-e323be2ae537?auto=format&fit=crop&w=1600&q=80",
     metaDescription: "Need mobile tyre fitting in London? King Mobile Tyres offers same-day service across all London boroughs. We come to your home, office or roadside. Call now.",
     content: `<h2>Professional Mobile Tyre Fitting Across All London Boroughs</h2>
 <p>Finding reliable <strong>mobile tyre fitting in London</strong> has never been easier. King Mobile Tyres operates across every London borough  -  from Croydon and Bromley in the south to Enfield and Barnet in the north. Whether you're in Central London, the East End or the suburbs, our fully equipped vans reach you fast.</p>
@@ -61,7 +61,7 @@ export const articles: Article[] = [
     author: "King Mobile Tyres",
     publishedAt: "2026-03-12",
     readTime: 5,
-    image: "https://unsplash.comphoto-1619642751034-765dfdf7c58e?auto=format&fit=crop&w=1200&q=80",
+    image: "https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?auto=format&fit=crop&w=1200&q=80",
     metaDescription: "Mobile tyre fitting in Manchester with same-day service. We cover all of Greater Manchester including Salford, Trafford, Stockport and Bury. Call today.",
     content: `<h2>Mobile Tyre Fitting Across Greater Manchester</h2>
 <p>King Mobile Tyres provides professional <strong>mobile tyre fitting in Manchester</strong> and across the whole of Greater Manchester. From the city centre to Salford Quays, Trafford Park, Didsbury and Chorlton, our technicians are strategically based to reach you quickly wherever you are.</p>
@@ -88,7 +88,7 @@ export const articles: Article[] = [
     author: "King Mobile Tyres",
     publishedAt: "2026-03-10",
     readTime: 5,
-    image: "https://unsplash.comphoto-1486262715619-67b85e0b08d3?auto=format&fit=crop&w=1200&q=80",
+    image: "https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?auto=format&fit=crop&w=1200&q=80",
     metaDescription: "Mobile tyre fitting in Birmingham and across the West Midlands. Same-day service at your home, office or roadside. All major brands. Book now.",
     content: `<h2>Professional Mobile Tyre Fitting in Birmingham</h2>
 <p><strong>Mobile tyre fitting in Birmingham</strong> is now faster and more convenient than ever with King Mobile Tyres. We cover all Birmingham postcodes  -  B1 through to B45  -  as well as the wider West Midlands including Solihull, Wolverhampton, Coventry, Walsall, Dudley, and West Bromwich.</p>
@@ -115,7 +115,7 @@ export const articles: Article[] = [
     author: "King Mobile Tyres",
     publishedAt: "2026-03-08",
     readTime: 4,
-    image: "https://unsplash.comphoto-1530046339160-ce3e530c7d2f?auto=format&fit=crop&w=1200&q=80",
+    image: "https://images.unsplash.com/photo-1530046339160-ce3e530c7d2f?auto=format&fit=crop&w=1200&q=80",
     metaDescription: "Mobile tyre fitting in Leeds and across West Yorkshire. Fast response, all major brands, free balancing. Serving Leeds, Bradford, Harrogate and Wakefield.",
     content: `<h2>Mobile Tyre Fitting in Leeds and West Yorkshire</h2>
 <p>King Mobile Tyres brings professional <strong>mobile tyre fitting to Leeds</strong> and the wider West Yorkshire area. Whether you're in LS1 in the city centre or out in the suburbs of Headingley, Roundhay, Morley or Garforth, our mobile technicians come to your exact location.</p>
@@ -142,7 +142,7 @@ export const articles: Article[] = [
     author: "King Mobile Tyres",
     publishedAt: "2026-03-05",
     readTime: 4,
-    image: "https://unsplash.comphoto-1625047509168-a7026f36de04?auto=format&fit=crop&w=1200&q=80",
+    image: "https://images.unsplash.com/photo-1625047509168-a7026f36de04?auto=format&fit=crop&w=1200&q=80",
     metaDescription: "Mobile tyre fitting in Sheffield and South Yorkshire. Fast same-day service at your home, office or roadside. All major brands. Call today.",
     content: `<h2>Mobile Tyre Fitting Across Sheffield</h2>
 <p>King Mobile Tyres provides professional <strong>mobile tyre fitting in Sheffield</strong> and throughout South Yorkshire. Sheffield's hilly terrain and busy road network  -  including the M1, A57 Parkway, and the inner ring road  -  can be demanding on tyres, and we're here to help whenever you need us.</p>
@@ -169,7 +169,7 @@ export const articles: Article[] = [
     author: "King Mobile Tyres",
     publishedAt: "2026-03-03",
     readTime: 4,
-    image: "https://unsplash.comphoto-1503376780353-7e6692767b70?auto=format&fit=crop&w=1200&q=80",
+    image: "https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1200&q=80",
     metaDescription: "Mobile tyre fitting in Bristol and across the South West. Same-day service at your home or workplace. All major brands, free balancing. Call today.",
     content: `<h2>Professional Mobile Tyre Fitting in Bristol</h2>
 <p>Need <strong>mobile tyre fitting in Bristol</strong>? King Mobile Tyres has you covered. We serve all Bristol postcodes  -  BS1 through to BS16, BS20, BS23, and BS37  -  as well as Filton, Yate, Thornbury, and the wider South Gloucestershire area.</p>
@@ -196,7 +196,7 @@ export const articles: Article[] = [
     author: "King Mobile Tyres",
     publishedAt: "2026-02-28",
     readTime: 4,
-    image: "https://unsplash.comphoto-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=1200&q=80",
+    image: "https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=1200&q=80",
     metaDescription: "Mobile tyre fitting in Edinburgh and across Central Scotland. Same-day service at your home, office or roadside. All major tyre brands. Book today.",
     content: `<h2>Mobile Tyre Fitting Across Edinburgh and Central Scotland</h2>
 <p>King Mobile Tyres brings fast, professional <strong>mobile tyre fitting to Edinburgh</strong> and the Central Belt of Scotland. We cover all Edinburgh postcodes  -  G1 through to G78  -  plus Livingston, Loanhead, Dalkeith, Broxburn, Bathgate, and the wider Edinburgh & Lothians region.</p>
@@ -223,7 +223,7 @@ export const articles: Article[] = [
     author: "King Mobile Tyres",
     publishedAt: "2026-02-25",
     readTime: 4,
-    image: "https://unsplash.comphoto-1568605117036-5fe5e7bab0b7?auto=format&fit=crop&w=1200&q=80",
+    image: "https://images.unsplash.com/photo-1568605117036-5fe5e7bab0b7?auto=format&fit=crop&w=1200&q=80",
     metaDescription: "Mobile tyre fitting in Edinburgh and the Lothians. Fast same-day service across all EH postcodes. All major brands. Call our freephone today.",
     content: `<h2>Professional Mobile Tyre Fitting in Edinburgh</h2>
 <p>King Mobile Tyres offers fast, professional <strong>mobile tyre fitting in Edinburgh</strong> across all EH postcodes. From the Old Town and New Town to Morningside, Leith, Portobello, and Musselburgh, our technicians come directly to your location.</p>
@@ -250,7 +250,7 @@ export const articles: Article[] = [
     author: "King Mobile Tyres",
     publishedAt: "2026-02-22",
     readTime: 4,
-    image: "https://unsplash.comphoto-1580273916550-e323be2ae537?auto=format&fit=crop&w=1600&q=80",
+    image: "https://images.unsplash.com/photo-1580273916550-e323be2ae537?auto=format&fit=crop&w=1600&q=80",
     metaDescription: "Mobile tyre fitting in Liverpool and Merseyside. Same-day service across all L postcodes plus Wirral, Knowsley, St Helens and Sefton. Call today.",
     content: `<h2>Mobile Tyre Fitting Across Liverpool and Merseyside</h2>
 <p>King Mobile Tyres provides professional <strong>mobile tyre fitting in Liverpool</strong> and across Merseyside. We cover all Liverpool L postcodes as well as Wirral, Sefton, Knowsley, and St Helens  -  the full breadth of the Merseyside region.</p>
@@ -277,7 +277,7 @@ export const articles: Article[] = [
     author: "King Mobile Tyres",
     publishedAt: "2026-02-20",
     readTime: 4,
-    image: "https://unsplash.comphoto-1619642751034-765dfdf7c58e?auto=format&fit=crop&w=1200&q=80",
+    image: "https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?auto=format&fit=crop&w=1200&q=80",
     metaDescription: "Mobile tyre fitting in Newcastle and the North East. Fast same-day service across Gateshead, Sunderland, Durham and beyond. All major brands. Book now.",
     content: `<h2>Mobile Tyre Fitting Across Newcastle and the North East</h2>
 <p>King Mobile Tyres provides professional <strong>mobile tyre fitting in Newcastle</strong> and throughout the North East. We cover Newcastle city centre, Gateshead, Sunderland, South Shields, North Shields, Tynemouth, and the wider Tyne and Wear conurbation.</p>
@@ -304,7 +304,7 @@ export const articles: Article[] = [
     author: "King Mobile Tyres",
     publishedAt: "2026-02-18",
     readTime: 4,
-    image: "https://unsplash.comphoto-1486262715619-67b85e0b08d3?auto=format&fit=crop&w=1200&q=80",
+    image: "https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?auto=format&fit=crop&w=1200&q=80",
     metaDescription: "Mobile tyre fitting in Nottingham and the East Midlands. Same-day service across NG postcodes, Derby, Leicester and surrounding areas. Call today.",
     content: `<h2>Mobile Tyre Fitting Across Nottingham and the East Midlands</h2>
 <p>King Mobile Tyres brings professional <strong>mobile tyre fitting to Nottingham</strong> and the wider East Midlands region. We cover all Nottingham NG postcodes, Derby DE postcodes, and Leicester LE postcodes  -  making us the most comprehensive mobile tyre service in the East Midlands.</p>
@@ -331,7 +331,7 @@ export const articles: Article[] = [
     author: "King Mobile Tyres",
     publishedAt: "2026-02-15",
     readTime: 4,
-    image: "https://unsplash.comphoto-1530046339160-ce3e530c7d2f?auto=format&fit=crop&w=1200&q=80",
+    image: "https://images.unsplash.com/photo-1530046339160-ce3e530c7d2f?auto=format&fit=crop&w=1200&q=80",
     metaDescription: "Mobile tyre fitting in Cardiff and South Wales. Same-day service across CF postcodes, Newport, Swansea and the South Wales valleys. Call today.",
     content: `<h2>Mobile Tyre Fitting Across Cardiff and South Wales</h2>
 <p>King Mobile Tyres provides professional <strong>mobile tyre fitting in Cardiff</strong> and throughout South Wales. We cover all Cardiff CF postcodes, Newport, Swansea, the Rhondda and Cynon Valleys, and the Vale of Glamorgan.</p>
@@ -358,7 +358,7 @@ export const articles: Article[] = [
     author: "King Mobile Tyres",
     publishedAt: "2026-02-12",
     readTime: 6,
-    image: "https://unsplash.comphoto-1625047509168-a7026f36de04?auto=format&fit=crop&w=1200&q=80",
+    image: "https://images.unsplash.com/photo-1625047509168-a7026f36de04?auto=format&fit=crop&w=1200&q=80",
     metaDescription: "Got a flat tyre or blowout? Follow our step-by-step guide to stay safe and get back on the road fast with King Mobile Tyres emergency fitting service.",
     content: `<h2>Staying Safe After a Flat Tyre or Blowout</h2>
 <p>A <strong>flat tyre emergency</strong> is one of the most stressful situations any driver can face, particularly on a busy road or motorway. Knowing what to do immediately can make the difference between a minor inconvenience and a dangerous accident. The most important first step is to stay calm  -  do not brake sharply or swerve.</p>
@@ -385,7 +385,7 @@ export const articles: Article[] = [
     author: "King Mobile Tyres",
     publishedAt: "2026-02-10",
     readTime: 5,
-    image: "https://unsplash.comphoto-1503376780353-7e6692767b70?auto=format&fit=crop&w=1200&q=80",
+    image: "https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1200&q=80",
     metaDescription: "Can your punctured tyre be repaired or does it need replacing? Find out what affects repairability, industry standards, and how our mobile puncture repair service works.",
     content: `<h2>Can a Punctured Tyre Be Repaired?</h2>
 <p>The answer depends on where the puncture is and how large the hole is. According to British Standard BSAU 159, a <strong>tyre puncture</strong> can only be safely repaired if the damage is in the central three-quarters of the tread  -  the crown area. Damage to the sidewall or shoulder of the tyre cannot be repaired safely, and the tyre must be replaced.</p>
@@ -412,7 +412,7 @@ export const articles: Article[] = [
     author: "King Mobile Tyres",
     publishedAt: "2026-02-08",
     readTime: 6,
-    image: "https://unsplash.comphoto-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=1200&q=80",
+    image: "https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=1200&q=80",
     metaDescription: "How mobile tyre management reduces fleet downtime and costs. Learn about scheduled tyre services, priority response, and fleet contracts from King Mobile Tyres.",
     content: `<h2>The True Cost of Poor Fleet Tyre Management</h2>
 <p>For businesses operating fleets of cars, vans, or lorries, <strong>fleet tyre management</strong> is one of the most significant operational costs  -  yet it's often handled reactively rather than proactively. A single vehicle off the road due to a tyre issue can cost a business hundreds of pounds in lost productivity, missed deliveries, and emergency call-out fees.</p>
@@ -439,7 +439,7 @@ export const articles: Article[] = [
     author: "King Mobile Tyres",
     publishedAt: "2026-02-05",
     readTime: 5,
-    image: "https://unsplash.comphoto-1568605117036-5fe5e7bab0b7?auto=format&fit=crop&w=1200&q=80",
+    image: "https://images.unsplash.com/photo-1568605117036-5fe5e7bab0b7?auto=format&fit=crop&w=1200&q=80",
     metaDescription: "Why does wheel balancing matter? Learn the symptoms of unbalanced wheels, the risks of ignoring it, and how our mobile balancing service works.",
     content: `<h2>What Is Wheel Balancing?</h2>
 <p><strong>Wheel balancing</strong> is the process of equalising the weight distribution of a tyre and wheel assembly so it rotates evenly at speed. Even new tyres are not perfectly uniform in weight, and even small imbalances become significant forces at motorway speeds. A wheel that is out of balance by as little as 7 grams can cause noticeable vibration at 70mph.</p>
@@ -466,7 +466,7 @@ export const articles: Article[] = [
     author: "King Mobile Tyres",
     publishedAt: "2026-02-02",
     readTime: 5,
-    image: "https://unsplash.comphoto-1580273916550-e323be2ae537?auto=format&fit=crop&w=1600&q=80",
+    image: "https://images.unsplash.com/photo-1580273916550-e323be2ae537?auto=format&fit=crop&w=1600&q=80",
     metaDescription: "Mobile tyre fitting vs garage: cost, convenience, speed and quality compared. Find out why thousands of UK drivers are switching to mobile tyre services.",
     content: `<h2>Convenience: Mobile Tyre Fitting Wins Easily</h2>
 <p>The biggest advantage of <strong>mobile tyre fitting</strong> over a traditional garage is convenience. With a mobile service, you choose the time and location  -  your driveway, your workplace car park, or even a roadside breakdown. You don't need to drive on a damaged tyre, arrange alternative transport, or sit in a waiting room. For busy professionals, parents, and anyone with a tight schedule, mobile fitting is a game-changer.</p>
@@ -493,7 +493,7 @@ export const articles: Article[] = [
     author: "King Mobile Tyres",
     publishedAt: "2026-01-30",
     readTime: 5,
-    image: "https://unsplash.comphoto-1619642751034-765dfdf7c58e?auto=format&fit=crop&w=1200&q=80",
+    image: "https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?auto=format&fit=crop&w=1200&q=80",
     metaDescription: "How does mobile tyre fitting work? From booking to completion, we explain every step of the process so you know exactly what to expect from King Mobile Tyres.",
     content: `<h2>Step 1: Book by Phone</h2>
 <p>The process starts with a simple booking. Just call our freephone number and provide your vehicle registration (so we can identify the correct tyre size), your location (home address, postcode, or what3words), and your preferred time slot. We'll confirm your booking by text with the technician's ETA.</p>
@@ -520,7 +520,7 @@ export const articles: Article[] = [
     author: "King Mobile Tyres",
     publishedAt: "2026-01-28",
     readTime: 5,
-    image: "https://unsplash.comphoto-1486262715619-67b85e0b08d3?auto=format&fit=crop&w=1200&q=80",
+    image: "https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?auto=format&fit=crop&w=1200&q=80",
     metaDescription: "How do you know when tyres need replacing? Learn the legal tread depth limit (1.6mm), visual warning signs, and when to call King Mobile Tyres for a mobile replacement.",
     content: `<h2>The Legal Minimum Tread Depth in the UK</h2>
 <p>In the UK, the legal minimum <strong>tyre tread depth</strong> is 1.6mm across the central three-quarters of the tread, around the full circumference. Driving with tyres below this limit carries a fine of up to GBP 2,500 and three penalty points per tyre  -  plus the serious safety risks of reduced grip in wet conditions. Most safety experts recommend replacing tyres before they reach 3mm depth, where wet-weather performance degrades significantly.</p>
@@ -547,7 +547,7 @@ export const articles: Article[] = [
     author: "King Mobile Tyres",
     publishedAt: "2026-01-25",
     readTime: 5,
-    image: "https://unsplash.comphoto-1530046339160-ce3e530c7d2f?auto=format&fit=crop&w=1200&q=80",
+    image: "https://images.unsplash.com/photo-1530046339160-ce3e530c7d2f?auto=format&fit=crop&w=1200&q=80",
     metaDescription: "What do the numbers on your tyre mean? Our complete guide explains tyre width, aspect ratio, rim diameter, load index, and speed rating in plain English.",
     content: `<h2>Decoding the Numbers on Your Tyre Sidewall</h2>
 <p>Every tyre has a sequence of numbers and letters on the sidewall that tells you exactly what type of tyre it is. For example: <strong>205/55 R16 91V</strong>. Let's break this down. The first number  -  205  -  is the tyre width in millimetres, measured from sidewall to sidewall. The second number  -  55  -  is the aspect ratio, the height of the sidewall as a percentage of the width. So a 55 series tyre has a sidewall height of 55% of 205mm, which is approximately 113mm.</p>
@@ -574,7 +574,7 @@ export const articles: Article[] = [
     author: "King Mobile Tyres",
     publishedAt: "2026-01-22",
     readTime: 4,
-    image: "https://unsplash.comphoto-1625047509168-a7026f36de04?auto=format&fit=crop&w=1200&q=80",
+    image: "https://images.unsplash.com/photo-1625047509168-a7026f36de04?auto=format&fit=crop&w=1200&q=80",
     metaDescription: "Why does tyre pressure matter? Learn the correct PSI for your car, the risks of under and over-inflation, and how to check your tyres properly at home.",
     content: `<h2>Why Correct Tyre Pressure Matters</h2>
 <p>Maintaining the correct <strong>tyre pressure</strong> is one of the easiest and most important things a driver can do. Under-inflated tyres generate excessive heat, wear faster on the outer edges, reduce fuel efficiency by up to 3%, and increase the risk of a blowout. Over-inflated tyres wear faster in the centre, reduce the contact patch (reducing grip), and create a harsher ride with less ability to absorb road impacts.</p>
@@ -601,7 +601,7 @@ export const articles: Article[] = [
     author: "King Mobile Tyres",
     publishedAt: "2026-01-20",
     readTime: 5,
-    image: "https://unsplash.comphoto-1503376780353-7e6692767b70?auto=format&fit=crop&w=1200&q=80",
+    image: "https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1200&q=80",
     metaDescription: "How long should car tyres last? We explain expected mileage, the factors that affect tyre lifespan, and tips to make your tyres last longer.",
     content: `<h2>Average Tyre Lifespan in the UK</h2>
 <p>The average <strong>tyre lifespan</strong> in the UK is approximately 20,000 - 25,000 miles for the front tyres of a front-wheel-drive car, and up to 40,000 miles for rear tyres. Premium brand tyres from manufacturers like Michelin and Continental often last longer than budget alternatives due to advanced rubber compounds and tread designs. However, lifespan varies enormously based on individual driving habits, vehicle type, and road conditions.</p>
@@ -628,7 +628,7 @@ export const articles: Article[] = [
     author: "King Mobile Tyres",
     publishedAt: "2026-01-18",
     readTime: 5,
-    image: "https://unsplash.comphoto-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=1200&q=80",
+    image: "https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=1200&q=80",
     metaDescription: "A simple tyre safety check routine for UK drivers. Learn how to check tread depth, pressure, sidewall condition, and when to call King Mobile Tyres.",
     content: `<h2>Your Monthly Tyre Safety Routine</h2>
 <p>Your tyres are the only contact point between your vehicle and the road, yet most drivers never check them between garage services. A monthly <strong>tyre safety check</strong> takes less than 5 minutes and could save your life. Here's exactly what to look for.</p>
@@ -655,7 +655,7 @@ export const articles: Article[] = [
     author: "King Mobile Tyres",
     publishedAt: "2026-01-15",
     readTime: 5,
-    image: "https://unsplash.comphoto-1568605117036-5fe5e7bab0b7?auto=format&fit=crop&w=1200&q=80",
+    image: "https://images.unsplash.com/photo-1568605117036-5fe5e7bab0b7?auto=format&fit=crop&w=1200&q=80",
     metaDescription: "How to choose the right tyres for your car in the UK. Our guide covers size, season, brand tier, wet grip, fuel efficiency, and how to balance quality with budget.",
     content: `<h2>Start With the Right Size</h2>
 <p>The first rule of <strong>choosing tyres</strong> is getting the right size for your vehicle. Never fit a different size from what's specified  -  it affects speedometer accuracy, handling, clearances, and can invalidate your insurance. Your correct tyre size is printed on the sidewall of your current tyres (e.g., 205/55 R16) and in your owner's manual. When you book with King Mobile Tyres, we look up the correct size from your registration plate.</p>
@@ -682,7 +682,7 @@ export const articles: Article[] = [
     author: "King Mobile Tyres",
     publishedAt: "2026-01-12",
     readTime: 4,
-    image: "https://unsplash.comphoto-1580273916550-e323be2ae537?auto=format&fit=crop&w=1600&q=80",
+    image: "https://images.unsplash.com/photo-1580273916550-e323be2ae537?auto=format&fit=crop&w=1600&q=80",
     metaDescription: "What to look for when searching for mobile tyre fitting near you. Tips on vetting local mobile tyre services, comparing prices, and getting the best deal.",
     content: `<h2>What to Look for in a Local Mobile Tyre Service</h2>
 <p>When searching for <strong>mobile tyre fitting near me</strong>, the volume of options can be overwhelming. Not all mobile tyre services are equal  -  here's what separates the good from the great. First, check that the company is fully insured for mobile tyre fitting specifically. Ask for evidence of public liability insurance if needed  -  a legitimate operator will have no hesitation providing this.</p>
@@ -709,7 +709,7 @@ export const articles: Article[] = [
     author: "King Mobile Tyres",
     publishedAt: "2026-01-10",
     readTime: 6,
-    image: "https://unsplash.comphoto-1619642751034-765dfdf7c58e?auto=format&fit=crop&w=1200&q=80",
+    image: "https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?auto=format&fit=crop&w=1200&q=80",
     metaDescription: "Winter tyres vs all-season tyres for UK drivers. We compare grip, performance, cost, and practicality to help you decide which is right for your situation.",
     content: `<h2>The Case for Winter Tyres in the UK</h2>
 <p>Many UK drivers dismiss <strong>winter tyres</strong> as unnecessary given our relatively mild climate  -  but this overlooks the key advantage of winter tyres, which isn't just snow performance. Winter tyres use a different rubber compound that remains supple below 7C, whereas summer tyre rubber becomes stiffer in cold weather, reducing grip. The UK sees temperatures below 7C for many months of the year, particularly at night.</p>
@@ -736,7 +736,7 @@ export const articles: Article[] = [
     author: "King Mobile Tyres",
     publishedAt: "2026-01-08",
     readTime: 5,
-    image: "https://unsplash.comphoto-1486262715619-67b85e0b08d3?auto=format&fit=crop&w=1200&q=80",
+    image: "https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?auto=format&fit=crop&w=1200&q=80",
     metaDescription: "Budget vs premium tyres in the UK: stopping distance, fuel economy, longevity compared. We look at the real data to help you decide if premium tyres are worth it.",
     content: `<h2>What the Safety Data Shows</h2>
 <p>The debate over <strong>budget vs premium tyres</strong> is not just about brand loyalty  -  there is measurable data behind it. In independent testing by organisations like TV SD and Euro NCAP's tyre partners, the differences in wet braking performance between premium and budget tyres can be significant. Tests consistently show premium tyres stopping up to 10 - 18 metres shorter than budget alternatives when braking from 80km/h on wet roads.</p>
@@ -763,7 +763,7 @@ export const articles: Article[] = [
     author: "King Mobile Tyres",
     publishedAt: "2026-01-05",
     readTime: 6,
-    image: "https://unsplash.comphoto-1530046339160-ce3e530c7d2f?auto=format&fit=crop&w=1200&q=80",
+    image: "https://images.unsplash.com/photo-1530046339160-ce3e530c7d2f?auto=format&fit=crop&w=1200&q=80",
     metaDescription: "Michelin vs Pirelli vs Continental: which is the best tyre brand for UK drivers? We compare wet grip, fuel efficiency, comfort, longevity, and value.",
     content: `<h2>Michelin: The Benchmark for Longevity and Efficiency</h2>
 <p><strong>Michelin</strong> is widely considered the gold standard in tyre manufacturing. Their tyres consistently score top marks in independent testing for both wet braking performance and longevity. Michelin's proprietary rubber compounds are engineered to maintain performance over the full life of the tyre, meaning a Michelin delivers nearly the same wet-weather grip at 20,000 miles as it does when new. They also lead on fuel efficiency  -  most Michelin tyres carry A or B ratings on the EU label.</p>
@@ -791,7 +791,7 @@ export const articles: Article[] = [
     author: "King Mobile Tyres",
     publishedAt: "2026-01-03",
     readTime: 5,
-    image: "https://unsplash.comphoto-1625047509168-a7026f36de04?auto=format&fit=crop&w=1200&q=80",
+    image: "https://images.unsplash.com/photo-1625047509168-a7026f36de04?auto=format&fit=crop&w=1200&q=80",
     metaDescription: "How do run-flat tyres work? Are they worth the extra cost? We explain run-flat tyre technology, pros, cons, and whether your car is compatible.",
     content: `<h2>How Do Run-Flat Tyres Work?</h2>
 <p><strong>Run-flat tyres</strong> (RFTs) are designed with reinforced sidewalls that can support the weight of the vehicle even when the tyre has zero air pressure. The reinforced sidewall typically uses a hard rubber insert that prevents the tyre from collapsing under load. Most run-flat tyres can be driven at up to 50mph for up to 50 miles after a puncture  -  enough to reach a tyre fitter without needing to stop at the roadside.</p>
@@ -818,7 +818,7 @@ export const articles: Article[] = [
     author: "King Mobile Tyres",
     publishedAt: "2025-12-30",
     readTime: 5,
-    image: "https://unsplash.comphoto-1503376780353-7e6692767b70?auto=format&fit=crop&w=1200&q=80",
+    image: "https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1200&q=80",
     metaDescription: "The environmental impact of tyres: microplastics, rolling resistance, and disposal. Learn how to make greener tyre choices and reduce your vehicle's environmental impact.",
     content: `<h2>Tyres and Microplastic Pollution</h2>
 <p>Tyres are a significant but often overlooked source of <strong>microplastic pollution</strong>. As tyres wear, tiny rubber particles  -  technically tyre and road wear particles (TRWP)  -  are deposited on road surfaces and washed into watercourses and the ocean. Studies suggest that tyre wear particles are one of the largest sources of microplastics in UK waterways, with tens of thousands of tonnes released annually across the country.</p>
@@ -845,7 +845,7 @@ export const articles: Article[] = [
     author: "King Mobile Tyres",
     publishedAt: "2026-02-14",
     readTime: 4,
-    image: "https://unsplash.comphoto-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=1200&q=80",
+    image: "https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=1200&q=80",
     metaDescription: "Mobile tyre fitting in Aberdeen and Aberdeenshire. Same-day service across AB postcodes. All major brands, free balancing. Call today.",
     content: `<h2>Mobile Tyre Fitting Across Aberdeen and the North East</h2>
 <p><a href="/">King Mobile Tyres</a> brings professional <strong>mobile tyre fitting to Aberdeen</strong> and the wider Aberdeenshire region. We cover all Aberdeen AB postcodes as well as Ellon, Inverurie, Stonehaven, Banchory, and the surrounding countryside. Our mobile tyre vans are equipped to handle everything from emergency blowouts to scheduled tyre replacements at your home or workplace.</p>
@@ -869,7 +869,7 @@ export const articles: Article[] = [
     author: "King Mobile Tyres",
     publishedAt: "2026-02-11",
     readTime: 4,
-    image: "https://unsplash.comphoto-1568605117036-5fe5e7bab0b7?auto=format&fit=crop&w=1200&q=80",
+    image: "https://images.unsplash.com/photo-1568605117036-5fe5e7bab0b7?auto=format&fit=crop&w=1200&q=80",
     metaDescription: "Mobile tyre fitting in Dundee and Tayside. Same-day service across DD postcodes. All major brands, free balancing, TPMS reset included.",
     content: `<h2>Mobile Tyre Fitting in Dundee and Tayside</h2>
 <p><a href="/">King Mobile Tyres</a> provides fast, professional <strong>mobile tyre fitting in Dundee</strong> and throughout the Tayside region. We cover all Dundee DD postcodes, Broughty Ferry, Monifieth, Carnoustie, and north into Angus. Our mobile service is ideal for Dundee's busy professionals, families, and businesses who need tyres fitted without the garage visit.</p>
@@ -893,7 +893,7 @@ export const articles: Article[] = [
     author: "King Mobile Tyres",
     publishedAt: "2026-02-09",
     readTime: 4,
-    image: "https://unsplash.comphoto-1580273916550-e323be2ae537?auto=format&fit=crop&w=1600&q=80",
+    image: "https://images.unsplash.com/photo-1580273916550-e323be2ae537?auto=format&fit=crop&w=1600&q=80",
     metaDescription: "Mobile tyre fitting in Stirling and Central Scotland. Same-day service at your home or workplace. All brands, competitive pricing. Book today.",
     content: `<h2>Professional Mobile Tyre Fitting in Stirling</h2>
 <p><a href="/">King Mobile Tyres</a> delivers expert <strong>mobile tyre fitting in Stirling</strong> and across Central Scotland. We cover all Stirling FK postcodes, Bridge of Allan, Dunblane, Callander, and the surrounding villages. Stirling's central location means we can also reach Falkirk, Alloa, and the Hillfoots towns quickly.</p>
@@ -917,7 +917,7 @@ export const articles: Article[] = [
     author: "King Mobile Tyres",
     publishedAt: "2026-02-07",
     readTime: 4,
-    image: "https://unsplash.comphoto-1619642751034-765dfdf7c58e?auto=format&fit=crop&w=1200&q=80",
+    image: "https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?auto=format&fit=crop&w=1200&q=80",
     metaDescription: "Mobile tyre fitting in Perth and Perthshire. We cover all PH postcodes, from Perth city to Blairgowrie, Pitlochry and beyond. Call for same-day service.",
     content: `<h2>Mobile Tyre Fitting Throughout Perth and Perthshire</h2>
 <p><a href="/">King Mobile Tyres</a> provides professional <strong>mobile tyre fitting in Perth</strong> and across the whole of Perthshire. We cover Perth city centre, all PH postcodes, and the surrounding towns and villages including Blairgowrie, Crieff, Auchterarder, and Pitlochry. Our mobile tyre vans bring the garage to your door  -  no need to drive anywhere.</p>
@@ -941,7 +941,7 @@ export const articles: Article[] = [
     author: "King Mobile Tyres",
     publishedAt: "2026-02-04",
     readTime: 4,
-    image: "https://unsplash.comphoto-1486262715619-67b85e0b08d3?auto=format&fit=crop&w=1200&q=80",
+    image: "https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?auto=format&fit=crop&w=1200&q=80",
     metaDescription: "Mobile tyre fitting in Inverness and the Scottish Highlands. Same-day service in Inverness city, pre-booked across the Highlands. All major brands.",
     content: `<h2>Mobile Tyre Fitting in Inverness and the Highlands</h2>
 <p><a href="/">King Mobile Tyres</a> extends professional <strong>mobile tyre fitting to Inverness</strong> and the Scottish Highlands. We cover all Inverness IV postcodes including the city centre, Culloden, Balloch, and the surrounding areas. For Highland towns further afield  -  Dingwall, Nairn, Forres, and along the Moray Firth coast  -  we offer pre-booked mobile tyre fitting.</p>
@@ -965,7 +965,7 @@ export const articles: Article[] = [
     author: "King Mobile Tyres",
     publishedAt: "2026-02-01",
     readTime: 4,
-    image: "https://unsplash.comphoto-1530046339160-ce3e530c7d2f?auto=format&fit=crop&w=1200&q=80",
+    image: "https://images.unsplash.com/photo-1530046339160-ce3e530c7d2f?auto=format&fit=crop&w=1200&q=80",
     metaDescription: "Mobile tyre fitting across Ayrshire including Ayr, Kilmarnock, Irvine and Troon. Same-day service, all major brands, free balancing. Call now.",
     content: `<h2>Mobile Tyre Fitting Across Ayrshire</h2>
 <p><a href="/">King Mobile Tyres</a> delivers professional <strong>mobile tyre fitting across Ayrshire</strong>  -  covering Ayr, Kilmarnock, Irvine, Troon, Prestwick, Largs, and the whole of South, East, and North Ayrshire. Our mobile service covers both the coastal towns and the inland communities with fast, reliable response times.</p>
@@ -989,7 +989,7 @@ export const articles: Article[] = [
     author: "King Mobile Tyres",
     publishedAt: "2026-01-29",
     readTime: 4,
-    image: "https://unsplash.comphoto-1625047509168-a7026f36de04?auto=format&fit=crop&w=1200&q=80",
+    image: "https://images.unsplash.com/photo-1625047509168-a7026f36de04?auto=format&fit=crop&w=1200&q=80",
     metaDescription: "Mobile tyre fitting in Falkirk and the Central Belt. Same-day service across FK postcodes. All major tyre brands. Call today for a quote.",
     content: `<h2>Mobile Tyre Fitting in Falkirk and the Central Belt</h2>
 <p><a href="/">King Mobile Tyres</a> provides fast, professional <strong>mobile tyre fitting in Falkirk</strong> and across the Central Belt of Scotland. We cover all Falkirk FK postcodes including the town centre, Grangemouth, Larbert, Stenhousemouth, Denny, and Bonnybridge. Our strategically based technicians can also reach Stirling, Linlithgow, and Bo'ness quickly.</p>
@@ -1013,7 +1013,7 @@ export const articles: Article[] = [
     author: "King Mobile Tyres",
     publishedAt: "2026-01-26",
     readTime: 4,
-    image: "https://unsplash.comphoto-1503376780353-7e6692767b70?auto=format&fit=crop&w=1200&q=80",
+    image: "https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1200&q=80",
     metaDescription: "Mobile tyre fitting in Dalkeith, Broxburn and across Lanarkshire. Same-day service, all major brands, competitive pricing. Call for a quote.",
     content: `<h2>Mobile Tyre Fitting Across Dalkeith and Lanarkshire</h2>
 <p><a href="/">King Mobile Tyres</a> delivers reliable <strong>mobile tyre fitting in Dalkeith</strong> and throughout North and South Lanarkshire. We cover Dalkeith ML postcodes, Wishaw, Gorebridge, Broxburn, Bathgate, Bonnyrigg, Penicuik, and the whole Lanarkshire region. Our technicians are based locally for rapid response times.</p>
@@ -1037,7 +1037,7 @@ export const articles: Article[] = [
     author: "King Mobile Tyres",
     publishedAt: "2026-01-23",
     readTime: 4,
-    image: "https://unsplash.comphoto-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=1200&q=80",
+    image: "https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=1200&q=80",
     metaDescription: "Mobile tyre fitting in Bathgate and South Lanarkshire. Same-day service, all major brands, free balancing and TPMS reset included.",
     content: `<h2>Mobile Tyre Fitting in Bathgate</h2>
 <p><a href="/">King Mobile Tyres</a> provides professional <strong>mobile tyre fitting in Bathgate</strong>  -  Scotland's largest town and a key location in South Lanarkshire. We cover all G74 and G75 postcodes, from the Town Centre and Bathgate Village to the Murray, Greenhills, St Leonards, and the surrounding residential areas.</p>
@@ -1061,7 +1061,7 @@ export const articles: Article[] = [
     author: "King Mobile Tyres",
     publishedAt: "2026-01-21",
     readTime: 4,
-    image: "https://unsplash.comphoto-1568605117036-5fe5e7bab0b7?auto=format&fit=crop&w=1200&q=80",
+    image: "https://images.unsplash.com/photo-1568605117036-5fe5e7bab0b7?auto=format&fit=crop&w=1200&q=80",
     metaDescription: "Mobile tyre fitting in Dumfries, Annan, Lockerbie and across Dumfries and Galloway. Pre-booked service, all major brands. Call to arrange.",
     content: `<h2>Mobile Tyre Fitting in Dumfries and Galloway</h2>
 <p><a href="/">King Mobile Tyres</a> extends our mobile tyre service to <strong>Dumfries and Galloway</strong>. We cover Dumfries DG1 and DG2 postcodes, Annan, Lockerbie, Castle Douglas, and along the A75 corridor towards Stranraer. While we operate primarily on a pre-booked basis in this region, our service quality and tyre range are identical to the rest of our coverage.</p>
@@ -1085,7 +1085,7 @@ export const articles: Article[] = [
     author: "King Mobile Tyres",
     publishedAt: "2026-01-19",
     readTime: 5,
-    image: "https://unsplash.comphoto-1580273916550-e323be2ae537?auto=format&fit=crop&w=1600&q=80",
+    image: "https://images.unsplash.com/photo-1580273916550-e323be2ae537?auto=format&fit=crop&w=1600&q=80",
     metaDescription: "Summer tyre care tips for UK drivers. How hot weather affects tyre pressure, wear and safety, and how to check your tyres in summer. Call King Mobile Tyres for advice.",
     content: `<h2>How Heat Affects Your Tyres</h2>
 <p>While most UK drivers worry about tyres in winter, <strong>summer tyre care</strong> is equally important. Hot weather causes the air inside your tyres to expand, increasing pressure  -  which can lead to over-inflation, uneven wear, and in extreme cases, blowouts on long motorway drives. For every 5C rise in ambient temperature, tyre pressure can increase by around 1 PSI.</p>
@@ -1110,7 +1110,7 @@ export const articles: Article[] = [
     author: "King Mobile Tyres",
     publishedAt: "2026-01-17",
     readTime: 5,
-    image: "https://unsplash.comphoto-1619642751034-765dfdf7c58e?auto=format&fit=crop&w=1200&q=80",
+    image: "https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?auto=format&fit=crop&w=1200&q=80",
     metaDescription: "How to spot fake or counterfeit tyres. Learn the warning signs, how to check E-markings, and why genuine tyres from King Mobile Tyres are always safe.",
     content: `<h2>The Danger of Counterfeit Tyres</h2>
 <p><strong>Fake tyres</strong>  -  often imported from unregulated manufacturers  -  are an increasing problem in the UK. These counterfeit tyres look genuine at a glance but use substandard rubber compounds, inferior construction, and often lack essential safety features. In independent testing, some fake tyres have been shown to burst at speeds as low as 50mph, and wet braking distances can be twice as long as genuine equivalents.</p>
@@ -1134,7 +1134,7 @@ export const articles: Article[] = [
     author: "King Mobile Tyres",
     publishedAt: "2026-01-14",
     readTime: 5,
-    image: "https://unsplash.comphoto-1486262715619-67b85e0b08d3?auto=format&fit=crop&w=1200&q=80",
+    image: "https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?auto=format&fit=crop&w=1200&q=80",
     metaDescription: "Complete guide to tyre rotation. Why rotate your tyres, how often, the correct rotation pattern, and how King Mobile Tyres can help.",
     content: `<h2>Why Tyre Rotation Matters</h2>
 <p><strong>Tyre rotation</strong>  -  moving tyres between different positions on your vehicle  -  is one of the simplest yet most neglected maintenance tasks. Because front and rear tyres wear at different rates (front tyres wear faster on front-wheel-drive cars due to steering and braking forces), regular rotation ensures all four tyres wear evenly. This extends the overall life of your set, improves handling balance, and saves you money.</p>
@@ -1158,7 +1158,7 @@ export const articles: Article[] = [
     author: "King Mobile Tyres",
     publishedAt: "2026-01-11",
     readTime: 5,
-    image: "https://unsplash.comphoto-1530046339160-ce3e530c7d2f?auto=format&fit=crop&w=1200&q=80",
+    image: "https://images.unsplash.com/photo-1530046339160-ce3e530c7d2f?auto=format&fit=crop&w=1200&q=80",
     metaDescription: "Caravan and trailer tyre guide for UK drivers. Age limits, pressure requirements, load ratings, and how King Mobile Tyres can fit and check your caravan tyres.",
     content: `<h2>Caravan Tyre Safety  -  It's Not the Same as Car Tyres</h2>
 <p><strong>Caravan tyres</strong> have different requirements from car tyres, and ignoring these differences can be dangerous. Caravans and trailers spend most of their time stationary, which accelerates tyre ageing through UV exposure and chemical degradation  -  even if the tread looks new. The <strong>Caravan and Motorhome Club</strong> recommends replacing caravan tyres every 5 - 7 years, regardless of how much tread remains.</p>
@@ -1182,7 +1182,7 @@ export const articles: Article[] = [
     author: "King Mobile Tyres",
     publishedAt: "2026-01-09",
     readTime: 5,
-    image: "https://unsplash.comphoto-1625047509168-a7026f36de04?auto=format&fit=crop&w=1200&q=80",
+    image: "https://images.unsplash.com/photo-1625047509168-a7026f36de04?auto=format&fit=crop&w=1200&q=80",
     metaDescription: "Why electric vehicles need special tyres. EV weight, torque, and range considerations explained. King Mobile Tyres stocks EV-specific tyres across Scotland.",
     content: `<h2>Why Electric Vehicles Need Special Tyres</h2>
 <p><strong>Electric vehicle tyres</strong> (EV tyres) are not a marketing gimmick  -  they are engineered to handle the unique demands of electric cars. EVs are significantly heavier than equivalent petrol cars due to battery weight  -  a typical family EV can weigh 400 - 600kg more than its petrol equivalent. This extra weight places higher loads on the tyre structure and accelerates wear if standard tyres are used.</p>
@@ -1206,7 +1206,7 @@ export const articles: Article[] = [
     author: "King Mobile Tyres",
     publishedAt: "2026-01-07",
     readTime: 4,
-    image: "https://unsplash.comphoto-1503376780353-7e6692767b70?auto=format&fit=crop&w=1200&q=80",
+    image: "https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1200&q=80",
     metaDescription: "How to read your tyre's DOT manufacturing date code. Learn why tyre age matters, how to check it, and when to replace old tyres regardless of tread depth.",
     content: `<h2>Where to Find the DOT Code on Your Tyres</h2>
 <p>The <strong>DOT code</strong> (Department of Transportation code) is a sequence of letters and numbers moulded into every tyre sidewall. The last four digits are what you need  -  they indicate the week and year of manufacture. For example, 2823 means the tyre was manufactured in the 28th week of 2023 (mid-July). A code of 0121 means the first week of 2021.</p>
@@ -1230,7 +1230,7 @@ export const articles: Article[] = [
     author: "King Mobile Tyres",
     publishedAt: "2026-01-04",
     readTime: 5,
-    image: "https://unsplash.comphoto-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=1200&q=80",
+    image: "https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=1200&q=80",
     metaDescription: "Choosing the right tyres for your 4x4 or SUV. All-terrain vs highway tyres compared. King Mobile Tyres stocks 4x4 tyres for all driving conditions.",
     content: `<h2>Highway vs All-Terrain vs Mud-Terrain  -  What's the Difference?</h2>
 <p>Choosing the right <strong>4x4 tyres</strong> depends entirely on where and how you drive. <strong>Highway tyres</strong> (HT) are the default for most SUVs that rarely leave tarmac  -  they're quiet, comfortable, and fuel-efficient. <strong>All-terrain tyres</strong> (AT) balance on-road comfort with genuine off-road capability  -  ideal for farmers, rural drivers, and anyone who regularly drives on tracks and fields. <strong>Mud-terrain tyres</strong> (MT) are for serious off-road use and are noisy and less stable on wet roads.</p>
@@ -1254,7 +1254,7 @@ export const articles: Article[] = [
     author: "King Mobile Tyres",
     publishedAt: "2026-01-02",
     readTime: 5,
-    image: "https://unsplash.comphoto-1568605117036-5fe5e7bab0b7?auto=format&fit=crop&w=1200&q=80",
+    image: "https://images.unsplash.com/photo-1568605117036-5fe5e7bab0b7?auto=format&fit=crop&w=1200&q=80",
     metaDescription: "Best budget tyre brands in the UK reviewed: a comparison of affordable tyres that offer genuine value. King Mobile Tyres stocks budget, mid-range and premium brands.",
     content: `<h2>What Budget Actually Means in the Tyre World</h2>
 <p>In tyre terminology, <strong>budget tyres</strong> doesn't necessarily mean unsafe  -  it typically means tyres from lesser-known manufacturers, often from South Korea, Taiwan, China, or emerging European brands. They use simpler rubber compounds and less advanced tread designs, which translates to lower manufacturing cost and lower purchase price. The trade-off is typically in wet grip, longevity, and noise levels rather than fundamental safety in dry conditions.</p>
@@ -1278,7 +1278,7 @@ export const articles: Article[] = [
     author: "King Mobile Tyres",
     publishedAt: "2025-12-28",
     readTime: 5,
-    image: "https://unsplash.comphoto-1580273916550-e323be2ae537?auto=format&fit=crop&w=1600&q=80",
+    image: "https://images.unsplash.com/photo-1580273916550-e323be2ae537?auto=format&fit=crop&w=1600&q=80",
     metaDescription: "The real dangers of part-worn tyres. What UK law says, hidden damage you can't see, and why new tyres from King Mobile Tyres are a safer choice.",
     content: `<h2>Are Part-Worn Tyres Legal in the UK?</h2>
 <p><strong>Part-worn tyres</strong> are legal to sell and fit in the UK, provided they meet specific legal requirements: they must have at least 2mm of tread (above the 1.6mm minimum), be marked as "part-worn" on the sidewall, have passed an inflation test, and be free of any repairs, cuts, bulges, or internal damage. However, even legally sold part-worn tyres carry inherent risks that many drivers don't appreciate.</p>
@@ -1302,7 +1302,7 @@ export const articles: Article[] = [
     author: "King Mobile Tyres",
     publishedAt: "2025-12-26",
     readTime: 5,
-    image: "https://unsplash.comphoto-1619642751034-765dfdf7c58e?auto=format&fit=crop&w=1200&q=80",
+    image: "https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?auto=format&fit=crop&w=1200&q=80",
     metaDescription: "TPMS warning light explained: what the tyre pressure monitoring system warning means, common causes, and how to fix it. Call King Mobile Tyres for help.",
     content: `<h2>What Does the TPMS Warning Light Mean?</h2>
 <p>The <strong>TPMS warning light</strong>  -  a yellow symbol that looks like a horseshoe with an exclamation mark  -  indicates that your vehicle's Tyre Pressure Monitoring System has detected a pressure loss of 25% or more in at least one tyre. This is a mandatory safety system on all cars built after 2014 in the UK. Do not ignore this light  -  driving with significantly under-inflated tyres increases the risk of a blowout and causes rapid, uneven tyre wear.</p>
@@ -1326,7 +1326,7 @@ export const articles: Article[] = [
     author: "King Mobile Tyres",
     publishedAt: "2025-12-24",
     readTime: 6,
-    image: "https://unsplash.comphoto-1486262715619-67b85e0b08d3?auto=format&fit=crop&w=1200&q=80",
+    image: "https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?auto=format&fit=crop&w=1200&q=80",
     metaDescription: "Motorway tyre safety guide: pre-journey checks, what to do in a blowout, and why motorway driving is the hardest test for your tyres.",
     content: `<h2>Why Motorway Driving Is Hard on Tyres</h2>
 <p><strong>Motorway driving</strong> is the most demanding environment for your tyres. Sustained high speeds generate immense heat  -  a tyre running at 70mph can reach internal temperatures significantly higher than at urban speeds. If a tyre has any weakness  -  a slow puncture, a repair, age-related degradation, or damage from a previous impact  -  a motorway journey is where it will most likely fail.</p>
@@ -1350,7 +1350,7 @@ export const articles: Article[] = [
     author: "King Mobile Tyres",
     publishedAt: "2025-12-22",
     readTime: 5,
-    image: "https://unsplash.comphoto-1530046339160-ce3e530c7d2f?auto=format&fit=crop&w=1200&q=80",
+    image: "https://images.unsplash.com/photo-1530046339160-ce3e530c7d2f?auto=format&fit=crop&w=1200&q=80",
     metaDescription: "Is tyre insurance worth it? We compare tyre protection plans, manufacturer warranties, and the real cost of tyre damage to help you decide.",
     content: `<h2>What Does Tyre Insurance Actually Cover?</h2>
 <p><strong>Tyre insurance</strong> policies, often sold alongside new tyre purchases or car finance deals, typically cover accidental damage  -  punctures, sidewall cuts, and blowouts from road hazards. They do not cover normal wear and tear, deliberate damage, or tyres that were already illegal when the policy was taken out. Most policies have a claim limit per tyre (typically GBP 150 - GBP 300) and a limit on the number of claims per year (usually 2 - 4).</p>
@@ -1374,7 +1374,7 @@ export const articles: Article[] = [
     author: "King Mobile Tyres",
     publishedAt: "2025-12-20",
     readTime: 4,
-    image: "https://unsplash.comphoto-1625047509168-a7026f36de04?auto=format&fit=crop&w=1200&q=80",
+    image: "https://images.unsplash.com/photo-1625047509168-a7026f36de04?auto=format&fit=crop&w=1200&q=80",
     metaDescription: "Need a tyre fitted in the evening or at night? King Mobile Tyres offers out-of-hours mobile tyre fitting for emergencies. Call any time, 7 days.",
     content: `<h2>Mobile Tyre Fitting When You Need It  -  Not Just During Office Hours</h2>
 <p>Tyre problems have a habit of occurring at the worst possible times  -  late at night after a shift, early on a Sunday morning before a journey, or during a bank holiday when everything is closed. <a href="/">King Mobile Tyres</a> operates <strong>extended hours mobile tyre fitting</strong>  -  7am to 9pm, 7 days a week  -  and our out-of-hours emergency line covers genuine roadside emergencies outside those times.</p>
@@ -1398,7 +1398,7 @@ export const articles: Article[] = [
     author: "King Mobile Tyres",
     publishedAt: "2025-12-18",
     readTime: 4,
-    image: "https://unsplash.comphoto-1503376780353-7e6692767b70?auto=format&fit=crop&w=1200&q=80",
+    image: "https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1200&q=80",
     metaDescription: "Need tyres on a Saturday or Sunday? King Mobile Tyres offers weekend mobile tyre fitting across Edinburgh and Central Scotland. Book online or call.",
     content: `<h2>Tyre Fitting When Garages Are Closed</h2>
 <p>One of the biggest frustrations for drivers is discovering a tyre problem on a Saturday morning or Sunday afternoon  -  when most traditional tyre garages are either closed or fully booked. <a href="/">King Mobile Tyres</a> operates <strong>weekend mobile tyre fitting</strong> as standard  -  we're available Saturday and Sunday, 7am to 9pm, with no surcharge for weekend bookings.</p>
@@ -1422,7 +1422,7 @@ export const articles: Article[] = [
     author: "King Mobile Tyres",
     publishedAt: "2025-12-16",
     readTime: 5,
-    image: "https://unsplash.comphoto-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=1200&q=80",
+    image: "https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=1200&q=80",
     metaDescription: "Mobile tyre fitting for businesses in Edinburgh and Central Scotland. Fleet contracts, on-site fitting at your premises, priority response. Reduce downtime.",
     content: `<h2>On-Site Tyre Fitting for Your Business Fleet</h2>
 <p>Every hour a company vehicle is off the road for a tyre change costs your business money  -  in lost productivity, missed appointments, and disrupted schedules. <a href="/">King Mobile Tyres</a> provides <strong>business mobile tyre fitting</strong> directly at your premises  -  your car park, depot, warehouse, or office. We fit tyres while your vehicles stay put and your staff stay productive.</p>
@@ -1446,7 +1446,7 @@ export const articles: Article[] = [
     author: "King Mobile Tyres",
     publishedAt: "2025-12-14",
     readTime: 5,
-    image: "https://unsplash.comphoto-1568605117036-5fe5e7bab0b7?auto=format&fit=crop&w=1200&q=80",
+    image: "https://images.unsplash.com/photo-1568605117036-5fe5e7bab0b7?auto=format&fit=crop&w=1200&q=80",
     metaDescription: "Complete guide to tyre valves: types, when to replace them, how a failed valve causes deflation, and why King Mobile Tyres replaces valves with every fitting.",
     content: `<h2>Why Tyre Valves Matter</h2>
 <p>The <strong>tyre valve</strong> is the small component that allows you to inflate and deflate the tyre, and maintains the airtight seal. Despite being small and inexpensive, a faulty valve is one of the most common causes of slow punctures and sudden deflation. Over time, the rubber valve stem degrades through UV exposure and age, developing hairline cracks that allow air to escape.</p>
@@ -1470,7 +1470,7 @@ export const articles: Article[] = [
     author: "King Mobile Tyres",
     publishedAt: "2025-12-12",
     readTime: 5,
-    image: "https://unsplash.comphoto-1580273916550-e323be2ae537?auto=format&fit=crop&w=1600&q=80",
+    image: "https://images.unsplash.com/photo-1580273916550-e323be2ae537?auto=format&fit=crop&w=1600&q=80",
     metaDescription: "Spare tyre vs space saver vs tyre repair kit: which is best? We compare all three options and explain what to do when your car has no spare wheel.",
     content: `<h2>The Disappearing Full-Size Spare Wheel</h2>
 <p>In the last 20 years, the <strong>full-size spare wheel</strong> has all but disappeared from new cars. Manufacturers have replaced it with space-saver wheels, tyre repair kits (foam canisters and compressors), or run-flat tyres  -  all in the name of weight reduction and fuel economy. Many drivers don't even know what their car has until they get a puncture and open the boot.</p>
@@ -1494,7 +1494,7 @@ export const articles: Article[] = [
     author: "King Mobile Tyres",
     publishedAt: "2025-12-10",
     readTime: 5,
-    image: "https://unsplash.comphoto-1619642751034-765dfdf7c58e?auto=format&fit=crop&w=1200&q=80",
+    image: "https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?auto=format&fit=crop&w=1200&q=80",
     metaDescription: "What causes aquaplaning and how to prevent it. The role of tyre tread depth, speed, and tyre choice in avoiding aquaplaning. Safety advice from King Mobile Tyres.",
     content: `<h2>What Is Aquaplaning?</h2>
 <p><strong>Aquaplaning</strong> (also called hydroplaning) occurs when a layer of water builds up between your tyres and the road surface, causing the tyres to lose contact with the road completely. When this happens, you lose steering control and braking ability  -  the car essentially floats on a cushion of water. It's a terrifying experience and a significant cause of motorway accidents in wet weather.</p>
@@ -1518,7 +1518,7 @@ export const articles: Article[] = [
     author: "King Mobile Tyres",
     publishedAt: "2025-12-08",
     readTime: 5,
-    image: "https://unsplash.comphoto-1486262715619-67b85e0b08d3?auto=format&fit=crop&w=1200&q=80",
+    image: "https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?auto=format&fit=crop&w=1200&q=80",
     metaDescription: "Wheel alignment vs wheel balancing: what's the difference, which one do you need for steering vibration or pulling, and how King Mobile Tyres can help.",
     content: `<h2>Two Different Problems, Two Different Solutions</h2>
 <p><strong>Wheel balancing</strong> and <strong>wheel alignment</strong> are frequently confused, but they address completely different issues. Wheel balancing corrects weight distribution around the wheel and tyre  -  an imbalance causes vibration through the steering wheel, typically at speeds between 50 - 70mph. Alignment corrects the angles of the wheels relative to the road and each other  -  poor alignment causes the car to pull to one side, uneven tyre wear, and a crooked steering wheel when driving straight.</p>
@@ -1542,7 +1542,7 @@ export const articles: Article[] = [
     author: "King Mobile Tyres",
     publishedAt: "2025-12-06",
     readTime: 5,
-    image: "https://unsplash.comphoto-1530046339160-ce3e530c7d2f?auto=format&fit=crop&w=1200&q=80",
+    image: "https://images.unsplash.com/photo-1530046339160-ce3e530c7d2f?auto=format&fit=crop&w=1200&q=80",
     metaDescription: "How to find a reliable mobile tyre fitter in the UK. Checklist: insurance, reviews, pricing transparency, equipment quality. Trust King Mobile Tyres for professional service.",
     content: `<h2>8 Questions to Ask Before Booking a Mobile Tyre Fitter</h2>
 <p>Finding a <strong>reliable mobile tyre fitter</strong> in a market with no formal accreditation can be challenging. Anyone with a van and basic tools can claim to be a mobile tyre fitter  -  but that doesn't mean they'll do a safe, professional job. Here's what to ask before you book:</p>

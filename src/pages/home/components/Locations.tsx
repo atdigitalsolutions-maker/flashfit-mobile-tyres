@@ -5,10 +5,10 @@ const location = {
   address: "Edinburgh & The Lothians",
   city: "Edinburgh",
   postcode: "",
-  phone: "0131 381 8852",
+  phone: "0131 322 1736",
   mapUrl: "https://maps.app.goo.gl/T3aXWs4xryTegE15A",
   image:
-    "https://unsplash.comphoto-1619642751034-765dfdf7c58e?auto=format&fit=crop&w=1200&q=80",
+    "https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?auto=format&fit=crop&w=1200&q=80",
 };
 
 export default function Locations() {

@@ -20,7 +20,7 @@ export default function BookingForm() {
             {/* Contact details */}
             <div className="flex flex-col gap-5">
               {[
-                { icon: "ri-phone-line", label: "Phone", value: "0131 381 8852" },
+                { icon: "ri-phone-line", label: "Phone", value: "0131 322 1736" },
                 { icon: "ri-map-pin-2-line", label: "Depot", value: "24/7 Mobile Service  -  Edinburgh & The Lothians" },
                 { icon: "ri-time-line", label: "Hours", value: "Open 24 / 7" },
               ].map((item) => (
@@ -48,11 +48,11 @@ export default function BookingForm() {
             </p>
 
             <a
-              href="tel:0131 381 8852"
+              href="tel:0131 322 1736"
               className="inline-flex items-center justify-center gap-2 bg-emerald-600 text-white hover:bg-emerald-500 transition-colors text-white font-semibold text-sm px-8 py-4 rounded-xl cursor-pointer whitespace-nowrap"
             >
               <i className="ri-phone-line"></i>
-              0131 381 8852
+              0131 322 1736
             </a>
 
             <p className="text-xs text-gray-400 mt-6">

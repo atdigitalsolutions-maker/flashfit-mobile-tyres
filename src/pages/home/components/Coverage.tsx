@@ -29,7 +29,7 @@ export default function Coverage() {
         className="absolute inset-0 bg-cover bg-center"
         style={{
           backgroundImage:
-            "url('https://unsplash.comphoto-1568605117036-5fe5e7bab0b7?auto=format&fit=crop&w=1200&q=80')",
+            "url('https://images.unsplash.com/photo-1568605117036-5fe5e7bab0b7?auto=format&fit=crop&w=1200&q=80')",
         }}
       />
       <div className="absolute inset-0 bg-slate-950/80" />
@@ -51,11 +51,11 @@ export default function Coverage() {
               and surrounding towns. Call us to confirm availability and get an instant quote.
             </p>
             <a
-              href="tel:0131 381 8852"
+              href="tel:0131 322 1736"
               className="inline-flex items-center gap-3 bg-emerald-600 text-white hover:bg-emerald-500 transition-colors text-white font-semibold px-8 py-4 rounded-xl cursor-pointer whitespace-nowrap"
             >
               <i className="ri-phone-line"></i>
-              Call 0131 381 8852
+              Call 0131 322 1736
             </a>
           </div>
 

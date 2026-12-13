@@ -10,7 +10,7 @@ const HOME = {
   title:
     "King Mobile Tyres Edinburgh | Mobile Tyre Fitting & 24/7 Emergency Service",
   description:
-    "King Mobile Tyres provides professional mobile tyre fitting across Edinburgh, Livingston, Bathgate, Linlithgow and Central Scotland. 24/7 emergency service, same-day fitting at your home, office or roadside. Fully insured. Call 0131 381 8852.",
+    "King Mobile Tyres provides professional mobile tyre fitting across Edinburgh, Livingston, Bathgate, Linlithgow and Central Scotland. 24/7 emergency service, same-day fitting at your home, office or roadside. Fully insured. Call 0131 322 1736.",
   keywords:
     "mobile tyre fitting Edinburgh, Edinburgh mobile tyres, tyre fitting at home Edinburgh, emergency tyre fitting Edinburgh, 24 hour tyre fitting Edinburgh, mobile tyre fitting Scotland, puncture repair Edinburgh, mobile tyre fitting Livingston, mobile tyre fitting Bathgate",
 };
@@ -103,7 +103,7 @@ async function resolveSeo(pathname: string): Promise<SeoData> {
     return {
       title: "Contact King Mobile Tyres | Edinburgh Mobile Tyre Fitting",
       description:
-        "Contact King Mobile Tyres for mobile tyre fitting in Edinburgh. Call 0131 381 8852 for quotes, bookings and 24/7 emergency service across Central Scotland.",
+        "Contact King Mobile Tyres for mobile tyre fitting in Edinburgh. Call 0131 322 1736 for quotes, bookings and 24/7 emergency service across Central Scotland.",
       keywords:
         "contact King Mobile Tyres, mobile tyre fitting Edinburgh contact, tyre fitting quote Edinburgh",
       canonical: `${SITE_URL}/contact`,

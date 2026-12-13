@@ -16,7 +16,7 @@ export default function LocationMicrosite() {
   useEffect(() => {
     document.title = `24/7 Mobile Tyre Fitting ${location.name} (${location.postcodes}) | King Mobile Tyres`;
     const metaDesc = document.querySelector('meta[name="description"]');
-    const descText = `Fast 24/7 mobile tyre fitting & emergency puncture repairs in ${location.name} (${location.postcodes}) and along ${location.keyRoads}. Call King Mobile Tyres on 0131 381 8852.`;
+    const descText = `Fast 24/7 mobile tyre fitting & emergency puncture repairs in ${location.name} (${location.postcodes}) and along ${location.keyRoads}. Call King Mobile Tyres on 0131 322 1736.`;
     if (metaDesc) {
       metaDesc.setAttribute("content", descText);
     }
@@ -30,10 +30,10 @@ export default function LocationMicrosite() {
             King <span className="text-emerald-400">Mobile Tyres</span>
           </Link>
           <a
-            href="tel:01313818852"
+            href="tel:0131 322 1736"
             className="bg-emerald-600 text-white hover:bg-emerald-500 text-white font-bold px-4 py-2 rounded-xl text-sm sm:text-base"
           >
-            Call 24/7: 0131 381 8852
+            Call 24/7: 0131 322 1736
           </a>
         </div>
       </header>
@@ -54,10 +54,10 @@ export default function LocationMicrosite() {
         </p>
         <div className="flex flex-col sm:flex-row gap-4 justify-center">
           <a
-            href="tel:01313818852"
+            href="tel:0131 322 1736"
             className="bg-emerald-600 text-white hover:bg-emerald-500 text-white font-bold px-8 py-4 rounded-xl text-lg"
           >
-            Call Now: 0131 381 8852
+            Call Now: 0131 322 1736
           </a>
           <Link
             to="/#quote"
@@ -117,7 +117,7 @@ export default function LocationMicrosite() {
       <footer className="border-t border-slate-800 py-8 text-center text-gray-500 text-sm px-4">
         <p>
           (c) {new Date().getFullYear()} King Mobile Tyres {" "}
-          kingmobiletyres.co.uk  24/7 Dispatch: 0131 381 8852
+          kingmobiletyres.co.uk  24/7 Dispatch: 0131 322 1736
         </p>
       </footer>
     </div>

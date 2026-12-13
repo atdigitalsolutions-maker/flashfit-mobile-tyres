@@ -100,19 +100,19 @@ export default function Navbar() {
             <i className="ri-facebook-fill text-base"></i>
           </a>
           <a
-            href="tel:0131 381 8852"
+            href="tel:0131 322 1736"
             className="lg:hidden flex items-center justify-center w-10 h-10 bg-emerald-600 text-white hover:bg-emerald-500 transition-colors text-white rounded-xl cursor-pointer flex-shrink-0"
-            aria-label="Call 0131 381 8852"
+            aria-label="Call 0131 322 1736"
           >
             <i className="ri-phone-line text-lg"></i>
           </a>
 
           <a
-            href="tel:0131 381 8852"
+            href="tel:0131 322 1736"
             className="hidden lg:flex items-center gap-2 bg-emerald-600 text-white hover:bg-emerald-500 transition-colors text-white text-sm font-semibold px-5 py-2.5 rounded-xl whitespace-nowrap cursor-pointer flex-shrink-0"
           >
             <i className="ri-phone-line"></i>
-            0131 381 8852
+            0131 322 1736
           </a>
         </div>
 
@@ -166,11 +166,11 @@ export default function Navbar() {
             Contact
           </Link>
           <a
-            href="tel:0131 381 8852"
+            href="tel:0131 322 1736"
             className="flex items-center gap-2 bg-emerald-600 text-white text-white text-sm font-semibold px-5 py-2.5 rounded-xl w-fit cursor-pointer whitespace-nowrap"
           >
             <i className="ri-phone-line"></i>
-            0131 381 8852
+            0131 322 1736
           </a>
         </div>
       )}

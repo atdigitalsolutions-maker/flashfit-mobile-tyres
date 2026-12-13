@@ -11,7 +11,7 @@ export default function Hero() {
         className="absolute inset-0 bg-cover bg-center"
         style={{
           backgroundImage:
-            "url('https://unsplash.comphoto-1580273916550-e323be2ae537?auto=format&fit=crop&w=1600&q=80')",
+            "url('https://images.unsplash.com/photo-1580273916550-e323be2ae537?auto=format&fit=crop&w=1600&q=80')",
         }}
       />
       <div className="absolute inset-0 bg-gradient-to-r from-black/80 via-black/55 to-black/20" />
@@ -34,11 +34,11 @@ export default function Hero() {
 
           <div className="flex flex-col sm:flex-row gap-4">
             <a
-              href="tel:0131 381 8852"
+              href="tel:0131 322 1736"
               className="flex items-center justify-center gap-2 bg-emerald-600 text-white hover:bg-emerald-500 transition-colors text-white font-semibold text-base px-8 py-4 rounded-xl cursor-pointer whitespace-nowrap"
             >
               <i className="ri-phone-line"></i>
-              Call 0131 381 8852
+              Call 0131 322 1736
             </a>
             <button
               onClick={scrollToServices}

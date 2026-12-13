@@ -10,7 +10,7 @@ export default function LocationDirectory() {
           Areas We Cover Across Edinburgh & The Lothians
         </h2>
         <p className="text-gray-400 text-center mb-10 text-sm sm:text-base">
-          Click any town or district below for 24/7 local mobile tyre fitting & roadside call-out (0131 381 8852)
+          Click any town or district below for 24/7 local mobile tyre fitting & roadside call-out (0131 322 1736)
         </p>
         <div className="space-y-10">
           {regions.map((region) => (

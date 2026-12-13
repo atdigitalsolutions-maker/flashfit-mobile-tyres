@@ -61,7 +61,7 @@ export default function AreasPage() {
       <section className="relative w-full bg-slate-950 pt-32 pb-16 md:pt-40 md:pb-24">
         <div className="absolute inset-0 opacity-15">
           <img
-            src="https://unsplash.comphoto-1625047509168-a7026f36de04?auto=format&fit=crop&w=1200&q=80"
+            src="https://images.unsplash.com/photo-1625047509168-a7026f36de04?auto=format&fit=crop&w=1200&q=80"
             alt="Edinburgh coverage area map aerial view"
             className="w-full h-full object-cover"
           />
@@ -176,11 +176,11 @@ export default function AreasPage() {
             chances are we can reach you. Give us a call to confirm.
           </p>
           <a
-            href="tel:0131 381 8852"
+            href="tel:0131 322 1736"
             className="inline-flex items-center gap-2 bg-emerald-600 text-white hover:bg-emerald-500 text-white text-sm font-semibold px-7 py-3.5 rounded-xl transition-colors cursor-pointer whitespace-nowrap"
           >
             <i className="ri-phone-line"></i>
-            Call 0131 381 8852
+            Call 0131 322 1736
           </a>
         </div>
       </section>
