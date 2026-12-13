@@ -1,6 +1,6 @@
 import { Link } from "react-router-dom";
 
-const SITE_URL = import.meta.env.VITE_SITE_URL ?? "https://www.callmobiletyres.co.uk";
+const SITE_URL = import.meta.env.VITE_SITE_URL ?? "https://www.kingmobiletyres.co.uk";
 
 const location = {
   name: "Edinburgh Depot",
@@ -36,7 +36,7 @@ const schema = {
     {
       "@type": "AutoRepair",
       "@id": `${SITE_URL}/#localbusiness`,
-      name: `Call Mobile Tyres`,
+      name: `King Mobile Tyres`,
       address: {
         "@type": "PostalAddress",
         streetAddress: location.address,
@@ -162,7 +162,7 @@ export default function ContactPage() {
       <section className="relative w-full bg-slate-950 pt-32 pb-16 md:pt-40 md:pb-24">
         <div className="absolute inset-0 opacity-15">
           <img
-            src="https://readdy.ai/api/search-image?query=Close%20up%20of%20professional%20tyre%20fitting%20equipment%20in%20a%20modern%20automotive%20workshop%2C%20red%20hydraulic%20lift%20and%20tyre%20changer%20machine%2C%20clean%20organised%20workspace%2C%20warm%20overhead%20lighting%2C%20muted%20earth%20tones%2C%20professional%20commercial%20photography%20style%2C%20shallow%20depth%20of%20field&width=1000&height=357&seq=conthero&orientation=landscape"
+            src="https://unsplash.comphoto-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=1200&q=80"
             alt="Tyre fitting workshop"
             className="w-full h-full object-cover"
           />
@@ -194,7 +194,7 @@ export default function ContactPage() {
                 key={card.title}
                 className="bg-white rounded-xl border border-gray-100 p-6 md:p-7 hover:shadow-lg transition-shadow"
               >
-                <div className="w-11 h-11 flex items-center justify-center bg-amber-500 text-slate-950 rounded-full mb-4">
+                <div className="w-11 h-11 flex items-center justify-center bg-emerald-600 text-white rounded-xl mb-4">
                   <i className={`${card.icon} text-white text-lg`}></i>
                 </div>
                 <h3 className="text-base font-bold text-gray-900 mb-3">{card.title}</h3>
@@ -206,7 +206,7 @@ export default function ContactPage() {
                 {card.action && (
                   <a
                     href={card.action}
-                    className="inline-flex items-center gap-1.5 text-sm font-semibold text-amber-600 hover:text-red-700 transition-colors cursor-pointer whitespace-nowrap"
+                    className="inline-flex items-center gap-1.5 text-sm font-semibold text-emerald-600 hover:text-red-700 transition-colors cursor-pointer whitespace-nowrap"
                   >
                     {card.actionText}
                     <i className="ri-arrow-right-line"></i>
@@ -222,7 +222,7 @@ export default function ContactPage() {
       <section className="w-full py-16 md:py-24">
         <div className="max-w-7xl mx-auto px-6 md:px-10">
           <div className="text-center mb-12">
-            <span className="inline-block text-xs font-semibold tracking-widest uppercase text-amber-400 mb-3">
+            <span className="inline-block text-xs font-semibold tracking-widest uppercase text-emerald-400 mb-3">
               Our Depot
             </span>
             <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-3">
@@ -252,16 +252,16 @@ export default function ContactPage() {
                 <h3 className="text-base font-bold text-gray-900 mb-2">{location.name}</h3>
                 <div className="flex flex-col gap-1.5 text-sm text-gray-600 mb-5">
                   <div className="flex items-start gap-2">
-                    <i className="ri-map-pin-line text-amber-400 mt-0.5"></i>
+                    <i className="ri-map-pin-line text-emerald-400 mt-0.5"></i>
                     <span>
                       {location.address}<br />{location.city}, {location.postcode}
                     </span>
                   </div>
                   <a
                     href={`tel:${location.phone.replace(/\s/g, "")}`}
-                    className="flex items-center gap-2 hover:text-amber-600 transition-colors cursor-pointer"
+                    className="flex items-center gap-2 hover:text-emerald-600 transition-colors cursor-pointer"
                   >
-                    <i className="ri-phone-line text-amber-400"></i>
+                    <i className="ri-phone-line text-emerald-400"></i>
                     {location.phone}
                   </a>
                 </div>
@@ -270,7 +270,7 @@ export default function ContactPage() {
                     href={location.mapUrl}
                     target="_blank"
                     rel="noopener noreferrer nofollow"
-                    className="inline-flex items-center gap-1.5 text-sm font-semibold text-amber-600 hover:text-red-700 transition-colors cursor-pointer"
+                    className="inline-flex items-center gap-1.5 text-sm font-semibold text-emerald-600 hover:text-red-700 transition-colors cursor-pointer"
                   >
                     <i className="ri-direction-line"></i>
                     Get Directions
@@ -286,7 +286,7 @@ export default function ContactPage() {
       <section className="w-full py-16 md:py-20 bg-stone-50">
         <div className="max-w-3xl mx-auto px-6 md:px-10 text-center">
           {/* Google icon */}
-          <div className="w-14 h-14 flex items-center justify-center bg-white rounded-full border border-gray-200 mx-auto mb-5 shadow-sm">
+          <div className="w-14 h-14 flex items-center justify-center bg-white rounded-xl border border-gray-200 mx-auto mb-5 shadow-sm">
             <span className="text-[#4285F4] text-2xl font-bold leading-none font-sans">G</span>
           </div>
 
@@ -311,7 +311,7 @@ export default function ContactPage() {
             href="https://maps.app.goo.gl/T3aXWs4xryTegE15A"
             target="_blank"
             rel="noopener noreferrer nofollow"
-            className="inline-flex items-center gap-2.5 bg-[#4285F4] hover:bg-[#3367D6] text-white text-sm font-semibold px-7 py-3.5 rounded-full transition-colors cursor-pointer whitespace-nowrap shadow-sm"
+            className="inline-flex items-center gap-2.5 bg-[#4285F4] hover:bg-[#3367D6] text-white text-sm font-semibold px-7 py-3.5 rounded-xl transition-colors cursor-pointer whitespace-nowrap shadow-sm"
           >
             <i className="ri-google-fill text-base"></i>
             Leave a Google Review
@@ -325,9 +325,9 @@ export default function ContactPage() {
       </section>
 
       {/* Emergency CTA */}
-      <section className="w-full py-14 md:py-20 bg-amber-500 text-slate-950">
+      <section className="w-full py-14 md:py-20 bg-emerald-600 text-white">
         <div className="max-w-7xl mx-auto px-6 md:px-10 text-center">
-          <div className="w-14 h-14 flex items-center justify-center bg-white/20 rounded-full mx-auto mb-5">
+          <div className="w-14 h-14 flex items-center justify-center bg-white/20 rounded-xl mx-auto mb-5">
             <i className="ri-phone-line text-white text-2xl"></i>
           </div>
           <h2 className="text-2xl md:text-3xl font-bold text-white mb-3">
@@ -340,7 +340,7 @@ export default function ContactPage() {
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
             <a
               href="tel:0131 381 8852"
-              className="inline-flex items-center gap-2 bg-white hover:bg-gray-100 text-amber-600 text-sm font-semibold px-7 py-3.5 rounded-full transition-colors cursor-pointer whitespace-nowrap"
+              className="inline-flex items-center gap-2 bg-white hover:bg-gray-100 text-emerald-600 text-sm font-semibold px-7 py-3.5 rounded-xl transition-colors cursor-pointer whitespace-nowrap"
             >
               <i className="ri-phone-line"></i>
               0131 381 8852

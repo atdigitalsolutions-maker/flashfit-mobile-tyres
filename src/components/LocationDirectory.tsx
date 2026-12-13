@@ -15,7 +15,7 @@ export default function LocationDirectory() {
         <div className="space-y-10">
           {regions.map((region) => (
             <div key={region}>
-              <h3 className="text-lg font-bold text-amber-400 mb-3 border-b border-slate-800 pb-2">
+              <h3 className="text-lg font-bold text-emerald-400 mb-3 border-b border-slate-800 pb-2">
                 {region} Mobile Tyre Fitting
               </h3>
               <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-2.5">

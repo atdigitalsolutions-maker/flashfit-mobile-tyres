@@ -44,11 +44,11 @@ export default function Footer() {
           {/* Left */}
           <div>
             <div className="flex items-center gap-2 mb-5">
-              <div className="w-8 h-8 flex items-center justify-center bg-amber-500 text-slate-950 rounded-full">
+              <div className="w-8 h-8 flex items-center justify-center bg-emerald-600 text-white rounded-xl">
                 <i className="ri-car-line text-white text-base"></i>
               </div>
               <span className="text-lg font-bold text-white">
-                Slick<span className="text-amber-400">Mobile</span>Tyres
+                Slick<span className="text-emerald-400">Mobile</span>Tyres
               </span>
             </div>
             <p className="text-gray-400 text-sm leading-relaxed max-w-xs mb-8">
@@ -73,7 +73,7 @@ export default function Footer() {
                     <li key={link.label}>
                       <a
                         href={link.href}
-                        className="text-gray-400 hover:text-amber-300 text-sm transition-colors cursor-pointer"
+                        className="text-gray-400 hover:text-emerald-300 text-sm transition-colors cursor-pointer"
                       >
                         {link.label}
                       </a>
@@ -89,14 +89,14 @@ export default function Footer() {
         <div className="flex flex-col items-center gap-4 pt-8">
           <div className="flex flex-col sm:flex-row items-center justify-between gap-4 w-full">
             <p className="text-gray-500 text-xs">
-              &copy; {new Date().getFullYear()} Call Mobile Tyres. All rights reserved.
+              &copy; {new Date().getFullYear()} King Mobile Tyres. All rights reserved.
             </p>
             <div className="flex items-center gap-5">
               <a
                 href="https://www.facebook.com/profile.php?id=61571859642813"
                 target="_blank"
                 rel="noopener noreferrer nofollow"
-                className="w-8 h-8 flex items-center justify-center text-gray-500 hover:text-amber-300 transition-colors cursor-pointer"
+                className="w-8 h-8 flex items-center justify-center text-gray-500 hover:text-emerald-300 transition-colors cursor-pointer"
                 aria-label="Facebook"
               >
                 <i className="ri-facebook-fill"></i>
@@ -105,7 +105,7 @@ export default function Footer() {
                 href="https://maps.app.goo.gl/T3aXWs4xryTegE15A"
                 target="_blank"
                 rel="noopener noreferrer nofollow"
-                className="w-8 h-8 flex items-center justify-center text-gray-500 hover:text-amber-300 transition-colors cursor-pointer"
+                className="w-8 h-8 flex items-center justify-center text-gray-500 hover:text-emerald-300 transition-colors cursor-pointer"
                 aria-label="Google Maps"
               >
                 <i className="ri-map-pin-fill"></i>

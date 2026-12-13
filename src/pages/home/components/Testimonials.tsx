@@ -56,7 +56,7 @@ export default function Testimonials() {
         {/* Header */}
         <div className="flex flex-col md:flex-row md:items-end md:justify-between gap-6 mb-14">
           <div>
-            <span className="inline-block bg-amber-50 text-amber-600 text-xs font-semibold tracking-widest uppercase px-3 py-1.5 rounded-full mb-4">
+            <span className="inline-block bg-emerald-50 text-emerald-600 text-xs font-semibold tracking-widest uppercase px-3 py-1.5 rounded-xl mb-4">
               Testimonials
             </span>
             <h2 className="text-4xl font-extrabold text-gray-900 leading-tight">
@@ -72,7 +72,7 @@ export default function Testimonials() {
             className="flex-shrink-0 inline-flex items-center gap-4 bg-white border border-gray-200 rounded-xl px-5 py-3 hover:border-red-300 hover:shadow-sm transition-all cursor-pointer group"
           >
             <div className="flex items-center gap-2">
-              <div className="w-8 h-8 flex items-center justify-center bg-white rounded-full border border-gray-200">
+              <div className="w-8 h-8 flex items-center justify-center bg-white rounded-xl border border-gray-200">
                 <span className="text-[#4285F4] font-bold text-base leading-none font-sans">G</span>
               </div>
               <div>
@@ -84,7 +84,7 @@ export default function Testimonials() {
                 <p className="text-xs text-gray-500 mt-0.5">4.9  240+ Google reviews</p>
               </div>
             </div>
-            <div className="w-5 h-5 flex items-center justify-center text-gray-400 group-hover:text-amber-400 transition-colors">
+            <div className="w-5 h-5 flex items-center justify-center text-gray-400 group-hover:text-emerald-400 transition-colors">
               <i className="ri-external-link-line text-sm"></i>
             </div>
           </a>
@@ -100,7 +100,7 @@ export default function Testimonials() {
               {/* Top: avatar + name */}
               <div>
                 <div className="flex items-center gap-3 mb-3">
-                  <div className="w-11 h-11 flex-shrink-0 flex items-center justify-center bg-gray-200 rounded-full text-gray-700 font-bold text-sm">
+                  <div className="w-11 h-11 flex-shrink-0 flex items-center justify-center bg-gray-200 rounded-xl text-gray-700 font-bold text-sm">
                     {review.initials}
                   </div>
                   <div className="min-w-0">
@@ -110,7 +110,7 @@ export default function Testimonials() {
                     <p className="text-gray-400 text-xs mt-0.5">{review.location}</p>
                   </div>
                   {/* Google "G" mini badge */}
-                  <div className="ml-auto flex-shrink-0 w-5 h-5 flex items-center justify-center bg-white rounded-full border border-gray-200">
+                  <div className="ml-auto flex-shrink-0 w-5 h-5 flex items-center justify-center bg-white rounded-xl border border-gray-200">
                     <span className="text-[#4285F4] text-[10px] font-bold leading-none font-sans">G</span>
                   </div>
                 </div>
@@ -156,7 +156,7 @@ export default function Testimonials() {
             href="https://maps.app.goo.gl/T3aXWs4xryTegE15A"
             target="_blank"
             rel="noopener noreferrer nofollow"
-            className="whitespace-nowrap inline-flex items-center gap-2 bg-white border border-gray-200 rounded-full px-5 py-2.5 text-sm font-medium text-gray-700 hover:border-red-300 hover:text-amber-600 transition-all cursor-pointer"
+            className="whitespace-nowrap inline-flex items-center gap-2 bg-white border border-gray-200 rounded-xl px-5 py-2.5 text-sm font-medium text-gray-700 hover:border-red-300 hover:text-emerald-600 transition-all cursor-pointer"
           >
             <i className="ri-google-fill text-[#4285F4]"></i>
             Read all reviews on Google
