@@ -125,7 +125,7 @@ const schema = {
           "@type": "Review",
           author: { "@type": "Person", "name": "Pauline O'Donnell" },
           reviewRating: { "@type": "Rating", "ratingValue": "5", "bestRating": "5", "worstRating": "1" },
-          reviewBody: "Third time using Slick now and they never disappoint. Full set of Goodyear all-seasons on my XC40 fitted on my driveway in Partick.",
+          reviewBody: "Third time using Slick now and they never disappoint. Full set of Goodyear all-seasons on my XC40 fitted on my driveway in JLT.",
           datePublished: "2026-05-22",
         },
       ],

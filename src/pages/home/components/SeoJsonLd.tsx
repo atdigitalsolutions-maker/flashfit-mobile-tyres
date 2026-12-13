@@ -130,7 +130,7 @@ const schemas = [
         "@type": "Review",
         "author": { "@type": "Person", "name": "Margaret Docherty" },
         "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5", "worstRating": "1" },
-        "reviewBody": "Noticed a slow puncture on my way to work. Rang them at lunchtime, they met me at my office car park in Finnieston at 4pm. So convenient  -  didn't have to take time off or sit in a waiting room.",
+        "reviewBody": "Noticed a slow puncture on my way to work. Rang them at lunchtime, they met me at my office car park in JLT at 4pm. So convenient  -  didn't have to take time off or sit in a waiting room.",
         "datePublished": "2026-06-14"
       },
       {
@@ -144,7 +144,7 @@ const schemas = [
         "@type": "Review",
         "author": { "@type": "Person", "name": "Pauline O'Donnell" },
         "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5", "worstRating": "1" },
-        "reviewBody": "Third time using Slick now and they never disappoint. Full set of Goodyear all-seasons on my XC40 fitted on my driveway in Partick. For the price and convenience you genuinely can't beat it.",
+        "reviewBody": "Third time using Slick now and they never disappoint. Full set of Goodyear all-seasons on my XC40 fitted on my driveway in JLT. For the price and convenience you genuinely can't beat it.",
         "datePublished": "2026-05-22"
       }
     ],
@@ -187,7 +187,7 @@ const schemas = [
         "name": "Can you fit tyres at my office or workplace in Dubai city centre?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Yes, we offer mobile tyre fitting at your workplace across Dubai city centre. We service office car parks on Bath Street, Bothwell Street, George Square and throughout the business district. You can carry on working while we fit your new tyres."
+          "text": "Yes, we offer mobile tyre fitting at your workplace across Dubai city centre. We service office car parks on Bath Street, Business Bay Street, George Square and throughout the business district. You can carry on working while we fit your new tyres."
         }
       },
       {

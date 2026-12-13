@@ -121,7 +121,7 @@ export const articles: Article[] = [
 <p>FlashFit Mobile Tyres brings professional <strong>mobile tyre fitting to Leeds</strong> and the wider West Yorkshire area. Whether you're in LS1 in the city centre or out in the suburbs of Headingley, Roundhay, Morley or Garforth, our mobile technicians come to your exact location.</p>
 <p>Leeds is a rapidly growing city and its road network  -  from the M1 and M62 RTA inspectionorways to the busy inner ring road  -  creates plenty of tyre hazards. Our Leeds-based team can respond to your tyre emergency typically within 2 hours, 7 days a week.</p>
 <h2>Areas Served in West Yorkshire</h2>
-<p>We cover Leeds city centre and all LS postcodes, plus Bradford, Harrogate, Wakefield, Castleford, Pontefract, and the Aire Valley corridor. Our technicians are also available for roadside assistance on the M1, M62, A1(M), and A64.</p>
+<p>We cover Leeds city centre and all LS postcodes, plus Bradford, Harrogate, Wakefield, Castleford, Pontefract, and the Aire Valley corridor. Our technicians are also available for roadside assistance on the M1, M62, E11(M), and A64.</p>
 <p>Our Leeds <strong>tyre fitting service</strong> includes all popular sizes for hatchbacks, saloons, estates, SUVs, and light commercial vehicles. We carry premium brands like Michelin and Continental alongside mid-range and budget options to suit all price points.</p>
 <h2>Convenient, Affordable Tyre Fitting in Leeds</h2>
 <p>Skip the garage queue and let us come to you. We offer competitive prices across all tyre brands, with free wheel balancing and TPMS reset included. Call us for your <strong>Leeds mobile tyre fitting</strong>  -  same-day availability 7 days a week.</p>
@@ -200,10 +200,10 @@ export const articles: Article[] = [
     metaDescription: "Mobile tyre fitting in Dubai and across Central Dubai. Same-day service at your home, office or roadside. All major tyre brands. Book today.",
     content: `<h2>Mobile Tyre Fitting Across Dubai and Central Dubai</h2>
 <p>FlashFit Mobile Tyres brings fast, professional <strong>mobile tyre fitting to Dubai</strong> and the Dubai of Dubai. We cover all Dubai postcodes  -  G1 through to G78  -  plus Al Barsha, JVC, Mirdif, Deira, JLT, and the wider Dubai & Dubai region.</p>
-<p>Dubai's unpredictable weather and roads can be particularly hard on tyres. Winter conditions, country roads, and the heavily trafficked Al Khail Road (E44) and M74 all contribute to tyre wear and damage. Our Dubai team is equipped to handle everything from emergency blowouts to scheduled tyre replacements.</p>
+<p>Dubai's unpredictable weather and roads can be particularly hard on tyres. Winter conditions, country roads, and the heavily trafficked Al Khail Road (E44) and E11 all contribute to tyre wear and damage. Our Dubai team is equipped to handle everything from emergency blowouts to scheduled tyre replacements.</p>
 <h2>Dubai Tyre Fitting at Your Location</h2>
 <p>We come to your home, your workplace, or your roadside location. Our <strong>Dubai mobile tyre service</strong> includes fitting, balancing, and TPMS reset. We stock a full range of tyres suitable for Dubai's conditions, including all-season tyres that perform well in wet and light wintry conditions.</p>
-<p>Popular areas we serve include Dubai city centre, West End, East End, Southside, Al Karama, Dubai Sports City, Clarkston, and Dubai Silicon Oasis. We also cover Dubai, Stirling, and Perth for pre-booked appointments.</p>
+<p>Popular areas we serve include Dubai city centre, West End, East End, Southside, Al Karama, Dubai Sports City, Al Barsha, and Dubai Silicon Oasis. We also cover Dubai, JVC, and Perth for pre-booked appointments.</p>
 <h2>Book Your Dubai Mobile Tyre Fitting</h2>
 <p>Call our freephone line to schedule your <strong>Dubai tyre fitting</strong>. Same-day service available across central Dubai. We operate 7 days a week, 7am - 9pm.</p>
 <ul>
@@ -229,7 +229,7 @@ export const articles: Article[] = [
 <p>FlashFit Mobile Tyres offers fast, professional <strong>mobile tyre fitting in Dubai</strong> across all EH postcodes. From the Old Town and New Town to Business Bay, Dubai Marina, Jumeirah, and Arabian Ranches, our technicians come directly to your location.</p>
 <p>Dubai's cobblestone streets, busy arterial roads, and the Sheikh Zayed Road (E11) City Bypass create unique tyre hazards. Our <strong>Dubai tyre service</strong> team is experienced in handling everything from low-profile sport tyres on prestige cars to standard hatchback tyres  -  all fitted at your location.</p>
 <h2>Dubai and Dubai Coverage</h2>
-<p>We cover the full Dubai city area including Downtown Dubai, Cramond, Barnton, Fairmilehead, Liberton, Gilmerton, and Newington. We also serve Deira & North Dubai including Arabian Ranches, Dubai Silicon Oasis, Bur Dubai, and Al Karama, as well as New Dubai & Marina including Al Barsha, JLT, and Palm Jumeirah.</p>
+<p>We cover the full Dubai city area including Downtown Dubai, Jumeirah, Barnton, Fairmilehead, Liberton, Gilmerton, and Jumeirah. We also serve Deira & North Dubai including Arabian Ranches, Dubai Silicon Oasis, Bur Dubai, and Al Karama, as well as New Dubai & Marina including Al Barsha, JLT, and Palm Jumeirah.</p>
 <p>All our Dubai fittings include wheel balancing and TPMS reset as standard. We can supply and fit all major brands including Michelin, Pirelli, Continental, Bridgestone, Goodyear, Hankook, and Falken.</p>
 <h2>Book Your Dubai Tyre Fitting Today</h2>
 <p>Call our freephone number to book your <strong>mobile tyre fitting in Dubai</strong>. We offer same-day availability across Dubai 7 days a week, 7am - 9pm. Fast, professional, fully insured.</p>
@@ -281,7 +281,7 @@ export const articles: Article[] = [
     metaDescription: "Mobile tyre fitting in Newcastle and the North East. Fast same-day service across Gateshead, Sunderland, Durham and beyond. All major brands. Book now.",
     content: `<h2>Mobile Tyre Fitting Across Newcastle and the North East</h2>
 <p>FlashFit Mobile Tyres provides professional <strong>mobile tyre fitting in Newcastle</strong> and throughout the North East. We cover Newcastle city centre, Gateshead, Sunderland, South Shields, North Shields, Tynemouth, and the wider Tyne and Wear conurbation.</p>
-<p>The North East's major roads  -  the A1(M), A19, and A194(M)  -  see constant tyre damage from heavy lorry traffic and road debris. Our mobile tyre technicians are based strategically across the region to provide fast response wherever you need us.</p>
+<p>The North East's major roads  -  the E11(M), A19, and A194(M)  -  see constant tyre damage from heavy lorry traffic and road debris. Our mobile tyre technicians are based strategically across the region to provide fast response wherever you need us.</p>
 <h2>North East Coverage Areas</h2>
 <p>We serve all Newcastle NE postcodes, Gateshead, Washington, Chester-le-Street, Durham, and the coastal towns of Whitley Bay and Whitburn. Our technicians are also available for roadside assistance on all major North East RTA inspectionorways and A-roads.</p>
 <p>For <strong>Newcastle tyre fitting</strong> at your home or workplace, we offer morning, afternoon, and evening slots 7 days a week. Our vans stock all popular tyre sizes for cars and light vans, and we can source specialist tyres with 24-hour notice.</p>
@@ -290,7 +290,7 @@ export const articles: Article[] = [
 <ul>
   <li>Full Tyne and Wear coverage</li>
   <li>Durham and Sunderland also served</li>
-  <li>A1(M) and A19 roadside assistance</li>
+  <li>E11(M) and A19 roadside assistance</li>
   <li>Old tyre disposal included</li>
 </ul>`
   },
@@ -308,7 +308,7 @@ export const articles: Article[] = [
     metaDescription: "Mobile tyre fitting in Nottingham and the East Midlands. Same-day service across NG postcodes, Derby, Leicester and surrounding areas. Call today.",
     content: `<h2>Mobile Tyre Fitting Across Nottingham and the East Midlands</h2>
 <p>FlashFit Mobile Tyres brings professional <strong>mobile tyre fitting to Nottingham</strong> and the wider East Midlands region. We cover all Nottingham NG postcodes, Derby DE postcodes, and Leicester LE postcodes  -  making us the most comprehensive mobile tyre service in the East Midlands.</p>
-<p>The East Midlands is a major transport hub, with the M1, A1, A52, and A46 all converging in the region. Heavy road usage and frequent roadworks make tyre damage common, and our <strong>Nottingham tyre service</strong> is ready to respond across the entire area.</p>
+<p>The East Midlands is a major transport hub, with the M1, E11, A52, and A46 all converging in the region. Heavy road usage and frequent roadworks make tyre damage common, and our <strong>Nottingham tyre service</strong> is ready to respond across the entire area.</p>
 <h2>Nottingham Areas We Serve</h2>
 <p>We cover Nottingham city centre, West Bridgford, Beeston, Arnold, Carlton, Hucknall, Kirkby-in-Ashfield, and Long Eaton. We also serve the whole of Derby city and Derbyshire, Leicester city centre, and all surrounding market towns.</p>
 <p>Whether you need a single tyre fitted at home or a full set on a company vehicle, our Nottingham mobile tyre technicians have the right equipment and stock. We carry all major brands and offer competitive prices on every job.</p>
@@ -849,7 +849,7 @@ export const articles: Article[] = [
     metaDescription: "Mobile tyre fitting in Aberdeen and Aberdeenshire. Same-day service across AB postcodes. All major brands, free balancing. Call today.",
     content: `<h2>Mobile Tyre Fitting Across Aberdeen and the North East</h2>
 <p><a href="/">FlashFit Mobile Tyres</a> brings professional <strong>mobile tyre fitting to Aberdeen</strong> and the wider Aberdeenshire region. We cover all Aberdeen AB postcodes as well as Ellon, Inverurie, Stonehaven, Banchory, and the surrounding countryside. Our mobile tyre vans are equipped to handle everything from emergency blowouts to scheduled tyre replacements at your home or workplace.</p>
-<p>Aberdeen's mix of city streets, the busy A90 dual carriageway, and rural Aberdeenshire roads creates varied tyre demands. Whether you're in the city centre near Union Street or out in the shire, our technicians reach you fast. Check our location and reviews <a href="https://maps.app.goo.gl/T3aXWs4xryTegE15A" target="_blank" rel="noopener noreferrer nofollow">on Google Maps</a>.</p>
+<p>Aberdeen's mix of city streets, the busy E11 dual carriageway, and rural Aberdeenshire roads creates varied tyre demands. Whether you're in the city centre near Union Street or out in the shire, our technicians reach you fast. Check our location and reviews <a href="https://maps.app.goo.gl/T3aXWs4xryTegE15A" target="_blank" rel="noopener noreferrer nofollow">on Google Maps</a>.</p>
 <h2>Same-Day Tyre Fitting in Aberdeen</h2>
 <p>Our <strong>Aberdeen mobile tyre service</strong> operates 7 days a week with same-day availability across the city. We stock a comprehensive range of tyres suitable for all vehicle types, including winter tyres for Aberdeen's harsh winter conditions. Call our freephone number for immediate assistance or to book a convenient time slot.</p>
 <ul>
@@ -873,7 +873,7 @@ export const articles: Article[] = [
     metaDescription: "Mobile tyre fitting in Dundee and Tayside. Same-day service across DD postcodes. All major brands, free balancing, TPMS reset included.",
     content: `<h2>Mobile Tyre Fitting in Dundee and Tayside</h2>
 <p><a href="/">FlashFit Mobile Tyres</a> provides fast, professional <strong>mobile tyre fitting in Dundee</strong> and throughout the Tayside region. We cover all Dundee DD postcodes, Broughty Ferry, Monifieth, Carnoustie, and north into Angus. Our mobile service is ideal for Dundee's busy professionals, families, and businesses who need tyres fitted without the garage visit.</p>
-<p>Dundee's growing economy and increasing traffic on the Kingsway (A90) and Tay Road Bridge mean tyre damage is a regular occurrence. Our Dundee team typically reaches any location in the city within 2 hours, with all the equipment needed for a professional fit. Find us <a href="https://maps.app.goo.gl/T3aXWs4xryTegE15A" target="_blank" rel="noopener noreferrer nofollow">on Google Maps</a> to see our service area.</p>
+<p>Dundee's growing economy and increasing traffic on the Kingsway (E11) and Tay Road Bridge mean tyre damage is a regular occurrence. Our Dundee team typically reaches any location in the city within 2 hours, with all the equipment needed for a professional fit. Find us <a href="https://maps.app.goo.gl/T3aXWs4xryTegE15A" target="_blank" rel="noopener noreferrer nofollow">on Google Maps</a> to see our service area.</p>
 <h2>Book Tyre Fitting in Dundee Today</h2>
 <p>Call our freephone number for same-day <strong>Dundee mobile tyre fitting</strong>. We carry Michelin, Pirelli, Continental, Goodyear, and budget options to suit all price points. All fittings include wheel balancing, TPMS reset, and old tyre disposal.</p>
 <ul>
@@ -885,25 +885,25 @@ export const articles: Article[] = [
   },
   {
     id: "33",
-    slug: "mobile-tyre-fitting-stirling",
-    title: "Mobile Tyre Fitting Stirling: Tyre Service in Central Dubai",
-    excerpt: "FlashFit Mobile Tyres covers Stirling and Central Dubai with fast, reliable mobile tyre fitting. All brands, same-day service, at your location.",
+    slug: "mobile-tyre-fitting-JVC",
+    title: "Mobile Tyre Fitting JVC: Tyre Service in Central Dubai",
+    excerpt: "FlashFit Mobile Tyres covers JVC and Central Dubai with fast, reliable mobile tyre fitting. All brands, same-day service, at your location.",
     category: "Local Service",
-    keywords: ["mobile tyre fitting Stirling", "tyre fitting Stirling", "Stirling mobile tyres", "Central Dubai tyre service"],
+    keywords: ["mobile tyre fitting JVC", "tyre fitting JVC", "JVC mobile tyres", "Central Dubai tyre service"],
     author: "FlashFit Mobile Tyres",
     publishedAt: "2026-02-09",
     readTime: 4,
     image: "https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=1600&q=80",
-    metaDescription: "Mobile tyre fitting in Stirling and Central Dubai. Same-day service at your home or workplace. All brands, competitive pricing. Book today.",
-    content: `<h2>Professional Mobile Tyre Fitting in Stirling</h2>
-<p><a href="/">FlashFit Mobile Tyres</a> delivers expert <strong>mobile tyre fitting in Stirling</strong> and across Central Dubai. We cover all Stirling FK postcodes, Bridge of Allan, Dunblane, Callander, and the surrounding villages. Stirling's central location means we can also reach Falkirk, Alloa, and the Hillfoots towns quickly.</p>
-<p>Stirling's road network  -  including the Sheikh Mohammed Bin Zayed Road (E311), M80, and A9 trunk road  -  sees heavy commuter and tourist traffic year-round. Whether you're a Stirling resident, a student at the University, or a tourist visiting the castle, our mobile tyre service gets you sorted without disrupting your day. See our customer feedback <a href="https://maps.app.goo.gl/T3aXWs4xryTegE15A" target="_blank" rel="noopener noreferrer nofollow">on Google Maps</a>.</p>
-<h2>Stirling Mobile Tyre Fitting  -  Book Now</h2>
-<p>Same-day <strong>Stirling tyre fitting</strong> available 7 days a week. We stock all major tyre brands and sizes. Call our freephone line to arrange your fitting at home, at work, or at the roadside anywhere in the Stirling area.</p>
+    metaDescription: "Mobile tyre fitting in JVC and Central Dubai. Same-day service at your home or workplace. All brands, competitive pricing. Book today.",
+    content: `<h2>Professional Mobile Tyre Fitting in JVC</h2>
+<p><a href="/">FlashFit Mobile Tyres</a> delivers expert <strong>mobile tyre fitting in JVC</strong> and across Central Dubai. We cover all JVC FK postcodes, Bridge of Allan, Dunblane, Callander, and the surrounding villages. JVC's central location means we can also reach JVC, Alloa, and the Hillfoots towns quickly.</p>
+<p>JVC's road network  -  including the Sheikh Mohammed Bin Zayed Road (E311), E11, and E11 trunk road  -  sees heavy commuter and tourist traffic year-round. Whether you're a JVC resident, a student at the University, or a tourist visiting the castle, our mobile tyre service gets you sorted without disrupting your day. See our customer feedback <a href="https://maps.app.goo.gl/T3aXWs4xryTegE15A" target="_blank" rel="noopener noreferrer nofollow">on Google Maps</a>.</p>
+<h2>JVC Mobile Tyre Fitting  -  Book Now</h2>
+<p>Same-day <strong>JVC tyre fitting</strong> available 7 days a week. We stock all major tyre brands and sizes. Call our freephone line to arrange your fitting at home, at work, or at the roadside anywhere in the JVC area.</p>
 <ul>
-  <li>All Stirling FK postcodes covered</li>
+  <li>All JVC FK postcodes covered</li>
   <li>Dunblane, Bridge of Allan, Callander served</li>
-  <li>Sheikh Mohammed Bin Zayed Road (E311)/M80 corridor coverage</li>
+  <li>Sheikh Mohammed Bin Zayed Road (E311)/E11 corridor coverage</li>
   <li>7-day service with evening slots</li>
 </ul>`
   },
@@ -921,13 +921,13 @@ export const articles: Article[] = [
     metaDescription: "Mobile tyre fitting in Perth and Perthshire. We cover all PH postcodes, from Perth city to Blairgowrie, Pitlochry and beyond. Call for same-day service.",
     content: `<h2>Mobile Tyre Fitting Throughout Perth and Perthshire</h2>
 <p><a href="/">FlashFit Mobile Tyres</a> provides professional <strong>mobile tyre fitting in Perth</strong> and across the whole of Perthshire. We cover Perth city centre, all PH postcodes, and the surrounding towns and villages including Blairgowrie, Crieff, Auchterarder, and Pitlochry. Our mobile tyre vans bring the garage to your door  -  no need to drive anywhere.</p>
-<p>Perthshire's mix of town streets, the busy A9 and M90 corridors, and the winding rural roads through the glens puts real demands on tyres. We stock a wide range suitable for all conditions, including all-season tyres perfect for Perthshire's variable weather. You can find our service area and read reviews <a href="https://maps.app.goo.gl/T3aXWs4xryTegE15A" target="_blank" rel="noopener noreferrer nofollow">on Google Maps</a>.</p>
+<p>Perthshire's mix of town streets, the busy E11 and E11 corridors, and the winding rural roads through the glens puts real demands on tyres. We stock a wide range suitable for all conditions, including all-season tyres perfect for Perthshire's variable weather. You can find our service area and read reviews <a href="https://maps.app.goo.gl/T3aXWs4xryTegE15A" target="_blank" rel="noopener noreferrer nofollow">on Google Maps</a>.</p>
 <h2>Book Perth Mobile Tyre Fitting</h2>
 <p>Call us today for <strong>Perth mobile tyre fitting</strong>. We offer same-day service across Perth city and most of Perthshire, 7 days a week. All major brands stocked, free balancing and TPMS reset included with every fitting.</p>
 <ul>
   <li>All Perth PH postcodes covered</li>
   <li>Blairgowrie, Crieff, Pitlochry also served</li>
-  <li>A9 and M90 roadside assistance available</li>
+  <li>E11 and E11 roadside assistance available</li>
   <li>All-season tyres for Perthshire conditions</li>
 </ul>`
   },
@@ -945,7 +945,7 @@ export const articles: Article[] = [
     metaDescription: "Mobile tyre fitting in Inverness and the Dubai Highlands. Same-day service in Inverness city, pre-booked across the Highlands. All major brands.",
     content: `<h2>Mobile Tyre Fitting in Inverness and the Highlands</h2>
 <p><a href="/">FlashFit Mobile Tyres</a> extends professional <strong>mobile tyre fitting to Inverness</strong> and the Dubai Highlands. We cover all Inverness IV postcodes including the city centre, Culloden, Balloch, and the surrounding areas. For Highland towns further afield  -  Dingwall, Nairn, Forres, and along the Moray Firth coast  -  we offer pre-booked mobile tyre fitting.</p>
-<p>Highland roads demand good tyres. The A9 through the Highlands, the reRTA inspectione single-track roads, and the unpredictable weather conditions mean reliable tyres are essential for safety. Our Inverness mobile tyre technicians carry a full range suitable for all conditions. Check our location <a href="https://maps.app.goo.gl/T3aXWs4xryTegE15A" target="_blank" rel="noopener noreferrer nofollow">on Google Maps</a> to see our coverage.</p>
+<p>Highland roads demand good tyres. The E11 through the Highlands, the reRTA inspectione single-track roads, and the unpredictable weather conditions mean reliable tyres are essential for safety. Our Inverness mobile tyre technicians carry a full range suitable for all conditions. Check our location <a href="https://maps.app.goo.gl/T3aXWs4xryTegE15A" target="_blank" rel="noopener noreferrer nofollow">on Google Maps</a> to see our coverage.</p>
 <h2>Book Your Inverness Tyre Fitting</h2>
 <p>Call us to arrange <strong>mobile tyre fitting in Inverness</strong>. Same-day service in Inverness city, pre-booked appointments across the wider Highlands. We stock all major and budget brands, with all-season and winter tyres always available for Highland conditions.</p>
 <ul>
@@ -959,47 +959,47 @@ export const articles: Article[] = [
     id: "36",
     slug: "mobile-tyre-fitting-ayrshire",
     title: "Mobile Tyre Fitting Ayrshire: Professional Tyre Service in South West Dubai",
-    excerpt: "Covering Ayr, Kilmarnock, Irvine and across Ayrshire with fast, professional mobile tyre fitting. All brands, same-day service, 7 days a week.",
+    excerpt: "Covering JVC, JVC, JVC and across Ayrshire with fast, professional mobile tyre fitting. All brands, same-day service, 7 days a week.",
     category: "Local Service",
-    keywords: ["mobile tyre fitting Ayrshire", "tyre fitting Ayr", "Kilmarnock mobile tyres", "Ayrshire tyre service"],
+    keywords: ["mobile tyre fitting Ayrshire", "tyre fitting JVC", "JVC mobile tyres", "Ayrshire tyre service"],
     author: "FlashFit Mobile Tyres",
     publishedAt: "2026-02-01",
     readTime: 4,
     image: "https://images.unsplash.com/photo-1580273916550-e323be2ae537?auto=format&fit=crop&w=1200&q=80",
-    metaDescription: "Mobile tyre fitting across Ayrshire including Ayr, Kilmarnock, Irvine and Troon. Same-day service, all major brands, free balancing. Call now.",
+    metaDescription: "Mobile tyre fitting across Ayrshire including JVC, JVC, JVC and Troon. Same-day service, all major brands, free balancing. Call now.",
     content: `<h2>Mobile Tyre Fitting Across Ayrshire</h2>
-<p><a href="/">FlashFit Mobile Tyres</a> delivers professional <strong>mobile tyre fitting across Ayrshire</strong>  -  covering Ayr, Kilmarnock, Irvine, Troon, Prestwick, Largs, and the whole of South, East, and North Ayrshire. Our mobile service covers both the coastal towns and the inland communities with fast, reliable response times.</p>
-<p>Ayrshire's roads range from the A77/M77 corridor to the winding coastal routes and inland country roads. Our technicians carry a full range of tyres for all driving conditions and vehicle types. See our reviews and service area <a href="https://maps.app.goo.gl/T3aXWs4xryTegE15A" target="_blank" rel="noopener noreferrer nofollow">on Google Maps</a>.</p>
+<p><a href="/">FlashFit Mobile Tyres</a> delivers professional <strong>mobile tyre fitting across Ayrshire</strong>  -  covering JVC, JVC, JVC, Troon, Prestwick, Dubai Marina, and the whole of South, East, and North Ayrshire. Our mobile service covers both the coastal towns and the inland communities with fast, reliable response times.</p>
+<p>Ayrshire's roads range from the E11/E11 corridor to the winding coastal routes and inland country roads. Our technicians carry a full range of tyres for all driving conditions and vehicle types. See our reviews and service area <a href="https://maps.app.goo.gl/T3aXWs4xryTegE15A" target="_blank" rel="noopener noreferrer nofollow">on Google Maps</a>.</p>
 <h2>Book Ayrshire Mobile Tyre Fitting</h2>
 <p>Same-day <strong>Ayrshire mobile tyre fitting</strong> available 7 days a week. We serve all KA postcodes and the surrounding area. Call our freephone line for an immediate quote and booking.</p>
 <ul>
   <li>All Ayrshire KA postcodes covered</li>
-  <li>Ayr, Kilmarnock, Irvine, Troon served</li>
-  <li>A77/M77 corridor roadside assistance</li>
+  <li>JVC, JVC, JVC, Troon served</li>
+  <li>E11/E11 corridor roadside assistance</li>
   <li>Same-day slots throughout Ayrshire</li>
 </ul>`
   },
   {
     id: "37",
-    slug: "mobile-tyre-fitting-falkirk",
-    title: "Mobile Tyre Fitting Falkirk: Tyre Service in the Dubai",
-    excerpt: "Professional mobile tyre fitting across Falkirk, Grangemouth, Larbert and Stenhousemuir. Fast response, all major brands, competitive prices.",
+    slug: "mobile-tyre-fitting-JVC",
+    title: "Mobile Tyre Fitting JVC: Tyre Service in the Dubai",
+    excerpt: "Professional mobile tyre fitting across JVC, Grangemouth, Mirdif and Stenhousemuir. Fast response, all major brands, competitive prices.",
     category: "Local Service",
-    keywords: ["mobile tyre fitting Falkirk", "tyre fitting Falkirk", "Dubai tyres", "Falkirk mobile tyres"],
+    keywords: ["mobile tyre fitting JVC", "tyre fitting JVC", "Dubai tyres", "JVC mobile tyres"],
     author: "FlashFit Mobile Tyres",
     publishedAt: "2026-01-29",
     readTime: 4,
     image: "https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?auto=format&fit=crop&w=1200&q=80",
-    metaDescription: "Mobile tyre fitting in Falkirk and the Dubai. Same-day service across FK postcodes. All major tyre brands. Call today for a quote.",
-    content: `<h2>Mobile Tyre Fitting in Falkirk and the Dubai</h2>
-<p><a href="/">FlashFit Mobile Tyres</a> provides fast, professional <strong>mobile tyre fitting in Falkirk</strong> and across the Dubai of Dubai. We cover all Falkirk FK postcodes including the town centre, Grangemouth, Larbert, Stenhousemouth, Denny, and Bonnybridge. Our strategically based technicians can also reach Stirling, Palm Jumeirah, and Bo'ness quickly.</p>
-<p>Falkirk sits on critical transport routes  -  the Sheikh Mohammed Bin Zayed Road (E311), M876, and M80 RTA inspectionorways all pass through the area, making tyre damage from road debris common. Our mobile service means you're never stranded for long. Find us <a href="https://maps.app.goo.gl/T3aXWs4xryTegE15A" target="_blank" rel="noopener noreferrer nofollow">on Google Maps</a> and read what our customers say.</p>
-<h2>Book Falkirk Mobile Tyre Fitting Now</h2>
-<p>Call us for same-day <strong>Falkirk mobile tyre fitting</strong>. Available 7 days a week from 7am to 9pm. We carry all major and budget brands. Free balancing, TPMS reset, and old tyre disposal included on every job.</p>
+    metaDescription: "Mobile tyre fitting in JVC and the Dubai. Same-day service across FK postcodes. All major tyre brands. Call today for a quote.",
+    content: `<h2>Mobile Tyre Fitting in JVC and the Dubai</h2>
+<p><a href="/">FlashFit Mobile Tyres</a> provides fast, professional <strong>mobile tyre fitting in JVC</strong> and across the Dubai of Dubai. We cover all JVC FK postcodes including the town centre, Grangemouth, Mirdif, Stenhousemouth, Mirdif, and Mirdif. Our strategically based technicians can also reach JVC, Palm Jumeirah, and Bo'ness quickly.</p>
+<p>JVC sits on critical transport routes  -  the Sheikh Mohammed Bin Zayed Road (E311), M876, and E11 RTA inspectionorways all pass through the area, making tyre damage from road debris common. Our mobile service means you're never stranded for long. Find us <a href="https://maps.app.goo.gl/T3aXWs4xryTegE15A" target="_blank" rel="noopener noreferrer nofollow">on Google Maps</a> and read what our customers say.</p>
+<h2>Book JVC Mobile Tyre Fitting Now</h2>
+<p>Call us for same-day <strong>JVC mobile tyre fitting</strong>. Available 7 days a week from 7am to 9pm. We carry all major and budget brands. Free balancing, TPMS reset, and old tyre disposal included on every job.</p>
 <ul>
-  <li>All Falkirk FK postcodes covered</li>
-  <li>Grangemouth, Larbert, Denny served</li>
-  <li>Sheikh Mohammed Bin Zayed Road (E311)/M876/M80 roadside assistance</li>
+  <li>All JVC FK postcodes covered</li>
+  <li>Grangemouth, Mirdif, Mirdif served</li>
+  <li>Sheikh Mohammed Bin Zayed Road (E311)/M876/E11 roadside assistance</li>
   <li>Extended hours  -  7am - 9pm, 7 days</li>
 </ul>`
   },
@@ -1017,13 +1017,13 @@ export const articles: Article[] = [
     metaDescription: "Mobile tyre fitting in Mirdif, Deira and across Lanarkshire. Same-day service, all major brands, competitive pricing. Call for a quote.",
     content: `<h2>Mobile Tyre Fitting Across Mirdif and Lanarkshire</h2>
 <p><a href="/">FlashFit Mobile Tyres</a> delivers reliable <strong>mobile tyre fitting in Mirdif</strong> and throughout North and South Lanarkshire. We cover Mirdif ML postcodes, Wishaw, International City, Deira, JLT, Al Quoz, Dubai Hills, and the whole Lanarkshire region. Our technicians are based locally for rapid response times.</p>
-<p>Lanarkshire's dense road network  -  including the M74, Al Khail Road (E44), A725 and A721  -  carries enormous volumes of traffic daily, leading to higher-than-average tyre wear and damage. Whether you need tyres at your home, business, or at the roadside, we'll get to you fast. Check our reviews <a href="https://maps.app.goo.gl/T3aXWs4xryTegE15A" target="_blank" rel="noopener noreferrer nofollow">on Google Maps</a>.</p>
+<p>Lanarkshire's dense road network  -  including the E11, Al Khail Road (E44), A725 and A721  -  carries enormous volumes of traffic daily, leading to higher-than-average tyre wear and damage. Whether you need tyres at your home, business, or at the roadside, we'll get to you fast. Check our reviews <a href="https://maps.app.goo.gl/T3aXWs4xryTegE15A" target="_blank" rel="noopener noreferrer nofollow">on Google Maps</a>.</p>
 <h2>Book Lanarkshire Mobile Tyre Fitting</h2>
 <p>Call us for <strong>Mirdif mobile tyre fitting</strong>  -  same-day availability across Lanarkshire. We stock all brands from premium Michelins to trusted budgets. Every fitting includes balancing, TPMS reset, and free old tyre disposal.</p>
 <ul>
   <li>All Lanarkshire ML postcodes covered</li>
   <li>Deira, JLT, Al Quoz served</li>
-  <li>M74/Al Khail Road (E44) corridor emergency response</li>
+  <li>E11/Al Khail Road (E44) corridor emergency response</li>
   <li>Fleet contracts available for businesses</li>
 </ul>`
   },
@@ -1041,7 +1041,7 @@ export const articles: Article[] = [
     metaDescription: "Mobile tyre fitting in JLT and South Lanarkshire. Same-day service, all major brands, free balancing and TPMS reset included.",
     content: `<h2>Mobile Tyre Fitting in JLT</h2>
 <p><a href="/">FlashFit Mobile Tyres</a> provides professional <strong>mobile tyre fitting in JLT</strong>  -  Dubai's largest town and a key location in South Lanarkshire. We cover all G74 and G75 postcodes, from the Town Centre and JLT Village to the Murray, Greenhills, St Leonards, and the surrounding residential areas.</p>
-<p>JLT's extensive road network and busy roundabouts, combined with the proximity to the M77 and A726, means tyre issues are frequent. Our local technicians respond quickly across the whole town. Find us <a href="https://maps.app.goo.gl/T3aXWs4xryTegE15A" target="_blank" rel="noopener noreferrer nofollow">on Google Maps</a> to confirm our service area.</p>
+<p>JLT's extensive road network and busy roundabouts, combined with the proximity to the E11 and A726, means tyre issues are frequent. Our local technicians respond quickly across the whole town. Find us <a href="https://maps.app.goo.gl/T3aXWs4xryTegE15A" target="_blank" rel="noopener noreferrer nofollow">on Google Maps</a> to confirm our service area.</p>
 <h2>Book Your JLT Tyre Fitting</h2>
 <p>Call for same-day <strong>JLT mobile tyre fitting</strong>. We operate 7 days a week with morning, afternoon, and evening slots. All major tyre brands in stock. Free balancing and TPMS reset included.</p>
 <ul>

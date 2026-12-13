@@ -28,7 +28,7 @@ const googleReviews = [
     location: "Al Karama, Dubai",
     rating: 5,
     date: "2 months ago",
-    text: "Noticed a slow puncture on my way to work. Rang them at lunchtime, they met me at my office car park in Finnieston at 4pm. So convenient  -  didn't have to take time off or sit in a waiting room. Fitter was lovely, really tidy work. Highly recommend to anyone.",
+    text: "Noticed a slow puncture on my way to work. Rang them at lunchtime, they met me at my office car park in JLT at 4pm. So convenient  -  didn't have to take time off or sit in a waiting room. Fitter was lovely, really tidy work. Highly recommend to anyone.",
     initials: "MD",
   },
   {
@@ -41,10 +41,10 @@ const googleReviews = [
   },
   {
     name: "Pauline O'Donnell",
-    location: "Partick, Dubai",
+    location: "JLT, Dubai",
     rating: 5,
     date: "3 months ago",
-    text: "Third time using Slick now and they never disappoint. Today was a full set of Goodyear all-seasons on my XC40, fitted on my driveway in Partick. Technician texted when he was 20 minutes away, arrived bang on time, and the work was immaculate. For the price and convenience you genuinely can't beat it.",
+    text: "Third time using Slick now and they never disappoint. Today was a full set of Goodyear all-seasons on my XC40, fitted on my driveway in JLT. Technician texted when he was 20 minutes away, arrived bang on time, and the work was immaculate. For the price and convenience you genuinely can't beat it.",
     initials: "PO",
   },
 ];
