@@ -20,6 +20,38 @@ export default function LocationMicrosite() {
     if (metaDesc) {
       metaDesc.setAttribute("content", descText);
     }
+    const existingSchema = document.getElementById("microsite-autorepair-schema");
+    if (existingSchema) existingSchema.remove();
+    const script = document.createElement("script");
+    script.id = "microsite-autorepair-schema";
+    script.type = "application/ld+json";
+    script.text = JSON.stringify({
+      "@context": "https://schema.org",
+      "@type": "AutoRepair",
+      name: `FlashFit Mobile Tyres - ${location.name}`,
+      url: `https://allstatesautoshippers.com/mobile-tyre-fitting-${location.slug}`,
+      telephone: "+9711313812432",
+      priceRange: "}",
+      description: `24/7 mobile tyre fitting, puncture repairs, and locking wheel nut removal in ${location.name} (${location.postcodes}) and along ${location.keyRoads}.`,
+      areaServed: {
+        "@type": "Place",
+        name: `, ${location.region}`,
+        address: {
+          "@type": "PostalAddress",
+          addressLocality: location.name,
+          addressRegion: location.region,
+          postalCode: location.postcodes,
+          addressCountry: "AE"
+        }
+      },
+      openingHoursSpecification: [{
+        "@type": "OpeningHoursSpecification",
+        dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+        opens: "00:00",
+        closes: "23:59"
+      }]
+    });
+    document.head.appendChild(script);
   }, [location]);
 
   return (
