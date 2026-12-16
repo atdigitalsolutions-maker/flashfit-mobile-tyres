@@ -1,0 +1,8 @@
+export const recentJobsList = [
+  { area: "Dubai Marina", locationDetail: "Marina Walk", tyresFitted: "2x Pirelli P Zero PZ4 (275/35 R20)", vehicle: "Tesla Model Y Performance", responseTime: "38 mins", notes: "Replaced front and rear acoustic tyres in underground tower parking with battery-safe jacking pads." },
+  { area: "Sheikh Zayed Road (E11)", locationDetail: "Exit 43 Al Quoz", tyresFitted: "1x Michelin Pilot Sport 4S (245/40 R19)", vehicle: "BMW 530i M Sport", responseTime: "32 mins", notes: "Emergency roadside blowout replacement carried out safely off the E11 service road." },
+  { area: "Arabian Ranches", locationDetail: "Saheel", tyresFitted: "4x Bridgestone Dueler A/T (285/60 R18)", vehicle: "Nissan Patrol Platinum", responseTime: "45 mins", notes: "Full set of all-terrain 4x4 tyres fitted and digitally balanced on villa driveway." },
+  { area: "Business Bay", locationDetail: "Marasi Drive", tyresFitted: "1x Continental PremiumContact 6 (225/45 R18)", vehicle: "Mercedes-Benz C300", responseTime: "35 mins", notes: "Run-flat replacement and TPMS sensor calibration outside commercial office tower." },
+  { area: "Jumeirah Village Circle", locationDetail: "District 12", tyresFitted: "1x Combi-Plug Puncture Repair", vehicle: "Toyota Land Cruiser", responseTime: "28 mins", notes: "Removed construction screw from central tread and completed permanent internal repair." },
+  { area: "Dubai Silicon Oasis", locationDetail: "Cedre Villas", tyresFitted: "2x Hankook Ventus Prime 4 (215/55 R17)", vehicle: "Honda Accord", responseTime: "40 mins", notes: "Same-day home tyre replacement with new valves and computerised wheel balancing." }
+];
