@@ -91,7 +91,7 @@ async function resolveSeo(pathname: string): Promise<SeoData> {
     return {
       title: "Our Dubai Depot | FlashFit Mobile Tyres",
       description:
-        "Visit FlashFit Mobile Tyres at our Dubai depot on 24/7 Mobile Service  -  Dubai & UAE. Fully stocked with premium and budget tyre brands. Emergency same-day fitting available.",
+        "Visit FlashFit Mobile Tyres at our Dubai depot on 24/7 Mobile Service - Dubai & UAE. Fully stocked with premium and budget tyre brands. Emergency same-day fitting available.",
       keywords:
         "tyre fitting Dubai depot, tyre shop Dubai, FlashFit Mobile Tyres location, Dubai tyre centre",
       canonical: `${SITE_URL}/locations`,

@@ -1,7 +1,7 @@
 import { Link } from "react-router-dom";
 
 const location = {
-  name: "FlashFit Mobile Tyres  -  Dubai",
+  name: "FlashFit Mobile Tyres - Dubai",
   address: "Dubai & UAE",
   city: "Dubai",
   postcode: "",
@@ -25,7 +25,7 @@ export default function Locations() {
           </h2>
           <p className="text-gray-500 text-sm md:text-base max-w-xl mx-auto leading-relaxed">
             Our fully equipped depot in Dubai, Dubai serving the city and surrounding areas. Visit us or
-            we&apos;ll come to you  -  home, office or roadside.
+            we&apos;ll come to you - home, office or roadside.
           </p>
         </div>
 
